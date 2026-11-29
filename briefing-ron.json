@@ -1,8 +1,16 @@
 {
-  "fetchedAt": "2026-11-29T17:36:04.756Z",
+  "fetchedAt": "2026-11-29T23:54:02.122Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+          "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories"
+        },
+        {
+          "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+          "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories"
+        },
         {
           "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
           "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories"
@@ -16,109 +24,105 @@
           "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories"
         },
         {
-          "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-          "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories"
-        },
-        {
           "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
           "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
-        },
-        {
-          "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-          "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:03.548Z"
+      "updatedAt": "2026-11-29T23:53:59.781Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Netanyahu's push for unity government collapses in Israel",
-          "link": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
+          "title": "Orange County weighs renaming John Wayne Airport after famed actor's Hall of Fame rejection",
+          "link": "https://www.foxnews.com/media/orange-county-weighs-renaming-john-wayne-airport-after-famed-actors-hall-fame-rejection"
         },
         {
-          "title": "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake",
-          "link": "https://www.foxnews.com/media/los-angeles-moms-split-second-maternal-instinct-caught-camera-5-0-earthquake"
+          "title": "Russell Brand is 'praying' daily and reading Bible to birds in prison, wife Laura reveals",
+          "link": "https://www.foxnews.com/entertainment/russell-brand-praying-daily-reading-bible-birds-prison-wife-laura-reveals"
         },
         {
-          "title": "Rex Ryan rips coach Mike McCarthy on ESPN for neglecting half the Steelers roster: 'That's a disgrace'",
-          "link": "https://www.foxnews.com/outkick-sports/rex-ryan-rips-coach-mike-mccarthy-espn-neglecting-half-steelers-roster-disgrace"
+          "title": "Jets rookie David Bailey makes NFL and franchise history, but limps off field in win over Dolphins",
+          "link": "https://www.foxnews.com/outkick-sports/jets-rookie-david-bailey-makes-nfl-franchise-history-limps-off-field-win-dolphins"
         },
         {
-          "title": "Pizzeria ditches 'tip obligation' for $20 living wage and wins over burned-out diners",
-          "link": "https://www.foxnews.com/food-drink/pizzeria-ditches-tip-obligation-20-living-wage-wins-over-burned-out-diners"
+          "title": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
+          "link": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election"
         },
         {
-          "title": "BetMGM Bonus Code FOXNEWS: Cover Your First 49ers-Seahawks Bet up to $1500",
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-49ers-seahawks-bet-up-1500"
+          "title": "Donny Osmond saves neighbor's home from blazing barbecue fire while still in his church suit",
+          "link": "https://www.foxnews.com/entertainment/donny-osmond-saves-neighbors-home-blazing-barbecue-fire-church-suit"
         },
         {
-          "title": "558-pound swordfish caught off Ocean City won't count as Maryland record because of one rule",
-          "link": "https://www.foxnews.com/outkick-sports/558-pound-swordfish-caught-off-ocean-city-wont-count-maryland-record-because-one-rule"
+          "title": "WWE's Dragon Lee shares his thoughts about Dominik Mysterio after he was left out of Survivor Series match",
+          "link": "https://www.foxnews.com/outkick-sports/wwe-dragon-lee-shares-thoughts-dominik-mysterio-left-out-survivor-series-match"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:03.710Z"
+      "updatedAt": "2026-11-29T23:54:00.002Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Dems Confront Familiar Question: How to Pay for That?",
-          "link": "https://www.realclearpolitics.com/congress/links/dems-confront-familiar-question-how-to-pay-for-that-2026-11-29"
+          "title": "I Became My Dad's Caregiver. It's Harder Than I Imagined",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/i-became-my-dads-caregiver-its-harder-than-i-imagined-2026-11-29"
         },
         {
-          "title": "Have the Democrats Learned Their Lesson?",
-          "link": "https://www.realclearpolitics.com/congress/links/have-the-democrats-learned-their-lesson-2026-11-29"
+          "title": "Why Light Is Important for Your Health",
+          "link": "https://www.realclearpolitics.com/health-care/links/why-light-is-important-for-your-health-2026-11-29"
         },
         {
-          "title": "The Radicals Educating Philadelphia’s Children",
-          "link": "https://www.realclearpolitics.com/education/links/the-radicals-educating-philadelphias-children-2026-11-29"
+          "title": "ProPublica Turns Every Story Into a Sleazy Political Hit",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/propublica-turns-every-story-into-a-sleazy-political-hit-2026-11-29"
         },
         {
-          "title": "GOP Faces ‘Civil War’ Over MAGA Movement’s Future",
-          "link": "https://www.realclearpolitics.com/republican-party/links/gop-faces-civil-war-over-maga-movements-future-2026-11-29"
+          "title": "The Violent, Terrifying Acceleration Of Everything",
+          "link": "https://www.realclearpolitics.com/technology/links/the-violent-terrifying-acceleration-of-everything-2026-11-29"
         },
         {
-          "title": "USAID Unmasked",
-          "link": "https://www.realclearpolitics.com/technology/links/usaid-unmasked-2026-11-29"
+          "title": "Huang Saga Shows How Crony Capitalism Endangers U.S.",
+          "link": "https://www.realclearpolitics.com/technology/links/huang-saga-shows-how-crony-capitalism-endangers-us-2026-11-29"
         },
         {
-          "title": "Elderly Man With a Poor Memoir",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/elderly-man-with-a-poor-memoir-2026-11-29"
+          "title": "Huang Is Just the Latest Target of Beijing's Thievery",
+          "link": "https://www.realclearpolitics.com/markets/links/huang-is-just-the-latest-target-of-beijings-thievery-2026-11-29"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:03.755Z"
+      "updatedAt": "2026-11-29T23:54:00.122Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Hassett says US can still 'win the race' despite chips getting into 'bad hands'",
-          "link": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/"
+          "title": "McCaul predicts 'strong, bipartisan support' on Huang investigation",
+          "link": "https://thehill.com/policy/national-security/6247542-mccaul-predicts-strong-bipartisan-support-on-huang-investigation/"
         },
         {
-          "title": "Bream doubles down on saying 'AI' over 'SI' after Trump callout",
-          "link": "https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/"
+          "title": "GOP rep calls for global AI guardrails",
+          "link": "https://thehill.com/homenews/house/6247415-gop-rep-calls-for-global-ai-guardrails/"
         },
         {
-          "title": "Supreme Court gears up for massive fight over assault weapons bans",
-          "link": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/"
+          "title": "Virginia school to reopen after more than 500 staff members weren’t screened for child abuse",
+          "link": "https://thehill.com/homenews/education/6247429-virginia-school-to-reopen-after-over-500-staff-members-werent-screened-for-child-abuse/"
         },
         {
-          "title": "Affordability is a reproductive rights issue — Congress should act like it",
-          "link": "https://thehill.com/opinion/healthcare/6243401-congress-affordability-reproductive-rights/"
+          "title": "This week on the Hill: Congress returns from break with shutdown deadline, Nvidia CEO in spotlight",
+          "link": "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
         },
         {
-          "title": "GOP senators should stop digging and stand up to Trump’s lawless attack on the GAO",
-          "link": "https://thehill.com/opinion/white-house/6245736-gop-trample-gao-law/"
+          "title": "Huang faces split-screen moment in Washington with hearings, Nvidia conference",
+          "link": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:04.162Z"
+      "updatedAt": "2026-11-29T23:54:01.170Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+        },
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
           "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
@@ -134,40 +138,36 @@
         {
           "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
           "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/"
-        },
-        {
-          "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-          "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:04.290Z"
+      "updatedAt": "2026-11-29T23:54:01.293Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Apple’s AirPods Pro 3 are a whopping $100 off ahead of Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale"
+          "title": "The best Cyber Monday deals you can already shop",
+          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
         },
         {
-          "title": "How GoPro built a better action camera at the exact right time",
-          "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history"
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
         },
         {
-          "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026"
+          "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+          "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
         },
         {
-          "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+          "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+          "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday"
         },
         {
-          "title": "Iran reportedly used Starlink in war with US",
-          "link": "https://www.theverge.com/science/1045688/iran-starlink-war"
+          "title": "RuneScape breached, dev says change your password ASAP",
+          "link": "https://www.theverge.com/tech/1045947/runescape-breach"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:04.422Z"
+      "updatedAt": "2026-11-29T23:54:01.585Z"
     },
     "BBC World": {
       "items": [
@@ -188,30 +188,34 @@
           "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-          "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "The Beach Boys co-founder Mike Love dies aged 85",
-          "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-          "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:04.527Z"
+      "updatedAt": "2026-11-29T23:54:01.780Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Man charged with 16-year-old girl's murder",
-          "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
+          "title": "DWP deploys extra staff with services still offline after cyber attack",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-          "link": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss"
+          "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Man charged with 16-year-old girl's murder",
+          "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
@@ -222,19 +226,23 @@
           "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-          "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+          "title": "Arsenal not at their best - but do they have realistic title rivals?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:04.558Z"
+      "updatedAt": "2026-11-29T23:54:01.888Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Turnout reaches levels rarely seen in 50 years.",
+          "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout"
+        },
+        {
+          "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+          "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+        },
         {
           "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
           "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
@@ -244,20 +252,12 @@
           "link": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
         },
         {
-          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-          "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
-        },
-        {
-          "title": "On the Trail With Spain’s Prime Minister, as He Tries to Pull Out a Win",
-          "link": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html"
-        },
-        {
-          "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-          "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+          "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
+          "link": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T17:36:04.667Z"
+      "updatedAt": "2026-11-29T23:54:02.003Z"
     }
   },
   "indices": {
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3668.5,
-        "pct": 0.4683135235799942
+        "price": 3716.2,
+        "pct": 1.7746617735662957
       },
       {
         "name": "Bitcoin",
-        "price": 59876.4,
-        "pct": -0.8310946666180768
+        "price": 59900.38,
+        "pct": -0.7913783451643138
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-11-29T17:36:04.756Z"
+    "updatedAt": "2026-11-29T23:54:02.122Z"
   }
 }
