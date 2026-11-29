@@ -1,8 +1,16 @@
 {
-  "fetchedAt": "2026-11-28T18:45:27.906Z",
+  "fetchedAt": "2026-11-29T00:21:23.904Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+          "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories"
+        },
+        {
+          "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+          "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories"
+        },
         {
           "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
           "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories"
@@ -18,48 +26,40 @@
         {
           "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
           "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories"
-        },
-        {
-          "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-          "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories"
-        },
-        {
-          "title": "What’s the most tax-efficient way to donate to charity?",
-          "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:26.246Z"
+      "updatedAt": "2026-11-29T00:21:22.533Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Thanksgiving flight disruptions could persist through Tuesday with 50,000-plus daily flights ahead",
-          "link": "https://www.foxnews.com/us/thanksgiving-flight-disruptions-persist-tuesday-50000-plus-daily-flights-ahead"
+          "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse",
+          "link": "https://www.foxnews.com/outkick-sports/ucla-college-football-playoff-sight-usc-made-sure-bruins-felt-every-bit-collapse"
         },
         {
-          "title": "This TV is $2,500 off for Cyber Week, and it may be the best deal of the season",
-          "link": "https://www.foxnews.com/deals/hisense-tv-black-friday-cyber-monay-deal"
+          "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty",
+          "link": "https://www.foxnews.com/outkick-sports/clemson-south-carolina-benches-clearing-brawl-every-single-player-assessed-penalty"
         },
         {
-          "title": "Former Bond girl Madeline Smith says she turned down advances from Sean Connery and a naked Warren Beatty",
-          "link": "https://www.foxnews.com/entertainment/former-bond-girl-madeline-smith-turned-down-advances-sean-connery-naked-warren-beatty"
+          "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+          "link": "https://www.foxnews.com/outkick-sports/wwe-pays-tribute-bronson-reed-survivor-series-wargames-new-details-emerge-death"
         },
         {
-          "title": "A data breach is only the beginning. Here's what criminals may do next",
-          "link": "https://www.foxnews.com/tech/data-breach-beginning-what-criminals-may-do-next"
+          "title": "Lainey Wilson says 'it ain't me' as she and husband Duck Hodges struggle with dance move",
+          "link": "https://www.foxnews.com/entertainment/lainey-wilson-says-it-aint-me-she-husband-duck-hodges-struggle-dance-move"
         },
         {
-          "title": "Kentucky head coach Mark Pope does it again, takes full responsibility for bizarre inbounds play in OT loss",
-          "link": "https://www.foxnews.com/outkick-sports/kentucky-head-coach-mark-pope-takes-full-responsibility-bizarre-inbounds-play-ot-loss"
+          "title": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
+          "link": "https://www.foxnews.com/outkick-sports/colorado-drops-dominant-performance-questions-swirl-deion-sanders-future-program"
         },
         {
-          "title": "Mississippi high school phenom breaks state scoring record with an absurd amount of touchdowns",
-          "link": "https://www.foxnews.com/outkick-sports/mississippi-high-school-phenom-breaks-state-scoring-record-absurd-amount-touchdowns"
+          "title": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
+          "link": "https://www.foxnews.com/politics/fort-hood-terrorist-fights-texas-transfer-feds-call-last-minute-execution-challenge-meritless"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:26.343Z"
+      "updatedAt": "2026-11-29T00:21:22.644Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:26.411Z"
+      "updatedAt": "2026-11-29T00:21:22.718Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Canada new border entry laws, modeled after CBP, to go into effect in December",
-          "link": "https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/"
+          "title": "Beshear floats Ossoff to replace Schumer as majority leader",
+          "link": "https://thehill.com/homenews/senate/6246307-beshear-invokes-ossoff-senate-leader-race/"
         },
         {
-          "title": "France is facing a fiscal reckoning. The US should pay attention.",
-          "link": "https://thehill.com/opinion/finance/6242022-france-riots-us-fiscal-crisis/"
+          "title": "Sunday Shows preview: Huang's return rocks Capitol Hill; Congress has unfinished business before gaveling out",
+          "link": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/"
         },
         {
-          "title": "Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins",
-          "link": "https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/"
+          "title": "Pandemic-era rule letting House members vote by proxy could be headed for Supreme Court",
+          "link": "https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional/"
         },
         {
-          "title": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
-          "link": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/"
+          "title": "Trump says SEC's Atkins will make the use of the term 'SI' mandatory",
+          "link": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/"
         },
         {
-          "title": "Libraries are the last bastion of affordability",
-          "link": "https://thehill.com/opinion/congress-blog/economy-budget/6245553-public-library-funding-threatened/"
+          "title": "DSA leader calls idea of Ocasio-Cortez presidency 'exciting,' says 2028 plans aren't settled",
+          "link": "https://thehill.com/homenews/campaign/6246240-dsa-ocasio-cortez-2028-potential-run/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:27.191Z"
+      "updatedAt": "2026-11-29T00:21:23.001Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,25 +141,25 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:27.256Z"
+      "updatedAt": "2026-11-29T00:21:23.088Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-          "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale"
+          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
         },
         {
-          "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-          "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale"
+          "title": "A tech girlie’s Black Friday guide to fabulous nails",
+          "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"
         },
         {
-          "title": "Here’s what other Verge readers bought during Black Friday",
-          "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday"
+          "title": "People are pissed about Shrek 5’s new look",
+          "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
         },
         {
-          "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
+          "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+          "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale"
         },
         {
           "title": "Almost every great Black Friday deal is still happening this weekend",
@@ -167,7 +167,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:27.434Z"
+      "updatedAt": "2026-11-29T00:21:23.221Z"
     },
     "BBC World": {
       "items": [
@@ -201,37 +201,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:27.644Z"
+      "updatedAt": "2026-11-29T00:21:23.521Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+          "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+          "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
           "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          "title": "Ministers consider new funding to support terror victims",
+          "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-          "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:27.708Z"
+      "updatedAt": "2026-11-29T00:21:23.697Z"
     },
     "NY Times": {
       "items": [
@@ -244,20 +244,20 @@
           "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
         },
         {
-          "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html"
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
         },
         {
-          "title": "My Balloon Training for the Macy’s Thanksgiving Day Parade",
-          "link": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html"
+          "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+          "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
         },
         {
-          "title": "After Storms and Power Outages, Some Try Thanksgiving Do-Overs",
-          "link": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html"
+          "title": "Travelers Pack Caution and Patience as They Head to Airports",
+          "link": "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-28T18:45:27.770Z"
+      "updatedAt": "2026-11-29T00:21:23.745Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 59433.55,
-        "pct": -0.525904181923723
+        "price": 59176.4,
+        "pct": -1.9904535080542245
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-11-28T18:45:27.906Z"
+    "updatedAt": "2026-11-29T00:21:23.904Z"
   }
 }
