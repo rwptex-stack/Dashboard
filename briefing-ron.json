@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T00:21:23.904Z",
+  "fetchedAt": "2026-11-29T08:31:52.470Z",
   "feeds": {
     "MarketWatch": {
       "items": [
@@ -29,37 +29,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:22.533Z"
+      "updatedAt": "2026-11-29T08:31:51.038Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse",
-          "link": "https://www.foxnews.com/outkick-sports/ucla-college-football-playoff-sight-usc-made-sure-bruins-felt-every-bit-collapse"
+          "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+          "link": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
         },
         {
-          "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty",
-          "link": "https://www.foxnews.com/outkick-sports/clemson-south-carolina-benches-clearing-brawl-every-single-player-assessed-penalty"
+          "title": "Auburn ends Alabama’s 91-game streak and leaves the Crimson Tide begging for a CFP bid, as Big Ten goes crazy",
+          "link": "https://www.foxnews.com/outkick-sports/auburn-ends-alabama-91-game-streak-leaves-crimson-tide-begging-cfp-bid-big-ten-goes-crazy"
         },
         {
-          "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
-          "link": "https://www.foxnews.com/outkick-sports/wwe-pays-tribute-bronson-reed-survivor-series-wargames-new-details-emerge-death"
+          "title": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
+          "link": "https://www.foxnews.com/outkick-sports/washington-stuns-oregon-double-overtime-instant-classic-knocks-rival-out-big-ten-title-game-cfp"
         },
         {
-          "title": "Lainey Wilson says 'it ain't me' as she and husband Duck Hodges struggle with dance move",
-          "link": "https://www.foxnews.com/entertainment/lainey-wilson-says-it-aint-me-she-husband-duck-hodges-struggle-dance-move"
+          "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
+          "link": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-dead-85"
         },
         {
-          "title": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
-          "link": "https://www.foxnews.com/outkick-sports/colorado-drops-dominant-performance-questions-swirl-deion-sanders-future-program"
+          "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
+          "link": "https://www.foxnews.com/outkick-sports/michigans-day-went-bad-worse-post-game-chick-fil-a-caught-fire"
         },
         {
-          "title": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
-          "link": "https://www.foxnews.com/politics/fort-hood-terrorist-fights-texas-transfer-feds-call-last-minute-execution-challenge-meritless"
+          "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
+          "link": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:22.644Z"
+      "updatedAt": "2026-11-29T08:31:51.191Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,10 +89,22 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:22.718Z"
+      "updatedAt": "2026-11-29T08:31:51.307Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Georgia GOP chair blames Rick Jackson’s campaign for midterm loss",
+          "link": "https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/"
+        },
+        {
+          "title": "Trump says 'act of God' flooded DC golf course, continues to pressure federal judge to authorize his renovation",
+          "link": "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/"
+        },
+        {
+          "title": "Cohen regrets not running for reelection, says he 'could have won one of the districts for sure'",
+          "link": "https://thehill.com/homenews/house/6246347-steve-cohen-tennessee-redistricting-regret/"
+        },
         {
           "title": "Beshear floats Ossoff to replace Schumer as majority leader",
           "link": "https://thehill.com/homenews/senate/6246307-beshear-invokes-ossoff-senate-leader-race/"
@@ -100,22 +112,10 @@
         {
           "title": "Sunday Shows preview: Huang's return rocks Capitol Hill; Congress has unfinished business before gaveling out",
           "link": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/"
-        },
-        {
-          "title": "Pandemic-era rule letting House members vote by proxy could be headed for Supreme Court",
-          "link": "https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional/"
-        },
-        {
-          "title": "Trump says SEC's Atkins will make the use of the term 'SI' mandatory",
-          "link": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/"
-        },
-        {
-          "title": "DSA leader calls idea of Ocasio-Cortez presidency 'exciting,' says 2028 plans aren't settled",
-          "link": "https://thehill.com/homenews/campaign/6246240-dsa-ocasio-cortez-2028-potential-run/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:23.001Z"
+      "updatedAt": "2026-11-29T08:31:51.684Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:23.088Z"
+      "updatedAt": "2026-11-29T08:31:51.783Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Almost every great Black Friday deal is still available",
+          "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+        },
         {
           "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
           "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
@@ -160,93 +164,77 @@
         {
           "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
           "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale"
-        },
-        {
-          "title": "Almost every great Black Friday deal is still happening this weekend",
-          "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:23.221Z"
+      "updatedAt": "2026-11-29T08:31:51.931Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+          "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
           "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-          "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-          "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-          "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:23.521Z"
+      "updatedAt": "2026-11-29T08:31:52.130Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+          "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
           "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-          "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
           "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-          "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss"
+          "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+          "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ministers consider new funding to support terror victims",
-          "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          "title": "The Beach Boys co-founder Mike Love dies aged 85",
+          "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:23.697Z"
+      "updatedAt": "2026-11-29T08:31:52.173Z"
     },
     "NY Times": {
       "items": [
-        {
-          "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
-          "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html"
-        },
-        {
-          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-          "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
-        },
-        {
-          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
-        },
         {
           "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
           "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
@@ -254,10 +242,22 @@
         {
           "title": "Travelers Pack Caution and Patience as They Head to Airports",
           "link": "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html"
+        },
+        {
+          "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+          "link": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
+        },
+        {
+          "title": "On the Trail With Spain’s Prime Minister, as He Tries to Pull Out a Win",
+          "link": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html"
+        },
+        {
+          "title": "Spain’s Far-Right Era Ended in 1975. Will This Man Change That?",
+          "link": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-11-29T00:21:23.745Z"
+      "updatedAt": "2026-11-29T08:31:52.321Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 59176.4,
-        "pct": -1.9904535080542245
+        "price": 58859.13,
+        "pct": -2.515924621800583
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-11-29T00:21:23.904Z"
+    "updatedAt": "2026-11-29T08:31:52.469Z"
   }
 }
