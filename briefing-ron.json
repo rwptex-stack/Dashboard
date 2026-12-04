@@ -1,299 +1,299 @@
 {
-  "fetchedAt": "2026-12-03T11:10:44.781Z",
+  "fetchedAt": "2026-12-04T07:41:26.304Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-          "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+          "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+          "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
         },
         {
-          "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-          "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories"
+          "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+          "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
         },
         {
-          "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
-          "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-          "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
           "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
         },
         {
-          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-          "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+          "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+          "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+          "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:43.648Z"
+      "updatedAt": "2026-12-04T07:41:24.906Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
-          "link": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony"
+          "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
+          "link": "https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day"
         },
         {
-          "title": "WATCH: California Chick-fil-A drive-thru traffic jam takes a wild turn when police look inside the car",
-          "link": "https://www.foxnews.com/us/watch-california-chick-fil-a-drive-thru-traffic-jam-takes-wild-turn-when-police-look-inside-car"
+          "title": "Justin Tucker nails three field goals in his Chiefs debut as Kansas City snaps Rams' win streak",
+          "link": "https://www.foxnews.com/outkick-sports/justin-tucker-nails-three-field-goals-chiefs-debut-kansas-city-snaps-rams-win-streak"
         },
         {
-          "title": "MICHAEL RUIZ: Chef's Thanksgiving Eve beating exposes grim undercurrent in blue city's crime stats",
-          "link": "https://www.foxnews.com/us/michael-ruiz-chefs-thanksgiving-eve-beating-exposes-grim-undercurrent-blue-citys-crime-stats"
+          "title": "MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run",
+          "link": "https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run"
         },
         {
-          "title": "DEPROGRAMMED: Former pro-Palestinian activist’s awakening began with three words: Death to America",
-          "link": "https://www.foxnews.com/media/deprogrammed-former-pro-palestinian-activist-awakening-began-three-words-death-america"
+          "title": "Giants ace Logan Webb, other MLB pitchers and managers map out offseason as lockout clouds what’s next",
+          "link": "https://www.foxnews.com/outkick-sports/giants-ace-logan-webb-mlb-pitchers-managers-map-offseason-lockout-clouds-whats-next"
         },
         {
-          "title": "Trump’s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
-          "link": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat"
+          "title": "Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties",
+          "link": "https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties"
         },
         {
-          "title": "How Warren Buffett stayed mentally sharp all the way to age 96, according to experts",
-          "link": "https://www.foxnews.com/health/how-warren-buffett-stayed-mentally-sharp-age-96-according-experts"
+          "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
+          "link": "https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:43.761Z"
+      "updatedAt": "2026-12-04T07:41:25.126Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Take Politics Out of FAA Modernization and Just Get It Done",
-          "link": "https://www.realclearpolitics.com/infrastructure/links/take-politics-out-of-faa-modernization-and-just-get-it-done-2026-12-03"
+          "title": "Trump Accounts Will 'Raise a Generation of Owners'",
+          "link": "https://www.realclearpolitics.com/markets/links/trump-accounts-will-raise-a-generation-of-owners-2026-12-03"
         },
         {
-          "title": "The Case for Optimism and the Trouble With AI Doomers",
-          "link": "https://www.realclearpolitics.com/technology/links/the-case-for-optimism-and-the-trouble-with-ai-doomers-2026-12-03"
+          "title": "Blue Wave, Red Alert: Push To End Electoral College System",
+          "link": "https://www.realclearpolitics.com/presidential/links/blue-wave-red-alert-push-to-end-electoral-college-system-2026-12-03"
         },
         {
-          "title": "Pledge vs. Dark Money: Feel-Good Move Dems Will Regret",
-          "link": "https://www.realclearpolitics.com/presidential/links/pledge-vs-dark-money-feel-good-move-dems-will-regret-2026-12-03"
+          "title": "Trump Admin Plans Could Lead to Broad Changes to Diets",
+          "link": "https://www.realclearpolitics.com/executive/links/trump-admin-plans-could-lead-to-broad-changes-to-diets-2026-12-03"
         },
         {
-          "title": "How SCOTUS Can Defend Free Press",
-          "link": "https://www.realclearpolitics.com/supreme-court/links/how-scotus-can-defend-free-press-2026-12-02"
+          "title": "Schumer's Election Was the Right Thing To Do",
+          "link": "https://www.realclearpolitics.com/congress/links/schumers-election-was-the-right-thing-to-do-2026-12-03"
         },
         {
-          "title": "There Were So Many Versions of Michael Caine To Love",
-          "link": "https://www.realclearpolitics.com/uncategorized/links/there-were-so-many-versions-of-michael-caine-to-love-2026-12-02"
+          "title": "Bravo: Vance Slams Economic Unfairness for Young People",
+          "link": "https://www.realclearpolitics.com/executive/links/bravo-vance-slams-economic-unfairness-for-young-people-2026-12-03"
         },
         {
-          "title": "The Key Question of the Nvidia Scandal",
-          "link": "https://www.realclearpolitics.com/technology/links/the-key-question-of-the-nvidia-scandal-2026-12-02"
+          "title": "USAID Fighting Disinformation Was Not a Censorship Effort",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/usaid-fighting-disinformation-was-not-a-censorship-effort-2026-12-03"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:43.846Z"
+      "updatedAt": "2026-12-04T07:41:25.276Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Raskin previews oversight of Trump immigration in queries to ICE",
-          "link": "https://thehill.com/homenews/house/6255467-lawmakers-probe-ice-training/"
+          "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
+          "link": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/"
         },
         {
-          "title": "Fetterman defends Iran war: ‘It’s been important and it’s been effective’",
-          "link": "https://thehill.com/homenews/senate/6255826-john-fetterman-defends-iran-war/"
+          "title": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang",
+          "link": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/"
         },
         {
-          "title": "Huang denies chip diversion to China ahead of Senate Banking hearing",
-          "link": "https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/"
+          "title": "US military leaders press Congress to pass NDAA",
+          "link": "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/"
         },
         {
-          "title": "NSA calls for encryption update after AI security risk discoveries",
-          "link": "https://thehill.com/policy/technology/6255787-nsa-urges-pqc-transition/"
+          "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+          "link": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/"
         },
         {
-          "title": "Lawmakers more skeptical of Huang after hearing from Nvidia counsel",
-          "link": "https://thehill.com/policy/technology/6255763-lawmakers-skeptical-huang-nvidia-counsel/"
+          "title": "Senators put the screws on Huang",
+          "link": "https://thehill.com/newsletters/technology/6258636-nvidia-ceo-jensen-huang-heated-testimony/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:44.021Z"
+      "updatedAt": "2026-12-04T07:41:25.591Z"
     },
     "Ars Technica": {
       "items": [
         {
-          "title": "Amazon just broke its own record for the largest launch contract in history",
-          "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+          "title": "The NSA's six steps to prepare for post-quantum cryptography",
+          "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
         },
         {
-          "title": "Here's what we know about China's recent test of a space weapon",
-          "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+          "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+          "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
         },
         {
-          "title": "Our 24 favorite Michael Caine performances",
-          "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
+          "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+          "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
         },
         {
-          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-          "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/"
+          "title": "Two intact royal tombs discovered in Guatemalan jungle",
+          "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
         },
         {
-          "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-          "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+          "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+          "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:44.150Z"
+      "updatedAt": "2026-12-04T07:41:25.738Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
         },
         {
-          "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-          "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+          "title": "Silicon Valley, is this your king?",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
         },
         {
-          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-          "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
         },
         {
-          "title": "The iPhone Duo might have more hinge issues",
-          "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+          "title": "9 big moments from Jensen Huang’s hearing",
+          "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
         },
         {
-          "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-          "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
+          "title": "Congress to Jensen: Seriously?",
+          "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:44.216Z"
+      "updatedAt": "2026-12-04T07:41:25.815Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Record-breaking El Niño pushes global temperatures to new heights",
-          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-          "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
+          "title": "Number of billionaires hits record high, banking giant says",
+          "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Norway ousts Nobel Peace Prize chair in rare move",
-          "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+          "title": "New York City to ban fast e-bikes after fatal crashes",
+          "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:44.526Z"
+      "updatedAt": "2026-12-04T07:41:26.013Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
-          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+          "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+          "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Duke and Duchess of Sussex denied extra police protection",
-          "link": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss"
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Prince Harry's bid for publicly funded security in UK rejected",
-          "link": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss"
+          "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+          "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-          "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+          "title": "Watch: Packages stolen from doorways tracked by BBC",
+          "link": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:44.572Z"
+      "updatedAt": "2026-12-04T07:41:26.135Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.",
-          "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html"
+          "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+          "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html"
         },
         {
-          "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
-          "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"
+          "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+          "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html"
         },
         {
-          "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
-          "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html"
+          "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+          "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html"
         },
         {
-          "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
-          "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
         },
         {
-          "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-          "link": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"
+          "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+          "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-03T11:10:44.633Z"
+      "updatedAt": "2026-12-04T07:41:26.193Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7401.26,
-        "pct": 2.7797180704587787
+        "price": 7405.98,
+        "pct": 3.1074319413931626
       },
       {
         "name": "Dow Jones",
-        "price": 51257.32,
-        "pct": 2.4763138586168827
+        "price": 51156.87,
+        "pct": 1.940738836596903
       },
       {
         "name": "Nasdaq",
-        "price": 24689.012,
-        "pct": 4.025830112153509
+        "price": 24773.02,
+        "pct": 5.0336219250566065
       },
       {
         "name": "Gold",
-        "price": 3761.7,
-        "pct": 2.616072889955798
+        "price": 3663.3,
+        "pct": -0.06819793769436412
       },
       {
         "name": "Bitcoin",
-        "price": 52664,
-        "pct": -12.167356210070116
+        "price": 51219.89,
+        "pct": -13.967712795994878
       },
       {
         "name": "SpaceX",
-        "price": 139.87,
-        "pct": 11.175582227167952
+        "price": 138.74,
+        "pct": 8.866917765222858
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-03T11:10:44.781Z"
+    "updatedAt": "2026-12-04T07:41:26.304Z"
   }
 }
