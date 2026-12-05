@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-04T22:51:08.576Z",
+  "fetchedAt": "2026-12-05T03:56:36.516Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Bundle up for less with coat and jacket deals from Amazon, Levi's, Macy's and more",
-          "link": "https://www.foxnews.com/deals/winter-outerwear-deals"
+          "title": "Brock Purdy does not travel with 49ers as wife is expecting their second child: reports",
+          "link": "https://www.foxnews.com/outkick-sports/brock-purdy-not-travel-49ers-wife-expecting-second-child-reports"
         },
         {
-          "title": "Fenway Sports Group reportedly made an unsolicited bid to buy the Boston Bruins and TD Garden",
-          "link": "https://www.foxnews.com/outkick-sports/fenway-sports-group-reportedly-made-unsolicited-bid-buy-boston-bruins-td-garden"
+          "title": "Cowboys owner Jerry Jones believes 'we haven't seen the last of Troy' Aikman as TV broadcaster",
+          "link": "https://www.foxnews.com/outkick-sports/cowboys-owner-jerry-jones-believes-we-havent-seen-last-troy-aikman-tv-broadcaster"
         },
         {
-          "title": "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows",
-          "link": "https://www.foxnews.com/health/weekly-alcohol-drink-count-could-impact-lifespan-unexpected-way-data-shows"
+          "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+          "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget"
         },
         {
-          "title": "Lego gift ideas for families, kids, collectors and longtime fans",
-          "link": "https://www.foxnews.com/lifestyle/lego-gifts-families-kids-collectors-longtime-fans"
+          "title": "Bomb threat forces evacuation of New York City Jewish school just hours before Hanukkah",
+          "link": "https://www.foxnews.com/media/bomb-threat-forces-evacuation-new-york-city-jewish-school-hours-before-hanukkah"
         },
         {
-          "title": "Josh Hart apologizes to wife, all Black women for a joke about marrying Black women",
-          "link": "https://www.foxnews.com/outkick-sports/josh-hart-apologizes-wife-black-women-joke-marrying-black-women"
+          "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
+          "link": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report"
         },
         {
-          "title": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf",
-          "link": "https://www.foxnews.com/outkick-sports/tiger-woods-sits-last-place-hero-world-challenge-insists-far-done-return-pro-golf"
+          "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
+          "link": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:06.998Z"
+      "updatedAt": "2026-12-05T03:56:34.565Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,36 +59,40 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.078Z"
+      "updatedAt": "2026-12-05T03:56:34.629Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "ICE-involved shooting reported in San Antonio",
-          "link": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/"
+          "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+          "link": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/"
         },
         {
-          "title": "Person shot by ICE agent in San Antonio, police say",
-          "link": "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/"
+          "title": "Cruz defends Huang, breaking with Senate colleagues",
+          "link": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/"
         },
         {
-          "title": "Watch live: Trump gives remarks at Reagan National Defense Forum",
-          "link": "https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reagan-national-defense-forum-california-remarks/"
+          "title": "Read: Huang's over 250-page testimony from his closed-door House hearing",
+          "link": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/"
         },
         {
-          "title": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
-          "link": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/"
+          "title": "Trump renames California forest, peak for John Wayne",
+          "link": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/"
         },
         {
-          "title": "Trump praises Lutnick amid Nvidia scrutiny",
-          "link": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/"
+          "title": "Pentagon eyes power plants, data centers at Forts Bragg, Hood and 7 other sites",
+          "link": "https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.665Z"
+      "updatedAt": "2026-12-05T03:56:35.480Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        },
         {
           "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
           "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
@@ -104,17 +108,25 @@
         {
           "title": "Chrome will stop trusting popular HTTPS certificates in March",
           "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
-        },
-        {
-          "title": "Ars Live: How to make sure AI benefits society",
-          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.735Z"
+      "updatedAt": "2026-12-05T03:56:35.529Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+        },
+        {
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        },
+        {
+          "title": "Drugs aren’t good for everyone",
+          "link": "https://www.theverge.com/tldr/1050779/dare-for-adults"
+        },
         {
           "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
           "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
@@ -122,22 +134,10 @@
         {
           "title": "The Verge’s 2026 holiday gift guide",
           "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
-        },
-        {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-        },
-        {
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
-        },
-        {
-          "title": "Sonos adds iPhone home screen widgets to its iOS app",
-          "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.793Z"
+      "updatedAt": "2026-12-05T03:56:35.608Z"
     },
     "BBC World": {
       "items": [
@@ -171,63 +171,63 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.857Z"
+      "updatedAt": "2026-12-05T03:56:35.639Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-          "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 200 times in closed-door testimony",
+          "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-          "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss"
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Five killed in explosion at Russian nuclear centre, officials say",
           "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
-          "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
-          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+          "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+          "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Girl dies after Channel small boat crossing attempt",
+          "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.864Z"
+      "updatedAt": "2026-12-05T03:56:35.658Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
-          "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html"
+          "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+          "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
         },
         {
-          "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
-          "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+          "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
+          "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html"
         },
         {
           "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
           "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
         },
         {
-          "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
-          "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
-        },
-        {
           "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
           "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+        },
+        {
+          "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
+          "link": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:07.917Z"
+      "updatedAt": "2026-12-05T03:56:35.689Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:08.050Z"
+      "updatedAt": "2026-12-05T03:56:35.785Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,10 +317,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:08.483Z"
+      "updatedAt": "2026-12-05T03:56:36.430Z"
     },
     "Booooooom": {
       "items": [
+        {
+          "title": "“Memories under the sun” by Artist Andrea Evangelou",
+          "link": "https://www.booooooom.com/2026/12/04/memories-under-the-sun-by-artist-andrea-evangelou/"
+        },
         {
           "title": "“Rear Seat Diaries” by Photographer Ralph Milewski",
           "link": "https://www.booooooom.com/2026/12/03/rear-seat-diaries-by-photographer-ralph-milewski/"
@@ -340,14 +344,10 @@
         {
           "title": "Illustrator Spotlight: Henry Boon",
           "link": "https://www.booooooom.com/2026/11/27/illustrator-spotlight-henry-boon/"
-        },
-        {
-          "title": "Artist Spotlight: Philippa Brück",
-          "link": "https://www.booooooom.com/2026/11/26/artist-spotlight-philippa-bruck/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-04T22:51:08.576Z"
+      "updatedAt": "2026-12-05T03:56:36.516Z"
     }
   }
 }
