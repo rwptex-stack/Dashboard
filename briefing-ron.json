@@ -1,8 +1,24 @@
 {
-  "fetchedAt": "2026-12-05T16:58:00.180Z",
+  "fetchedAt": "2026-12-05T23:04:19.848Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+          "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+        },
+        {
+          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+          "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+          "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+        },
         {
           "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
           "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
@@ -10,26 +26,10 @@
         {
           "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
           "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-          "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-          "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-          "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-          "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:58.060Z"
+      "updatedAt": "2026-12-05T23:04:18.251Z"
     },
     "Fox News": {
       "items": [
@@ -38,28 +38,28 @@
           "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
         },
         {
-          "title": "Grassley warns new Trump DOJ policy could hamper fraud fight, cites bankrupt $1B Obama-era solar plant",
-          "link": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant"
+          "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Wake Forest vs Miami",
+          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-ahead-wake-forest-vs-miami"
         },
         {
-          "title": "Millions flocking to Las Vegas even amid skyrocketing room rates",
-          "link": "https://www.foxnews.com/travel/millions-flocking-las-vegas-even-amid-skyrocketing-room-rates"
+          "title": "'Charlie's Angels' star Jaclyn Smith tears up telling fans not to 'postpone happiness' after her cancer battle",
+          "link": "https://www.foxnews.com/entertainment/charlies-angels-star-jaclyn-smith-tears-up-telling-fans-not-postpone-happiness-after-cancer-battle"
         },
         {
-          "title": "Test your pop culture: From Hollywood to the Heartland",
-          "link": "https://www.foxnews.com/entertainment/test-your-pop-culture-from-hollywood-heartland-34"
+          "title": "Brock Purdy reportedly joining 49ers as he and wife await birth of second child, set to play on Sunday",
+          "link": "https://www.foxnews.com/outkick-sports/brock-purdy-joining-49ers-wife-await-birth-second-child-play-sunday"
         },
         {
-          "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-          "link": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage"
+          "title": "‘90 Day Fiancé’ alum Leida Margaretha charged with reckless homicide in 5-week-old daughter’s death",
+          "link": "https://www.foxnews.com/entertainment/90-day-fiance-alum-leida-margaretha-charged-reckless-homicide-5-week-old-daughters-death"
         },
         {
-          "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
-          "link": "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts"
+          "title": "Crowds gather in Cincinnati to honor Fiona the hippopotamus after habitat safety changes",
+          "link": "https://www.foxnews.com/us/crowds-gather-cincinnati-honor-fiona-hippopotamus-habitat-safety-changes"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:58.290Z"
+      "updatedAt": "2026-12-05T23:04:18.533Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,38 +89,42 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:58.410Z"
+      "updatedAt": "2026-12-05T23:04:18.643Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Hasan files last-minute Supreme Court push to delay execution",
-          "link": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/"
+          "title": "Shrinking US population projection linked to Trump policies sparks alarm",
+          "link": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/"
         },
         {
-          "title": "Top Rubio adviser leaving State Department",
-          "link": "https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-department/"
+          "title": "Turning Point USA to build new campus Kirk planned before assassination",
+          "link": "https://thehill.com/blogs/blog-briefing-room/6261591-tpusa-expands-phoenix-headquarters/"
         },
         {
-          "title": "Congressional hearings grab headlines, but lawsuits are the real risk",
-          "link": "https://thehill.com/opinion/judiciary/6259147-congressional-investigations-legal-risk/"
+          "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
+          "link": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/"
         },
         {
-          "title": "Luigi Mangione asks judge to cap prison sentence at 25 years",
-          "link": "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/"
+          "title": "Newsom, Trump trade taunts over California death sentence commutations",
+          "link": "https://thehill.com/homenews/administration/6261530-newsom-trump-death-row-clash/"
         },
         {
-          "title": "Zacharia congratulates Waltz on press secretary role: 'Trump chose the right man'",
-          "link": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/"
+          "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
+          "link": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:59.086Z"
+      "updatedAt": "2026-12-05T23:04:19.062Z"
     },
     "Ars Technica": {
       "items": [
         {
-          "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+          "title": "US official: China tested a new kind of space weapon nobody else has",
+          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+        },
+        {
+          "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
           "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
         },
         {
@@ -134,45 +138,45 @@
         {
           "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
           "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
-        },
-        {
-          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:59.242Z"
+      "updatedAt": "2026-12-05T23:04:19.157Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-          "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale"
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
         },
         {
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
         },
         {
-          "title": "Solitaire is having a moment",
-          "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026"
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
         },
         {
-          "title": "A great new app for saving almost anything",
-          "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer"
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
         },
         {
-          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+          "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+          "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:59.384Z"
+      "updatedAt": "2026-12-05T23:04:19.269Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -180,84 +184,80 @@
           "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
           "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Highway tunnel fire in China kills 26, state media reports",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-          "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
+          "title": "Trump renames California forest after film star John Wayne",
+          "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:59.529Z"
+      "updatedAt": "2026-12-05T23:04:19.341Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
           "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Man Utd game goes ahead after fan protest blocked team bus",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-          "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "After the Burnham bounce, is this week the government's first wobble?",
           "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Two men die in Channel crossing after girl's death",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:59.557Z"
+      "updatedAt": "2026-12-05T23:04:19.408Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-          "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+          "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
         },
         {
-          "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-          "link": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
+          "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
+          "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html"
         },
         {
-          "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-          "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html"
+          "title": "The Americans Who Are Giving Up on Polarized Politics",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html"
         },
         {
-          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-          "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+          "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html"
         },
         {
-          "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-          "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html"
+          "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T16:57:59.748Z"
+      "updatedAt": "2026-12-05T23:04:19.567Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 43275.29,
-        "pct": -27.416736442853868
+        "price": 42836.53,
+        "pct": -28.15264445683444
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-05T16:58:00.180Z"
+    "updatedAt": "2026-12-05T23:04:19.848Z"
   }
 }
