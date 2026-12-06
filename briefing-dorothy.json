@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T02:06:22.652Z",
+  "fetchedAt": "2026-12-06T11:05:13.418Z",
   "feeds": {
     "Fox News": {
       "items": [
@@ -8,31 +8,35 @@
           "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
         },
         {
-          "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-          "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california"
+          "title": "American Culture Quiz: Test yourself on midnight munchies and tipping traditions",
+          "link": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions"
         },
         {
-          "title": "Georgia owned Atlanta one last time, leaving Arch Manning and Texas to sweat a CFP rankings drop out of Top 4",
-          "link": "https://www.foxnews.com/outkick-sports/georgia-owned-atlanta-one-last-time-leaving-arch-manning-texas-sweat-cfp-rankings-drop-top-4"
+          "title": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
+          "link": "https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury"
         },
         {
-          "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
-          "link": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests"
+          "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
+          "link": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud"
         },
         {
-          "title": "Best Sportsbook Promos for Israel Adesanya vs Roman Kopylov: Claim $2000+ in Bonuses",
-          "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-israel-adesanya-vs-roman-kopylov-claim-2000-bonuses"
+          "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+          "link": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana"
         },
         {
-          "title": "WEIGH IN! Man grabs first class for himself, leaves family behind in economy: Would you do that?",
-          "link": "https://www.foxnews.com/travel/weigh-in-man-grabs-first-class-himself-leaves-family-behind-economy-would-you-do-that"
+          "title": "Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff",
+          "link": "https://www.foxnews.com/outkick-sports/indiana-tops-ucla-win-second-straight-big-ten-title-punches-ticket-college-football-playoff"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:20.422Z"
+      "updatedAt": "2026-12-06T11:05:12.960Z"
     },
     "Real Clear Politics": {
       "items": [
+        {
+          "title": "The Hidden Cost of Getting Everything Right",
+          "link": "https://www.realclearpolitics.com/technology/links/the-hidden-cost-of-getting-everything-right-2026-12-06"
+        },
         {
           "title": "The Spanish Right Wins, & Francisco Franco Is Still Dead",
           "link": "https://www.realclearpolitics.com/europe/links/the-spanish-right-wins-francisco-franco-is-still-dead-2026-12-05"
@@ -52,17 +56,21 @@
         {
           "title": "The Risks of 'Medicare for All'",
           "link": "https://www.realclearpolitics.com/health-care/links/the-risks-of-medicare-for-all-2026-12-05"
-        },
-        {
-          "title": "Nvidia Spy Scandal Revealed the AI Arms Race of Our Time",
-          "link": "https://www.realclearpolitics.com/technology/links/nvidia-spy-scandal-revealed-the-ai-arms-race-of-our-time-2026-12-05"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:20.480Z"
+      "updatedAt": "2026-12-06T11:05:12.989Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Democratic governors pick Hobbs to lead their campaign arm",
+          "link": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+        },
+        {
+          "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+          "link": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
+        },
         {
           "title": "US military investigating if friendly fire downed F-16 near Iran",
           "link": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
@@ -74,18 +82,10 @@
         {
           "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
           "link": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/"
-        },
-        {
-          "title": "Shrinking US population projection linked to Trump policies sparks alarm",
-          "link": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/"
-        },
-        {
-          "title": "Turning Point USA to build new campus Kirk planned before assassination",
-          "link": "https://thehill.com/blogs/blog-briefing-room/6261591-tpusa-expands-phoenix-headquarters/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:21.399Z"
+      "updatedAt": "2026-12-06T11:05:13.125Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:21.475Z"
+      "updatedAt": "2026-12-06T11:05:13.147Z"
     },
     "The Verge": {
       "items": [
@@ -137,13 +137,25 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:21.811Z"
+      "updatedAt": "2026-12-06T11:05:13.173Z"
     },
     "BBC World": {
       "items": [
         {
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "US military executes Fort Hood attacker by firing squad",
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -156,81 +168,73 @@
         {
           "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
           "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Hezbollah says it is launching political movement to defend its existence",
-          "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump renames California forest after film star John Wayne",
-          "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:21.916Z"
+      "updatedAt": "2026-12-06T11:05:13.192Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "Criticism grows of BBC licence fee proposal as decision due within weeks",
+          "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Two British men freed after 18 years in Dubai prison",
+          "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "US military executes Fort Hood attacker by firing squad",
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-          "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Watch: What we know about attack on Pakistan mine",
-          "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Two men die in Channel crossing after girl's death",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+          "title": "I let an AI agent organise my life and it became weirdly protective of me",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:21.956Z"
+      "updatedAt": "2026-12-06T11:05:13.199Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-          "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
+          "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+        },
+        {
+          "title": "A Timeline of Chuck Schumer’s Long Political Career",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html"
+        },
+        {
+          "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+          "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html"
         },
         {
           "title": "The Firing Squad Execution of the Fort Hood Killer",
           "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html"
         },
         {
-          "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-          "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html"
-        },
-        {
-          "title": "The Americans Who Are Giving Up on Polarized Politics",
-          "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html"
-        },
-        {
-          "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
-          "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html"
+          "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+          "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:22.037Z"
+      "updatedAt": "2026-12-06T11:05:13.217Z"
     },
     "ARTNews": {
       "items": [
+        {
+          "title": "Is the Left Finally Funny?",
+          "link": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/"
+        },
         {
           "title": "Pioneer Works Cancels Annual Book Fair Press Play As Palantir Fallout Mounts",
           "link": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/"
@@ -250,14 +254,10 @@
         {
           "title": "Frédéric Rouzaud of Champagne House Maison Louis Roederer on Helping Emerging Artists Find Lasting Audiences",
           "link": "https://www.artnews.com/art-news/news/art-week-nyc-maison-louis-roederer-champagne-frederic-rouzaud-patronage-1234809069/"
-        },
-        {
-          "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
-          "link": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:22.138Z"
+      "updatedAt": "2026-12-06T11:05:13.247Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:22.559Z"
+      "updatedAt": "2026-12-06T11:05:13.356Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T02:06:22.652Z"
+      "updatedAt": "2026-12-06T11:05:13.418Z"
     }
   }
 }
