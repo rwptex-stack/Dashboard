@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-06T16:17:46.977Z",
+  "fetchedAt": "2026-12-06T23:09:49.510Z",
   "feeds": {
     "MarketWatch": {
       "items": [
-        {
-          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-          "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-          "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
-        },
-        {
-          "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-          "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-          "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories"
-        },
         {
           "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
           "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
         },
         {
-          "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-          "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
+          "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+          "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+          "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
+        },
+        {
+          "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+          "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+          "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:45.973Z"
+      "updatedAt": "2026-12-06T23:09:47.643Z"
     },
     "Fox News": {
       "items": [
@@ -38,87 +38,91 @@
           "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
         },
         {
-          "title": "FanDuel Promo Code: Bet $5, Get $200 on Any NFL Week 13 Game",
-          "link": "https://www.foxnews.com/outkick-betting/fanduel-promo-code-bet-5-get-200-any-nfl-week-13-game"
+          "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
+          "link": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him"
         },
         {
-          "title": "BetMGM Bonus Code FOXNEWS: Claim $1500 First Bet Cover for the 1pm NFL KickOffs",
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-1pm-nfl-kickoffs"
+          "title": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
+          "link": "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement"
         },
         {
-          "title": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks for the 1pm NFL Slate",
-          "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-get-200-bonus-4x-free-picks-1pm-nfl-slate"
+          "title": "Visitors blast sudden $23 entry fee at iconic coastal landmark as 'pure greed'",
+          "link": "https://www.foxnews.com/travel/visitors-blast-sudden-23-entry-fee-iconic-coastal-landmark-pure-greed"
         },
         {
-          "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get up to $1000 in FanCash for Giants vs 49ers",
-          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-get-up-1000-fancash-giants-vs-49ers"
+          "title": "Rob Gronkowski roasts Tom Brady over viral Thanksgiving field goal call: 'Are we going to hear any more?'",
+          "link": "https://www.foxnews.com/outkick-sports/rob-gronkowski-roasts-tom-brady-viral-thanksgiving-field-goal-call-hear-more"
         },
         {
-          "title": "Tunnel brawl spoils UTSA's overtime win over North Texas in conference title game with CFP hopes on the line",
-          "link": "https://www.foxnews.com/outkick-sports/tunnel-brawl-spoils-utsa-overtime-win-north-texas-conference-title-game-cfp-hopes-line"
+          "title": "Cleveland Browns linebacker Carson Schwesinger taken by ambulance to hospital with multiple leg fractures",
+          "link": "https://www.foxnews.com/outkick-sports/cleveland-browns-linebacker-carson-schwesinger-taken-ambulance-hospital-multiple-leg-fractures"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.097Z"
+      "updatedAt": "2026-12-06T23:09:47.816Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Congress Comes Alive Over Grand Theft Chips",
-          "link": "https://www.realclearpolitics.com/congress/links/congress-comes-alive-over-grand-theft-chips-2026-12-06"
+          "title": "Djambi",
+          "link": "https://www.realclearpolitics.com/asia/links/djambi-2026-12-06"
         },
         {
-          "title": "America Can't Afford Amnesty for Illegal Immigration",
-          "link": "https://www.realclearpolitics.com/congress/links/america-cant-afford-amnesty-for-illegal-immigration-2026-12-06"
+          "title": "What I Learned From Henry Kissinger",
+          "link": "https://www.realclearpolitics.com/local-elections/links/what-i-learned-from-henry-kissinger-2026-12-06"
         },
         {
-          "title": "The End of Big Green and a Huge Victory for the Nation",
-          "link": "https://www.realclearpolitics.com/congress/links/the-end-of-big-green-and-a-huge-victory-for-the-nation-2026-12-06"
+          "title": "The EU's Warning",
+          "link": "https://www.realclearpolitics.com/trade/links/the-eus-warning-2026-12-06"
         },
         {
-          "title": "'Most Disliked Guy': Senators Prepare To Grill Lutnick",
-          "link": "https://www.realclearpolitics.com/executive/links/most-disliked-guy-senators-prepare-to-grill-lutnick-2026-12-06"
+          "title": "Tariffs Won't Bring Back American Manufacturing",
+          "link": "https://www.realclearpolitics.com/trade/links/tariffs-wont-bring-back-american-manufacturing-2026-12-06"
         },
         {
-          "title": "Strickland's Plan To Rebuild the California GOP",
-          "link": "https://www.realclearpolitics.com/republican-party/links/stricklands-plan-to-rebuild-the-california-gop-2026-12-06"
+          "title": "New York City's Subway Violence Scourge",
+          "link": "https://www.realclearpolitics.com/crime/links/new-york-citys-subway-violence-scourge-2026-12-06"
         },
         {
-          "title": "Iran History Revealed: Where's the Outrage?",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/iran-history-revealed-wheres-the-outrage-2026-12-06"
+          "title": "Trump Names Mountain, National Forest After John Wayne",
+          "link": "https://www.realclearpolitics.com/cultural-issues/links/trump-names-mountain-national-forest-after-john-wayne-2026-12-06"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.166Z"
+      "updatedAt": "2026-12-06T23:09:47.964Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "What the 2026 'super' El Niño means for weather in 2027",
-          "link": "https://thehill.com/policy/energy-environment/6069880-what-the-2026-super-el-nino-means-for-weather-in-2027/"
+          "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+          "link": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
         },
         {
-          "title": "DC’s new law will actually make its rat problem worse",
-          "link": "https://thehill.com/opinion/campaign/6258087-rat-poison-wildlife-epidemic/"
+          "title": "Israel says it killed Hamas commander in Gaza strike",
+          "link": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/"
         },
         {
-          "title": "Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio",
-          "link": "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/"
+          "title": "This week on the Hill: Lawmakers race to meet government funding deadline",
+          "link": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/"
         },
         {
-          "title": "El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’",
-          "link": "https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/"
+          "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
+          "link": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/"
         },
         {
-          "title": "The controversy behind Musk’s million-satellite data center constellation",
-          "link": "https://thehill.com/opinion/technology/6259861-musk-space-data-center-controversy/"
+          "title": "Scott wants to 'turn New York red' after Schumer retirement",
+          "link": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.417Z"
+      "updatedAt": "2026-12-06T23:09:48.501Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+        },
         {
           "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
           "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
@@ -134,17 +138,25 @@
         {
           "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
           "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-        },
-        {
-          "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-          "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.497Z"
+      "updatedAt": "2026-12-06T23:09:48.650Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        },
+        {
+          "title": "The uncredited father of the CD has died",
+          "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+        },
+        {
+          "title": "YouTube is demonetizing AI music",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        },
         {
           "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
           "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
@@ -152,22 +164,10 @@
         {
           "title": "There are too many yearly app recaps",
           "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
-        },
-        {
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-        },
-        {
-          "title": "Yo, one of the most pointless apps ever, is back",
-          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
-        },
-        {
-          "title": "Fortnite launches its ‘next era’ with a new way to play",
-          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.596Z"
+      "updatedAt": "2026-12-06T23:09:48.792Z"
     },
     "BBC World": {
       "items": [
@@ -176,35 +176,39 @@
           "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Hamas military chief killed in overnight Gaza strike",
           "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+          "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+          "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'Cutting contact with my family was devastating, but I found peace'",
-          "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Chicago Med star Marlyne Barrett dies aged 48",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+          "title": "Gambian president wins third term in tight election",
+          "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.779Z"
+      "updatedAt": "2026-12-06T23:09:49.035Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
           "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
@@ -222,42 +226,38 @@
           "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "One year on from Bondi Beach shooting, Australia remembers",
-          "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "I let an AI agent organise my life and it became weirdly protective of me",
-          "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss"
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.806Z"
+      "updatedAt": "2026-12-06T23:09:49.162Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+          "title": "Here are 5 things to know about Gadi Eisenkot.",
+          "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot"
         },
         {
-          "title": "A Timeline of Chuck Schumer’s Long Political Career",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html"
+          "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html"
         },
         {
-          "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
-          "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html"
+          "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
         },
         {
-          "title": "The Firing Squad Execution of the Fort Hood Killer",
-          "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html"
+          "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html"
         },
         {
-          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+          "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T16:17:46.834Z"
+      "updatedAt": "2026-12-06T23:09:49.308Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 46537.52,
-        "pct": -20.94597009525992
+        "price": 46254.65,
+        "pct": -21.42648589066873
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-06T16:17:46.977Z"
+    "updatedAt": "2026-12-06T23:09:49.510Z"
   }
 }
