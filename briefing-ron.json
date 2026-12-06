@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T23:04:19.848Z",
+  "fetchedAt": "2026-12-06T06:58:38.340Z",
   "feeds": {
     "MarketWatch": {
       "items": [
@@ -29,7 +29,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:18.251Z"
+      "updatedAt": "2026-12-06T06:58:36.477Z"
     },
     "Fox News": {
       "items": [
@@ -38,28 +38,28 @@
           "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
         },
         {
-          "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Wake Forest vs Miami",
-          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-ahead-wake-forest-vs-miami"
+          "title": "Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff",
+          "link": "https://www.foxnews.com/outkick-sports/indiana-tops-ucla-win-second-straight-big-ten-title-punches-ticket-college-football-playoff"
         },
         {
-          "title": "'Charlie's Angels' star Jaclyn Smith tears up telling fans not to 'postpone happiness' after her cancer battle",
-          "link": "https://www.foxnews.com/entertainment/charlies-angels-star-jaclyn-smith-tears-up-telling-fans-not-postpone-happiness-after-cancer-battle"
+          "title": "Kansas coach Bill Self undergoes heart procedure, will miss the team's next game",
+          "link": "https://www.foxnews.com/outkick-sports/kansas-coach-bill-self-undergoes-heart-procedure-miss-teams-next-game"
         },
         {
-          "title": "Brock Purdy reportedly joining 49ers as he and wife await birth of second child, set to play on Sunday",
-          "link": "https://www.foxnews.com/outkick-sports/brock-purdy-joining-49ers-wife-await-birth-second-child-play-sunday"
+          "title": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired",
+          "link": "https://www.foxnews.com/entertainment/stephen-baldwin-sean-penn-called-sobriety-sign-weakness-got-fired"
         },
         {
-          "title": "‘90 Day Fiancé’ alum Leida Margaretha charged with reckless homicide in 5-week-old daughter’s death",
-          "link": "https://www.foxnews.com/entertainment/90-day-fiance-alum-leida-margaretha-charged-reckless-homicide-5-week-old-daughters-death"
+          "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+          "link": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly"
         },
         {
-          "title": "Crowds gather in Cincinnati to honor Fiona the hippopotamus after habitat safety changes",
-          "link": "https://www.foxnews.com/us/crowds-gather-cincinnati-honor-fiona-hippopotamus-habitat-safety-changes"
+          "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+          "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:18.533Z"
+      "updatedAt": "2026-12-06T06:58:36.660Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:18.643Z"
+      "updatedAt": "2026-12-06T06:58:36.799Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Shrinking US population projection linked to Trump policies sparks alarm",
-          "link": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/"
+          "title": "Democratic governors pick Hobbs to lead their campaign arm",
+          "link": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
         },
         {
-          "title": "Turning Point USA to build new campus Kirk planned before assassination",
-          "link": "https://thehill.com/blogs/blog-briefing-room/6261591-tpusa-expands-phoenix-headquarters/"
+          "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+          "link": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
         },
         {
-          "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
-          "link": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/"
+          "title": "US military investigating if friendly fire downed F-16 near Iran",
+          "link": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
         },
         {
-          "title": "Newsom, Trump trade taunts over California death sentence commutations",
-          "link": "https://thehill.com/homenews/administration/6261530-newsom-trump-death-row-clash/"
+          "title": "EPA concludes Army's munitions detonation in Iowa 'not a lead deposition event'",
+          "link": "https://thehill.com/policy/energy-environment/6261705-iowa-army-munitions-blast-results/"
         },
         {
-          "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
-          "link": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/"
+          "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
+          "link": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:19.062Z"
+      "updatedAt": "2026-12-06T06:58:37.597Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:19.157Z"
+      "updatedAt": "2026-12-06T06:58:37.711Z"
     },
     "The Verge": {
       "items": [
@@ -167,13 +167,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:19.269Z"
+      "updatedAt": "2026-12-06T06:58:37.828Z"
     },
     "BBC World": {
       "items": [
         {
           "title": "US military executes Fort Hood attacker by firing squad",
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -184,7 +188,7 @@
           "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
           "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -192,16 +196,12 @@
           "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
           "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump renames California forest after film star John Wayne",
-          "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:19.341Z"
+      "updatedAt": "2026-12-06T06:58:38.022Z"
     },
     "BBC News": {
       "items": [
@@ -210,28 +210,28 @@
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-          "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+          "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-          "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+          "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
+          "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "After the Burnham bounce, is this week the government's first wobble?",
-          "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss"
+          "title": "Chaos and confusion at the Man United game that almost didn't happen",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Two men die in Channel crossing after girl's death",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:19.408Z"
+      "updatedAt": "2026-12-06T06:58:38.065Z"
     },
     "NY Times": {
       "items": [
@@ -240,8 +240,12 @@
           "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
         },
         {
-          "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-          "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html"
+          "title": "The Firing Squad Execution of the Fort Hood Killer",
+          "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html"
+        },
+        {
+          "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+          "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html"
         },
         {
           "title": "The Americans Who Are Giving Up on Polarized Politics",
@@ -250,14 +254,10 @@
         {
           "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
           "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html"
-        },
-        {
-          "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
-          "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-05T23:04:19.567Z"
+      "updatedAt": "2026-12-06T06:58:38.178Z"
     }
   },
   "indices": {
@@ -280,12 +280,12 @@
       {
         "name": "Gold",
         "price": 3783.3,
-        "pct": 3.2053030716351136
+        "pct": 4.289219064420993
       },
       {
         "name": "Bitcoin",
-        "price": 42836.53,
-        "pct": -28.15264445683444
+        "price": 43686.78,
+        "pct": -25.788567750026193
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-05T23:04:19.848Z"
+    "updatedAt": "2026-12-06T06:58:38.340Z"
   }
 }
