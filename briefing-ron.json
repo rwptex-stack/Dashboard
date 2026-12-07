@@ -1,8 +1,20 @@
 {
-  "fetchedAt": "2026-12-06T23:09:49.510Z",
+  "fetchedAt": "2026-12-07T07:34:49.704Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+          "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+          "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+        },
         {
           "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
           "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
@@ -14,22 +26,10 @@
         {
           "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
           "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
-        },
-        {
-          "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-          "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-          "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:47.643Z"
+      "updatedAt": "2026-12-07T07:34:48.108Z"
     },
     "Fox News": {
       "items": [
@@ -38,84 +38,84 @@
           "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
         },
         {
-          "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
-          "link": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him"
+          "title": "Pair of Texas deputies wounded in hostage standoff released from hospital",
+          "link": "https://www.foxnews.com/us/pair-texas-deputies-wounded-hostage-standoff-released-hospital"
         },
         {
-          "title": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
-          "link": "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement"
+          "title": "Steelers grind out ugly win over Texans to take solo lead in AFC North",
+          "link": "https://www.foxnews.com/outkick-sports/steelers-grind-ugly-win-texans-solo-lead-afc-north"
         },
         {
-          "title": "Visitors blast sudden $23 entry fee at iconic coastal landmark as 'pure greed'",
-          "link": "https://www.foxnews.com/travel/visitors-blast-sudden-23-entry-fee-iconic-coastal-landmark-pure-greed"
+          "title": "Chip and Joanna Gaines ban their 5 kids from social media, warn it will ‘destroy the fabric of our universe’",
+          "link": "https://www.foxnews.com/entertainment/chip-joanna-gaines-ban-5-kids-social-media-warn-destroy-fabric-universe"
         },
         {
-          "title": "Rob Gronkowski roasts Tom Brady over viral Thanksgiving field goal call: 'Are we going to hear any more?'",
-          "link": "https://www.foxnews.com/outkick-sports/rob-gronkowski-roasts-tom-brady-viral-thanksgiving-field-goal-call-hear-more"
+          "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
+          "link": "https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade"
         },
         {
-          "title": "Cleveland Browns linebacker Carson Schwesinger taken by ambulance to hospital with multiple leg fractures",
-          "link": "https://www.foxnews.com/outkick-sports/cleveland-browns-linebacker-carson-schwesinger-taken-ambulance-hospital-multiple-leg-fractures"
+          "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
+          "link": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:47.816Z"
+      "updatedAt": "2026-12-07T07:34:48.288Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Djambi",
-          "link": "https://www.realclearpolitics.com/asia/links/djambi-2026-12-06"
+          "title": "Top Problems Need American-Made Solutions",
+          "link": "https://www.realclearpolitics.com/presidential/links/top-problems-need-american-made-solutions-2026-12-06"
         },
         {
-          "title": "What I Learned From Henry Kissinger",
-          "link": "https://www.realclearpolitics.com/local-elections/links/what-i-learned-from-henry-kissinger-2026-12-06"
+          "title": "A Crime Is a Crime",
+          "link": "https://www.realclearpolitics.com/crime/links/a-crime-is-a-crime-2026-12-06"
         },
         {
-          "title": "The EU's Warning",
-          "link": "https://www.realclearpolitics.com/trade/links/the-eus-warning-2026-12-06"
+          "title": "America Can't Afford Amnesty for Illegal Immigration",
+          "link": "https://www.realclearpolitics.com/congress/links/america-cant-afford-amnesty-for-illegal-immigration-2026-12-06"
         },
         {
-          "title": "Tariffs Won't Bring Back American Manufacturing",
-          "link": "https://www.realclearpolitics.com/trade/links/tariffs-wont-bring-back-american-manufacturing-2026-12-06"
+          "title": "Congress Comes Alive Over Grand Theft Chips",
+          "link": "https://www.realclearpolitics.com/congress/links/congress-comes-alive-over-grand-theft-chips-2026-12-06"
         },
         {
-          "title": "New York City's Subway Violence Scourge",
-          "link": "https://www.realclearpolitics.com/crime/links/new-york-citys-subway-violence-scourge-2026-12-06"
+          "title": "The End of Big Green and a Huge Victory for the Nation",
+          "link": "https://www.realclearpolitics.com/congress/links/the-end-of-big-green-and-a-huge-victory-for-the-nation-2026-12-06"
         },
         {
-          "title": "Trump Names Mountain, National Forest After John Wayne",
-          "link": "https://www.realclearpolitics.com/cultural-issues/links/trump-names-mountain-national-forest-after-john-wayne-2026-12-06"
+          "title": "'Most Disliked Guy': Senators Prepare To Grill Lutnick",
+          "link": "https://www.realclearpolitics.com/executive/links/most-disliked-guy-senators-prepare-to-grill-lutnick-2026-12-06"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:47.964Z"
+      "updatedAt": "2026-12-07T07:34:48.383Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
-          "link": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
+          "title": "Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts'",
+          "link": "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/"
         },
         {
-          "title": "Israel says it killed Hamas commander in Gaza strike",
-          "link": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/"
+          "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
+          "link": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/"
         },
         {
-          "title": "This week on the Hill: Lawmakers race to meet government funding deadline",
-          "link": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/"
+          "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
+          "link": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/"
         },
         {
-          "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
-          "link": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/"
+          "title": "Capito predicts Schumer will 'go out big'",
+          "link": "https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/"
         },
         {
-          "title": "Scott wants to 'turn New York red' after Schumer retirement",
-          "link": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/"
+          "title": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
+          "link": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:48.501Z"
+      "updatedAt": "2026-12-07T07:34:49.061Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:48.650Z"
+      "updatedAt": "2026-12-07T07:34:49.171Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+        },
         {
           "title": "Apple could build an App Store for AI agents",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
@@ -160,81 +164,89 @@
         {
           "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
           "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
-        },
-        {
-          "title": "There are too many yearly app recaps",
-          "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:48.792Z"
+      "updatedAt": "2026-12-07T07:34:49.251Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+          "title": "Eisenkot says he is ready to form Israeli government",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+          "title": "'They hate you,' Zelensky warns UK about Russia",
+          "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "New Yorkers march to honour immigrant chef killed in subway attack",
           "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
           "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-          "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Gambian president wins third term in tight election",
-          "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+          "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:49.035Z"
+      "updatedAt": "2026-12-07T07:34:49.443Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+          "title": "Hospital bosses given one month to draw up plans to end corridor care",
+          "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-          "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+          "title": "Eisenkot says he is ready to form Israeli government",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Business secretary warns against laws to slow AI development",
-          "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+          "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+          "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Police probe part of Lucy Letby investigation",
-          "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
+          "title": "Why reading to kids can boost their life chances",
+          "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Two men arrested after girl dies crossing Channel",
-          "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
+          "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+          "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+          "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+          "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:49.162Z"
+      "updatedAt": "2026-12-07T07:34:49.485Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+          "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+        },
+        {
+          "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+          "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html"
+        },
+        {
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+        },
         {
           "title": "Here are 5 things to know about Gadi Eisenkot.",
           "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot"
@@ -242,22 +254,10 @@
         {
           "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
           "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html"
-        },
-        {
-          "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
-        },
-        {
-          "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html"
-        },
-        {
-          "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-06T23:09:49.308Z"
+      "updatedAt": "2026-12-07T07:34:49.599Z"
     }
   },
   "indices": {
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3783.3,
-        "pct": 4.289219064420993
+        "price": 3791.9,
+        "pct": 3.0547628753906806
       },
       {
         "name": "Bitcoin",
-        "price": 46254.65,
-        "pct": -21.42648589066873
+        "price": 48115.32,
+        "pct": -8.804950030221248
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-06T23:09:49.510Z"
+    "updatedAt": "2026-12-07T07:34:49.704Z"
   }
 }
