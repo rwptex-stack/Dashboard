@@ -1,124 +1,136 @@
 {
-  "fetchedAt": "2026-12-08T20:11:38.873Z",
+  "fetchedAt": "2026-12-09T05:26:11.756Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-          "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+          "title": "How to stop money anxiety from ruining your holidays",
+          "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories"
         },
         {
-          "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-          "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories"
+          "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+          "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
         },
         {
-          "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-          "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
+          "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+          "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
         },
         {
-          "title": "4 reasons inflation may have peaked",
-          "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories"
+          "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+          "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories"
         },
         {
-          "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-          "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories"
+          "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+          "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
         },
         {
-          "title": "The right — and wrong — reasons to buy value stocks in 2027",
-          "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories"
+          "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+          "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:36.906Z"
+      "updatedAt": "2026-12-09T05:26:11.011Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "US, Israel question UN official for urging Gaza rebuilding without saying Hamas must disarm",
-          "link": "https://www.foxnews.com/world/us-israel-question-un-official-urging-gaza-rebuilding-without-saying-hamas-must-disarm"
+          "title": "'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years",
+          "link": "https://www.foxnews.com/politics/i-am-proud-of-my-wounds-pelosi-bids-farewell-congress-nearly-40-years"
         },
         {
-          "title": "Land acknowledgments enter new territory as one state makes them mandatory — and others could follow",
-          "link": "https://www.foxnews.com/politics/land-acknowledgments-enter-new-territory-one-state-makes-them-mandatory-others-could-follow"
+          "title": "Ana Navarro warns Marco Rubio that Latino voters will 'strike back hard' if he runs in 2028",
+          "link": "https://www.foxnews.com/media/ana-navarro-warns-marco-rubio-latino-voters-strike-back-hard-he-runs-2028"
         },
         {
-          "title": "Tren de Aragua-linked men allegedly beat family, pistol-whip boy defending mom in $20K extortion plot: feds",
-          "link": "https://www.foxnews.com/us/tren-aragua-linked-men-allegedly-beat-family-pistol-whip-boy-defending-mom-20k-extortion-plot-feds"
+          "title": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at 'Tax the Rich' rally",
+          "link": "https://www.foxnews.com/politics/mamdani-skips-mention-deadly-brooklyn-subway-attack-chef-jacky-liang-tax-rich-rally"
         },
         {
-          "title": "Jim Caviezel says new film 'Zero AD: The Birth of Christ' doesn’t 'whitewash' Nativity story",
-          "link": "https://www.foxnews.com/media/jim-caviezel-new-film-zero-ad-birth-christ-doesnt-whitewash-nativity-story"
+          "title": "Reparations advocate says Jeffries has 'responsibility' as he prepares to become first Black House speaker",
+          "link": "https://www.foxnews.com/media/reparations-advocate-says-jeffries-has-responsibility-he-prepares-become-first-black-house-speaker"
         },
         {
-          "title": "Steven Cheung to leave White House for private sector at start of new year",
-          "link": "https://www.foxnews.com/politics/steven-cheung-leave-white-house-private-sector-start-new-year"
+          "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
+          "link": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift"
         },
         {
-          "title": "Chris Beard delivers perfect quote about expectations as Ole Miss continues its surprise run to start season",
-          "link": "https://www.foxnews.com/outkick-sports/chris-beard-delivers-perfect-quote-expectations-ole-miss-continues-surprise-run-start-season"
+          "title": "Bodycam video shows suspect hurl firebomb at Texas deputies before crawling out window",
+          "link": "https://www.foxnews.com/us/bodycam-video-shows-suspect-hurl-firebomb-texas-deputies-before-crawling-out-window"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:37.077Z"
+      "updatedAt": "2026-12-09T05:26:11.065Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Eisenkot's Opportunity To Reset U.S.-Israel Relations",
-          "link": "https://www.realclearpolitics.com/middle-east/links/eisenkots-opportunity-to-reset-us-israel-relations-2026-12-08"
+          "title": "Is the Superintelligence Debate Over?",
+          "link": "https://www.realclearpolitics.com/technology/links/is-the-superintelligence-debate-over-2026-12-08"
         },
         {
-          "title": "Tehran Is Bustling, But the Cost of War Is Everywhere",
-          "link": "https://www.realclearpolitics.com/middle-east/links/tehran-is-bustling-but-the-cost-of-war-is-everywhere-2026-12-08"
+          "title": "SCOTUS Looks at Parental Rights",
+          "link": "https://www.realclearpolitics.com/supreme-court/links/scotus-looks-at-parental-rights-2026-12-08"
         },
         {
-          "title": "SCOTUS Should Hold Foreign Governments to Their Word",
-          "link": "https://www.realclearpolitics.com/supreme-court/links/scotus-should-hold-foreign-governments-to-their-word-2026-12-08"
+          "title": "The SEC Takes On Boardroom Doublethink",
+          "link": "https://www.realclearpolitics.com/markets/links/the-sec-takes-on-boardroom-doublethink-2026-12-08"
         },
         {
-          "title": "Wall Street's Real Center of Gravity Is Your 401(k)",
-          "link": "https://www.realclearpolitics.com/markets/links/wall-streets-real-center-of-gravity-is-your-401k-2026-12-08"
+          "title": "Mamdani Wants To Kill the Golden Goose",
+          "link": "https://www.realclearpolitics.com/taxes/links/mamdani-wants-to-kill-the-golden-goose-2026-12-08"
         },
         {
-          "title": "Jacky Liang Needed a Hero Like Daniel Penny",
-          "link": "https://www.realclearpolitics.com/crime/links/jacky-liang-needed-a-hero-like-daniel-penny-2026-12-08"
+          "title": "Can Dems Return From Statehouse Oblivion?",
+          "link": "https://www.realclearpolitics.com/state-elections/links/can-dems-return-from-statehouse-oblivion-2026-12-08"
         },
         {
-          "title": "Can Dems Please Stop Talking About 'the Groups'?",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/can-dems-please-stop-talking-about-the-groups-2026-12-08"
+          "title": "How Google Helped Democrats Create a 'Blue Wave'",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/how-google-helped-democrats-create-a-blue-wave-2026-12-08"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:37.326Z"
+      "updatedAt": "2026-12-09T05:26:11.108Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "House Progressive Caucus comes out against college sports bill",
-          "link": "https://thehill.com/policy/sports-gaming/6266748-house-progressives-oppose-pcsa/"
+          "title": "Senate unveils text of bill to avert shutdown",
+          "link": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/"
         },
         {
-          "title": "Emanuel announces book amid 2028 White House speculation",
-          "link": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/"
+          "title": "State Department responding to cyberattack on unclassified system",
+          "link": "https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/"
         },
         {
-          "title": "Trump communications head Steven Cheung leaving White House",
-          "link": "https://thehill.com/homenews/administration/6266756-steven-cheung-trump-white-house-communications-director/"
+          "title": "Wilmington library asks officials to find another site for Biden Presidential Center",
+          "link": "https://thehill.com/homenews/state-watch/6267709-wilmington-library-biden-center-opposition/"
         },
         {
-          "title": "Dana White called Obama to apologize for UFC White House fight insult",
-          "link": "https://thehill.com/homenews/media/6266694-dana-white-ufc-obama-apology/"
+          "title": "US agency ends requirement on employers reporting data on race, sex of workers",
+          "link": "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/"
         },
         {
-          "title": "Trent Kelly picked as top Republican on House Armed Services panel",
-          "link": "https://thehill.com/homenews/house/6266698-trent-kelly-republican-house-armed-services-committee/"
+          "title": "Pelosi bids farewell after historic run with warning about AI and tech ‘elite’:  ‘We must be clear-eyed'",
+          "link": "https://thehill.com/homenews/house/6267708-pelosi-farewell-speech-ai-warning/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:37.963Z"
+      "updatedAt": "2026-12-09T05:26:11.517Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+          "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
+        },
+        {
+          "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+          "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
+        },
+        {
+          "title": "US government loosens block on wind power approvals",
+          "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/"
+        },
         {
           "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
@@ -126,48 +138,36 @@
         {
           "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
           "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
-        },
-        {
-          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-          "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-        },
-        {
-          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-          "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
-        },
-        {
-          "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-          "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:38.091Z"
+      "updatedAt": "2026-12-09T05:26:11.543Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-          "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+          "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+          "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
         },
         {
-          "title": "Vampire Survivors is joining Netflix’s TV games lineup",
-          "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game"
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         },
         {
-          "title": "A data center trade group set new standards for companies",
-          "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
+          "title": "Apple’s robot HomeView may launch next year",
+          "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
         },
         {
-          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-          "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
         },
         {
-          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-          "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
+          "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+          "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:38.203Z"
+      "updatedAt": "2026-12-09T05:26:11.559Z"
     },
     "BBC World": {
       "items": [
@@ -201,99 +201,99 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:38.457Z"
+      "updatedAt": "2026-12-09T05:26:11.578Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-          "link": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss"
+          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Thousands involved in online drug rape networks, says National Crime Agency",
-          "link": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss"
+          "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+          "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Far right takes power in a German state for first time since World War Two",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-          "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
+          "title": "Councils say local government shake-up has cost millions and delayed decisions",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Neglect arrests after child's body found in pond",
-          "link": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss"
+          "title": "More universities at risk of going bust, report says",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:38.568Z"
+      "updatedAt": "2026-12-09T05:26:11.595Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Why Even College-Educated Workers Are Falling Behind",
+          "link": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html"
+        },
+        {
+          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+          "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
+        },
+        {
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+        },
         {
           "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
           "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
         },
         {
-          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-          "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
-        },
-        {
-          "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-          "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html"
-        },
-        {
-          "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-          "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html"
-        },
-        {
-          "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
-          "link": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
+          "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
+          "link": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-08T20:11:38.669Z"
+      "updatedAt": "2026-12-09T05:26:11.608Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7262.21,
-        "pct": -1.9176953620917827
+        "price": 7257.08,
+        "pct": -1.98698036249696
       },
       {
         "name": "Dow Jones",
-        "price": 50743.02,
-        "pct": -0.3775571886939869
+        "price": 50738.8,
+        "pct": -0.3858422042224892
       },
       {
         "name": "Nasdaq",
-        "price": 24038.479,
-        "pct": -3.0708446152326303
+        "price": 24026.105,
+        "pct": -3.1207396759280717
       },
       {
         "name": "Gold",
-        "price": 3787.3,
-        "pct": 0.4349094380651858
+        "price": 3793.9,
+        "pct": 0.2801786799883675
       },
       {
         "name": "Bitcoin",
-        "price": 47783.91,
-        "pct": 5.347688371850003
+        "price": 47574.83,
+        "pct": 10.59198105663594
       },
       {
         "name": "SpaceX",
-        "price": 135.485,
-        "pct": -1.4654545454545356
+        "price": 135.125,
+        "pct": -1.7272727272727273
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-08T20:11:38.873Z"
+    "updatedAt": "2026-12-09T05:26:11.756Z"
   }
 }
