@@ -1,124 +1,132 @@
 {
-  "fetchedAt": "2026-12-12T10:55:46.599Z",
+  "fetchedAt": "2026-12-13T02:41:26.063Z",
   "feeds": {
     "MarketWatch": {
       "items": [
-        {
-          "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-          "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
-        },
         {
           "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
           "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
         },
         {
-          "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-          "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+          "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+          "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
         },
         {
-          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-          "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+          "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+          "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories"
         },
         {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+          "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+          "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
         },
         {
-          "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-          "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+          "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+          "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories"
+        },
+        {
+          "title": "These investors didn’t blink when their retirement accounts fell 30%",
+          "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:45.011Z"
+      "updatedAt": "2026-12-13T02:41:24.292Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Why 'building a wall around the welfare state' won't stop massive immigrant cost exposed by new study: expert",
-          "link": "https://www.foxnews.com/politics/why-building-wall-welfare-state-wont-stop-massive-immigrant-cost-exposed-new-study-expert"
+          "title": "Dude performs 'It's Raining Men' at halftime of high school hoops game in ruthless fantasy football punishment",
+          "link": "https://www.foxnews.com/outkick-sports/dude-performs-its-raining-men-halftime-high-school-hoops-game-ruthless-fantasy-football-punishment"
         },
         {
-          "title": "Parents' attorneys warn Washington gender-transition law blocks legal challenges until it's 'too late'",
-          "link": "https://www.foxnews.com/politics/parents-attorneys-warn-washington-gender-transition-law-blocks-legal-challenges-until-too-late"
+          "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza",
+          "link": "https://www.foxnews.com/outkick-sports/avengers-doomsday-hero-finds-reason-dislike-raiders-qb-fernando-mendoza"
         },
         {
-          "title": "Bodycam video shows Boston police mocking Ben Franklin impersonator during arrest: 'Got any colonial weapons?'",
-          "link": "https://www.foxnews.com/us/bodycam-video-shows-boston-police-mocking-ben-franklin-impersonator-during-arrest-got-any-colonial-weapons"
+          "title": "The Killers guitarist’s wife jumps from window with baby to escape armed robbers at $17M California home",
+          "link": "https://www.foxnews.com/entertainment/the-killers-guitarists-wife-jumps-from-window-baby-escape-armed-robbers-california-home"
         },
         {
-          "title": "NFL MVP candidate Jahmyr Gibbs returns to practice: 'I want to play'",
-          "link": "https://www.foxnews.com/outkick-sports/nfl-mvp-candidate-jahmyr-gibbs-returns-practice-i-want-play"
+          "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+          "link": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy"
         },
         {
-          "title": "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title",
-          "link": "https://www.foxnews.com/outkick-sports/anthony-joshua-upsets-tyson-fury-dominates-win-wba-super-heavyweight-world-title"
+          "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
+          "link": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal"
         },
         {
-          "title": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
-          "link": "https://www.foxnews.com/health/world-famous-blue-zone-may-be-vanishing-researchers-blame-3-changes"
+          "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+          "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:45.226Z"
+      "updatedAt": "2026-12-13T02:41:24.621Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "How Netanyahu's Remarkable Run Transformed Israel",
-          "link": "https://www.realclearpolitics.com/middle-east/links/how-netanyahus-remarkable-run-transformed-israel-2026-12-11"
+          "title": "Islam Is Virulent Political Ideology, Must Be Confronted",
+          "link": "https://www.realclearpolitics.com/freedom-of-religion/links/islam-is-virulent-political-ideology-must-be-confronted-2026-12-12"
         },
         {
-          "title": "The AOC Swoon: Much Ado About Not So Much",
-          "link": "https://www.realclearpolitics.com/congress/links/the-aoc-swoon-much-ado-about-not-so-much-2026-12-11"
+          "title": "Western Hemisphere: Opportunity and Ongoing Risks",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/western-hemisphere-opportunity-and-ongoing-risks-2026-12-12"
         },
         {
-          "title": "Deportations Open Jobs and Raise Wages",
-          "link": "https://www.realclearpolitics.com/jobs-and-labor/links/deportations-open-jobs-and-raise-wages-2026-12-11"
+          "title": "AI Needs More Good Leaders, Not 'Great' Ones",
+          "link": "https://www.realclearpolitics.com/technology/links/ai-needs-more-good-leaders-not-great-ones-2026-12-12"
         },
         {
-          "title": "What the Oil Field Taught Me That Yale Couldn't",
-          "link": "https://www.realclearpolitics.com/jobs-and-labor/links/what-the-oil-field-taught-me-that-yale-couldnt-2026-12-11"
+          "title": "Do High Interest Rates Actually Bring Down Prices?",
+          "link": "https://www.realclearpolitics.com/markets/links/do-high-interest-rates-actually-bring-down-prices-2026-12-12"
         },
         {
-          "title": "Europe in Decline: Economic Weakness Is Behind Turmoil",
-          "link": "https://www.realclearpolitics.com/europe/links/europe-in-decline-economic-weakness-is-behind-turmoil-2026-12-11"
+          "title": "Your Escape From the Echo Chamber",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/your-escape-from-the-echo-chamber-2026-12-12"
         },
         {
-          "title": "America Needs Safe Subways",
-          "link": "https://www.realclearpolitics.com/crime/links/america-needs-safe-subways-2026-12-11"
+          "title": "AI Wealth Is Already Transforming Philanthropy",
+          "link": "https://www.realclearpolitics.com/technology/links/ai-wealth-is-already-transforming-philanthropy-2026-12-12"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:45.363Z"
+      "updatedAt": "2026-12-13T02:41:24.736Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Waters says congressional career 'will be over when I die'",
-          "link": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/"
+          "title": "Louisiana's Fields wins state Senate seat after declining House reelection bid",
+          "link": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/"
         },
         {
-          "title": "What we know about the Milwaukee mosque shooting",
-          "link": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/"
+          "title": "Vance compares tablets in classrooms to cigarettes in WSJ interview",
+          "link": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/"
         },
         {
-          "title": "Live updates: Senate passes bill to avoid government shutdown",
-          "link": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
+          "title": "Vance draws Trump-Reagan economic parallels, says globalism era 'is over'",
+          "link": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/"
         },
         {
-          "title": "Senate passes bill to avoid government shutdown hours before deadline",
-          "link": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/"
+          "title": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+          "link": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/"
         },
         {
-          "title": "Biden jokes: 'I think I'm going to run again'",
-          "link": "https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/"
+          "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era 'over' at G20 roundtable",
+          "link": "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:45.860Z"
+      "updatedAt": "2026-12-13T02:41:25.362Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "For sale: Custom space program, ready to launch",
+          "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+        },
+        {
+          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+        },
         {
           "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
           "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
@@ -130,134 +138,126 @@
         {
           "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
           "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
-        },
-        {
-          "title": "VMware now requires “entitlement-verified logins” to access support articles",
-          "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
-        },
-        {
-          "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-          "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:45.935Z"
+      "updatedAt": "2026-12-13T02:41:25.401Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         },
         {
-          "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-          "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
+          "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+          "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte"
         },
         {
-          "title": "Matic is making a robot with arms",
-          "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
         },
         {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+          "title": "Ledger tells Taproot users to move funds",
+          "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
         },
         {
-          "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-          "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
+          "title": "Boys Noize on his tech obsessions and investing in yourself",
+          "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:46.021Z"
+      "updatedAt": "2026-12-13T02:41:25.508Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-          "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-          "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ok": true,
-      "updatedAt": "2026-12-12T10:55:46.259Z"
-    },
-    "BBC News": {
-      "items": [
         {
           "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
           "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss"
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-          "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
-          "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss"
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
-          "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss"
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:46.277Z"
+      "updatedAt": "2026-12-13T02:41:25.666Z"
+    },
+    "BBC News": {
+      "items": [
+        {
+          "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+          "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Lacey Turner forced to withdraw from Strictly after injury",
+          "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
+          "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+          "link": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ok": true,
+      "updatedAt": "2026-12-13T02:41:25.696Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Trump Expands Use of Political Appointees Across Federal Government",
-          "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html"
+          "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+          "link": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html"
         },
         {
-          "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
-          "link": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
+          "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+          "link": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html"
         },
         {
-          "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-          "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html"
+          "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+          "link": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html"
         },
         {
-          "title": "Here’s How the United States Is Ruling Venezuela",
-          "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html"
+          "title": "ICE Claims Authority to Investigate Its Own Shootings",
+          "link": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html"
         },
         {
-          "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
-          "link": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
+          "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
+          "link": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-12T10:55:46.443Z"
+      "updatedAt": "2026-12-13T02:41:25.836Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 47676.1,
-        "pct": 0.8004225168676958
+        "price": 47913.2,
+        "pct": -4.972081587254933
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-12T10:55:46.599Z"
+    "updatedAt": "2026-12-13T02:41:26.063Z"
   }
 }
