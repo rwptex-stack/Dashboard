@@ -1,121 +1,121 @@
 {
-  "fetchedAt": "2026-12-16T00:59:00.458Z",
+  "fetchedAt": "2026-12-16T12:15:40.333Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
+          "link": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+          "link": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
+          "link": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories"
+        },
         {
           "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
           "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
         },
         {
-          "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-          "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+          "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+          "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories"
         },
         {
-          "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-          "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-          "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Warren Buffett’s will: Radical transparency or TMI?",
-          "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-          "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
+          "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+          "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:58:58.571Z"
+      "updatedAt": "2026-12-16T12:15:38.684Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Christian Pulisic has moved up to hold hands in public status with Megan Moroney as singer embraces WAG life",
-          "link": "https://www.foxnews.com/outkick-sports/christian-pulisic-moved-up-hold-hands-public-status-megan-moroney-singer-embraces-wag-life"
+          "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
+          "link": "https://www.foxnews.com/politics/meloni-face-to-face-trump-months-after-brutal-restraining-order-jab"
         },
         {
-          "title": "Salute to Veterans bowl honors America's heroes, kicks off college football FBS bowl season",
-          "link": "https://www.foxnews.com/outkick-sports/salute-veterans-bowl-honors-americas-heroes-kicks-college-football-fbs-bowl-season"
+          "title": "Wife, 66, accused of plotting husband's murder with 19-year-old 'situationship' lover: sheriff",
+          "link": "https://www.foxnews.com/us/wife-66-accused-plotting-husbands-murder-19-year-old-situationship-lover-sheriff"
         },
         {
-          "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
-          "link": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
+          "title": "GOP targets DC's soft-on-crime laws after 19-year-old gunman walks away with probation",
+          "link": "https://www.foxnews.com/politics/gop-targets-dcs-soft-crime-laws-after-19-year-old-gunman-walks-away-probation"
         },
         {
-          "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
-          "link": "https://www.foxnews.com/media/josh-shapiro-breaks-from-democratic-party-joins-trumps-education-tax-credit-program"
+          "title": "NASA administrator says new telescope is just the beginning of new age of exploration",
+          "link": "https://www.foxnews.com/media/nasa-administrator-says-new-telescope-just-beginning-new-age-exploration"
         },
         {
-          "title": "House panel examines Project MKUltra links, second-gun claims in RFK assassination",
-          "link": "https://www.foxnews.com/politics/house-panel-examines-project-mkultra-links-second-gun-claims-rfk-assassination"
+          "title": "My rabbi was murdered at Bondi Beach. One year later, has Australia woken up to antisemitism?",
+          "link": "https://www.foxnews.com/opinion/my-rabbi-murdered-bondi-beach-one-year-later-has-australia-woken-up-antisemitism"
         },
         {
-          "title": "'West Wing' actor Timothy Busfield's lawyer vows 'full exoneration' after New Mexico refiles charges",
-          "link": "https://www.foxnews.com/entertainment/west-wing-actor-timothy-busfields-lawyer-vows-full-exoneration-after-new-mexico-refiles-charges"
+          "title": "The Killers’ Dave Keuning and wife survived a near-fatal stroke and terrifying home invasion weeks apart",
+          "link": "https://www.foxnews.com/entertainment/killers-dave-keuning-wife-survived-near-fatal-stroke-terrifying-home-invasion-weeks-apart"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:58:58.761Z"
+      "updatedAt": "2026-12-16T12:15:38.925Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Can Vance Win Back Populist Voters? They're Wary",
-          "link": "https://www.realclearpolitics.com/presidential/links/can-vance-win-back-populist-voters-theyre-wary-2026-12-15"
+          "title": "Bye Bye, Mr. American Pie",
+          "link": "https://www.realclearpolitics.com/cultural-issues/links/bye-bye-mr-american-pie-2026-12-16"
         },
         {
-          "title": "Small Colleges Are Closing. Communities Pay Price",
-          "link": "https://www.realclearpolitics.com/education/links/small-colleges-are-closing-communities-pay-price-2026-12-15"
+          "title": "In Raleigh, Rents Fell After a Building Boom",
+          "link": "https://www.realclearpolitics.com/inflation/links/in-raleigh-rents-fell-after-a-building-boom-2026-12-16"
         },
         {
-          "title": "The General Behind the Ayatollah",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/the-general-behind-the-ayatollah-2026-12-15"
+          "title": "Amazon Can't Have It Both Ways on Gig Work",
+          "link": "https://www.realclearpolitics.com/markets/links/amazon-cant-have-it-both-ways-on-gig-work-2026-12-16"
         },
         {
-          "title": "U.S. Enters '27 With Weaker Enemies, Stronger Allies",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/us-enters-27-with-weaker-enemies-stronger-allies-2026-12-15"
+          "title": "What USAID Didn't Want You To Read",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/what-usaid-didnt-want-you-to-read-2026-12-16"
         },
         {
-          "title": "Minnesota Double Standard Cost a Good Man His Life",
-          "link": "https://www.realclearpolitics.com/crime/links/minnesota-double-standard-cost-a-good-man-his-life-2026-12-15"
+          "title": "China’s New World Order",
+          "link": "https://www.realclearpolitics.com/asia/links/chinas-new-world-order-2026-12-16"
         },
         {
-          "title": "Why Talarico's Christmas Remarks Struck a Nerve",
-          "link": "https://www.realclearpolitics.com/immigration/links/why-talaricos-christmas-remarks-struck-a-nerve-2026-12-15"
+          "title": "The Future of the American Right",
+          "link": "https://www.realclearpolitics.com/republican-party/links/the-future-of-the-american-right-2026-12-16"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:58:58.972Z"
+      "updatedAt": "2026-12-16T12:15:39.012Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
-          "link": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/"
+          "title": "A Republican answer to the healthcare affordability crisis",
+          "link": "https://thehill.com/opinion/healthcare/6280429-a-republican-answer-to-the-healthcare-affordability-crisis/"
         },
         {
-          "title": "Trump OKs smog plans Biden deemed insufficient",
-          "link": "https://thehill.com/newsletters/energy-environment/6283659-trump-oks-smog-plans-biden-deemed-insufficient/"
+          "title": "Even Senate Republicans don’t know how Thune will clear his year-end logjam",
+          "link": "https://thehill.com/homenews/senate/6283501-senate-faces-tight-legislative-deadline/"
         },
         {
-          "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
-          "link": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/"
+          "title": "The Memo: Trump’s legal fights misfire, from James Comey to a golf course",
+          "link": "https://thehill.com/homenews/analysis/6283352-trump-legal-misfires-setbacks/"
         },
         {
-          "title": "Shapiro opts Pennsylvania in to Trump-backed federal scholarship program",
-          "link": "https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/"
+          "title": "Trump faces down veto deadline on Epstein files bill",
+          "link": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
         },
         {
-          "title": "Sheehy says 'big weed and big alcohol' pushed hemp ban to eliminate competition",
-          "link": "https://thehill.com/policy/healthcare/6283533-tim-sheehy-big-weed-hemp-ban/"
+          "title": "Congress let a hemp ban take effect. Now businesses are paying the price",
+          "link": "https://thehill.com/business/6282318-hemp-industry-faces-billions-loss/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:58:59.665Z"
+      "updatedAt": "2026-12-16T12:15:39.691Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:58:59.785Z"
+      "updatedAt": "2026-12-16T12:15:39.796Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Sky blue is the future of LG’s RGB LED TVs",
+          "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+        },
         {
           "title": "Gemini’s computer use is now free on Mac",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
@@ -160,104 +164,100 @@
         {
           "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
           "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
-        },
-        {
-          "title": "Bluesky gets an edit button",
-          "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:58:59.909Z"
+      "updatedAt": "2026-12-16T12:15:39.881Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
           "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-          "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
           "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israel and EU's top diplomats promise to repair strained relations",
-          "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Oklahoma town reels after police force quits following violent traffic stop",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:59:00.104Z"
+      "updatedAt": "2026-12-16T12:15:39.998Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
           "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+          "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Mother of Henry Nowak's killer to be deported on 9 January",
-          "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss"
+          "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+          "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+          "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+          "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "US immigration agent charged with murder over Alex Pretti shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+          "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+          "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:59:00.159Z"
+      "updatedAt": "2026-12-16T12:15:40.034Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
-          "link": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html"
+          "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
         },
         {
-          "title": "The U.S. Has the Chips but China Controls the Robots",
-          "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"
+          "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
         },
         {
-          "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
-          "link": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html"
+          "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "link": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
         },
         {
-          "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
-          "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html"
+          "title": "5 Takeaways From the G20 Summit",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
         },
         {
-          "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
-          "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html"
+          "title": "How Hackers Are Stealing Your Deepest Secrets",
+          "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-16T00:59:00.292Z"
+      "updatedAt": "2026-12-16T12:15:40.187Z"
     }
   },
   "indices": {
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3715.1,
-        "pct": -0.8195846014202646
+        "price": 3673.9,
+        "pct": -1.8644656356011362
       },
       {
         "name": "Bitcoin",
-        "price": 44307.22,
-        "pct": -6.921637134122462
+        "price": 44002.58,
+        "pct": -7.561609410953661
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-16T00:59:00.458Z"
+    "updatedAt": "2026-12-16T12:15:40.333Z"
   }
 }
