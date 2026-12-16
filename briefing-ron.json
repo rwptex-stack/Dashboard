@@ -1,299 +1,299 @@
 {
-  "fetchedAt": "2026-12-15T04:50:26.738Z",
+  "fetchedAt": "2026-12-16T00:59:00.458Z",
   "feeds": {
     "MarketWatch": {
       "items": [
-        {
-          "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-          "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
-        },
         {
           "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
           "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
         },
         {
-          "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+          "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
           "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
         },
         {
-          "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-          "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+          "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+          "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
         },
         {
-          "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-          "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories"
+          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+          "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
         },
         {
-          "title": "Why this stock-market correction still hasn’t hit bottom",
-          "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories"
+          "title": "Warren Buffett’s will: Radical transparency or TMI?",
+          "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+          "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:25.625Z"
+      "updatedAt": "2026-12-16T00:58:58.571Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
-          "link": "https://www.foxnews.com/outkick-sports/jk-dobbins-scores-jaguars-debut-steelers-handed-first-loss-aaron-rodgers-debacle"
+          "title": "Christian Pulisic has moved up to hold hands in public status with Megan Moroney as singer embraces WAG life",
+          "link": "https://www.foxnews.com/outkick-sports/christian-pulisic-moved-up-hold-hands-public-status-megan-moroney-singer-embraces-wag-life"
         },
         {
-          "title": "WWE's WrestleMania 43 dates announced, setting up one-night overlap with company's biggest rival",
-          "link": "https://www.foxnews.com/outkick-sports/wwe-wrestlemania-43-dates-announced-one-night-overlap-biggest-rival"
+          "title": "Salute to Veterans bowl honors America's heroes, kicks off college football FBS bowl season",
+          "link": "https://www.foxnews.com/outkick-sports/salute-veterans-bowl-honors-americas-heroes-kicks-college-football-fbs-bowl-season"
         },
         {
-          "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
-          "link": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers"
+          "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+          "link": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
         },
         {
-          "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
-          "link": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
+          "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
+          "link": "https://www.foxnews.com/media/josh-shapiro-breaks-from-democratic-party-joins-trumps-education-tax-credit-program"
         },
         {
-          "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
-          "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
+          "title": "House panel examines Project MKUltra links, second-gun claims in RFK assassination",
+          "link": "https://www.foxnews.com/politics/house-panel-examines-project-mkultra-links-second-gun-claims-rfk-assassination"
         },
         {
-          "title": "Oregon Ducks star quarterback Dante Moore makes shocking announcement about NFL future",
-          "link": "https://www.foxnews.com/outkick-sports/oregon-ducks-star-quarterback-dante-moore-shocking-announcement-nfl-future"
+          "title": "'West Wing' actor Timothy Busfield's lawyer vows 'full exoneration' after New Mexico refiles charges",
+          "link": "https://www.foxnews.com/entertainment/west-wing-actor-timothy-busfields-lawyer-vows-full-exoneration-after-new-mexico-refiles-charges"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:25.747Z"
+      "updatedAt": "2026-12-16T00:58:58.761Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Is Canada the Sick Man of the Americas?",
-          "link": "https://www.realclearpolitics.com/markets/links/is-canada-the-sick-man-of-the-americas-2026-12-14"
+          "title": "Can Vance Win Back Populist Voters? They're Wary",
+          "link": "https://www.realclearpolitics.com/presidential/links/can-vance-win-back-populist-voters-theyre-wary-2026-12-15"
         },
         {
-          "title": "The 'Why' Behind Immigration Enforcement",
-          "link": "https://www.realclearpolitics.com/immigration/links/the-why-behind-immigration-enforcement-2026-12-14"
+          "title": "Small Colleges Are Closing. Communities Pay Price",
+          "link": "https://www.realclearpolitics.com/education/links/small-colleges-are-closing-communities-pay-price-2026-12-15"
         },
         {
-          "title": "Trump's New Tax Break Could Reshape Education System",
-          "link": "https://www.realclearpolitics.com/education/links/trumps-new-tax-break-could-reshape-education-system-2026-12-14"
+          "title": "The General Behind the Ayatollah",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/the-general-behind-the-ayatollah-2026-12-15"
         },
         {
-          "title": "Biggest National Security Risks Are Huang's Interrogators",
-          "link": "https://www.realclearpolitics.com/technology/links/biggest-national-security-risks-are-huangs-interrogators-2026-12-14"
+          "title": "U.S. Enters '27 With Weaker Enemies, Stronger Allies",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/us-enters-27-with-weaker-enemies-stronger-allies-2026-12-15"
         },
         {
-          "title": "Crafting a Progressive Post-'Blob' Foreign Policy",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/crafting-a-progressive-post-blob-foreign-policy-2026-12-14"
+          "title": "Minnesota Double Standard Cost a Good Man His Life",
+          "link": "https://www.realclearpolitics.com/crime/links/minnesota-double-standard-cost-a-good-man-his-life-2026-12-15"
         },
         {
-          "title": "Key FBI Material Missing From Russiagate Document Release",
-          "link": "https://www.realclearpolitics.com/executive/links/key-fbi-material-missing-from-russiagate-document-release-2026-12-14"
+          "title": "Why Talarico's Christmas Remarks Struck a Nerve",
+          "link": "https://www.realclearpolitics.com/immigration/links/why-talaricos-christmas-remarks-struck-a-nerve-2026-12-15"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:25.807Z"
+      "updatedAt": "2026-12-16T00:58:58.972Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’",
-          "link": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/"
+          "title": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
+          "link": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/"
         },
         {
-          "title": "Lutnick won’t share private conversations with Trump during Nvidia hearing: Report",
-          "link": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/"
+          "title": "Trump OKs smog plans Biden deemed insufficient",
+          "link": "https://thehill.com/newsletters/energy-environment/6283659-trump-oks-smog-plans-biden-deemed-insufficient/"
         },
         {
-          "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
-          "link": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/"
+          "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+          "link": "https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/"
         },
         {
-          "title": "US and India announce trade deal at G20",
-          "link": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/"
+          "title": "Shapiro opts Pennsylvania in to Trump-backed federal scholarship program",
+          "link": "https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/"
         },
         {
-          "title": "House passes healthcare package, sending it to Senate",
-          "link": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/"
+          "title": "Sheehy says 'big weed and big alcohol' pushed hemp ban to eliminate competition",
+          "link": "https://thehill.com/policy/healthcare/6283533-tim-sheehy-big-weed-hemp-ban/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:26.247Z"
+      "updatedAt": "2026-12-16T00:58:59.665Z"
     },
     "Ars Technica": {
       "items": [
         {
-          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-          "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
         },
         {
-          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-          "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+          "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+          "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
         },
         {
-          "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-          "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
         },
         {
-          "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-          "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/"
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
         },
         {
-          "title": "The looming shortage of astronaut transportation is no longer theoretical",
-          "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+          "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+          "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:26.317Z"
+      "updatedAt": "2026-12-16T00:58:59.785Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-          "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+          "title": "Gemini’s computer use is now free on Mac",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
         },
         {
-          "title": "Kodiak launches daily driverless freight runs in Texas",
-          "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
         },
         {
-          "title": "The EPA is about to pull the plug on 30 years of environmental records",
-          "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
+          "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+          "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
         },
         {
-          "title": "One label is about to change how you shop online",
-          "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok"
+          "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+          "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
         },
         {
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+          "title": "Bluesky gets an edit button",
+          "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:26.357Z"
+      "updatedAt": "2026-12-16T00:58:59.909Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-          "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "First major redesign of euro banknotes revealed",
-          "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+          "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+          "title": "Israel and EU's top diplomats promise to repair strained relations",
+          "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:26.522Z"
+      "updatedAt": "2026-12-16T00:59:00.104Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+          "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+          "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+          "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Social care failings in England enough to make blood boil, says government review",
-          "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
+          "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+          "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "UK electric vehicle sales target to be cut by government",
-          "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
-          "link": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss"
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
-          "link": "https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss"
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:26.585Z"
+      "updatedAt": "2026-12-16T00:59:00.159Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-          "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
+          "title": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
+          "link": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html"
         },
         {
-          "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
-          "link": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+          "title": "The U.S. Has the Chips but China Controls the Robots",
+          "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"
         },
         {
-          "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
-          "link": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html"
+          "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
+          "link": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html"
         },
         {
-          "title": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
-          "link": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html"
+          "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html"
         },
         {
-          "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
-          "link": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html"
+          "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-15T04:50:26.627Z"
+      "updatedAt": "2026-12-16T00:59:00.292Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 6984.58,
-        "pct": -3.2946858030554353
+        "price": 6893.46,
+        "pct": -5.010555209533309
       },
       {
         "name": "Dow Jones",
-        "price": 48499.6,
-        "pct": -3.809969772281616
+        "price": 47713.51,
+        "pct": -5.962478418882592
       },
       {
         "name": "Nasdaq",
-        "price": 23308.75,
-        "pct": -2.1711119430673365
+        "price": 23106.428,
+        "pct": -3.8278439580939265
       },
       {
         "name": "Gold",
-        "price": 3718.8,
-        "pct": -2.1831763901309906
+        "price": 3715.1,
+        "pct": -0.8195846014202646
       },
       {
         "name": "Bitcoin",
-        "price": 44627.68,
-        "pct": -4.906761485001899
+        "price": 44307.22,
+        "pct": -6.921637134122462
       },
       {
         "name": "SpaceX",
-        "price": 146.95,
-        "pct": 14.625585023400935
+        "price": 149.25,
+        "pct": 10.449197069488644
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-15T04:50:26.738Z"
+    "updatedAt": "2026-12-16T00:59:00.458Z"
   }
 }
