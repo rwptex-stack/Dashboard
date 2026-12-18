@@ -1,124 +1,128 @@
 {
-  "fetchedAt": "2026-12-18T07:57:11.070Z",
+  "fetchedAt": "2026-12-18T14:53:33.451Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-          "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories"
-        },
-        {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+          "title": "Micron’s days of blowout earnings forecasts may be in the past",
           "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-          "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
         },
         {
           "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
         },
         {
-          "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-          "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories"
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+          "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+          "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories"
+        },
+        {
+          "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+          "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:09.249Z"
+      "updatedAt": "2026-12-18T14:53:31.949Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Christmas break in New York's public school system sparks backlash from frustrated parents and teachers",
-          "link": "https://www.foxnews.com/us/christmas-break-new-yorks-public-school-system-sparks-backlash-from-frustrated-parents-teachers"
+          "title": "Sophie Cunningham & Caitlin Clark get into an Instagram content battle that mesmerizes fans",
+          "link": "https://www.foxnews.com/outkick-sports/sophie-cunningham-caitlin-clark-instagram-content-battle-mesmerizes-fans"
         },
         {
-          "title": "Best College Football Betting Sites and Apps for 2026",
-          "link": "https://www.foxnews.com/outkick-betting/best-college-football-betting-sites-apps-2026"
+          "title": "Powerful House committee refers GOP lawmaker to DOJ over alleged campaign finance violations",
+          "link": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations"
         },
         {
-          "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
-          "link": "https://www.foxnews.com/outkick-sports/49ers-roll-past-chargers-strengthen-grip-nfc-top-playoff-seed"
+          "title": "Biden-era Air Force college policy required DEI in faculty hiring: Pentagon report",
+          "link": "https://www.foxnews.com/politics/biden-era-air-force-college-policy-required-dei-faculty-hiring-pentagon-report"
         },
         {
-          "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
-          "link": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp"
+          "title": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+          "link": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal"
         },
         {
-          "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
-          "link": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses"
+          "title": "PHOTOS: California Dem accused of barging into jail restroom to film ICE",
+          "link": "https://www.foxnews.com/politics/photos-california-dem-accused-barging-jail-restroom-film-ice"
         },
         {
-          "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
-          "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report"
+          "title": "Christmas markets are a security ‘fortress,’ attendees can’t help fear for safety: European Parliament member",
+          "link": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:09.527Z"
+      "updatedAt": "2026-12-18T14:53:32.156Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Trump Vetoes Epstein Files Disclosure Bill",
-          "link": "https://www.realclearpolitics.com/congress/links/trump-vetoes-epstein-files-disclosure-bill-2026-12-17"
+          "title": "What USAID Didn't Want You To Read",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/what-usaid-didnt-want-you-to-read-2026-12-18"
         },
         {
-          "title": "Why Brooklyn Parents Like Their Low Performing School",
-          "link": "https://www.realclearpolitics.com/education/links/why-brooklyn-parents-like-their-low-performing-school-2026-12-17"
+          "title": "Is a Drink or Two a Day Dangerous?",
+          "link": "https://www.realclearpolitics.com/health-care/links/is-a-drink-or-two-a-day-dangerous-2026-12-18"
         },
         {
-          "title": "If You Want Free Markets, Fight Big Biz, Big Pharma, Big Ag",
-          "link": "https://www.realclearpolitics.com/markets/links/if-you-want-free-markets-fight-big-biz-big-pharma-big-ag-2026-12-17"
+          "title": "Did Vance Bait the Right Into Calling Him Socialist?",
+          "link": "https://www.realclearpolitics.com/executive/links/did-vance-bait-the-right-into-calling-him-socialist-2026-12-18"
         },
         {
-          "title": "Countering 'Traditional' Values: What's in State Dept Files",
-          "link": "https://www.realclearpolitics.com/the-media-free-press/links/countering-traditional-values-whats-in-state-dept-files-2026-12-17"
+          "title": "Is Trump a 'Phantom Dove'?",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/is-trump-a-phantom-dove-2026-12-18"
         },
         {
-          "title": "After 26 Years of Public Polling, a Final Piece of Advice to GOP",
-          "link": "https://www.realclearpolitics.com/republican-party/links/after-26-years-of-public-polling-a-final-piece-of-advice-to-gop-2026-12-17"
+          "title": "Midterm Lesson: Ditch Election Denial, Get Back to Governing",
+          "link": "https://www.realclearpolitics.com/state-elections/links/midterm-lesson-ditch-election-denial-get-back-to-governing-2026-12-18"
         },
         {
-          "title": "Trump Is Just Reading Putin's Lines",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/trump-is-just-reading-putins-lines-2026-12-17"
+          "title": "Chuck Schumer Loved the Job",
+          "link": "https://www.realclearpolitics.com/congress/links/chuck-schumer-loved-the-job-2026-12-18"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:09.660Z"
+      "updatedAt": "2026-12-18T14:53:32.286Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
-          "link": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/"
+          "title": "Booker aborts overnight speech but delays farm bill",
+          "link": "https://thehill.com/homenews/senate/6290229-booker-delays-farm-bill/"
         },
         {
-          "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
-          "link": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
+          "title": "Erika Kirk says 2024 playbook won't work in 2028: 'We either adapt or we lose'",
+          "link": "https://thehill.com/homenews/campaign/6290159-erika-kirk-turning-point-usa-2028-election/"
         },
         {
-          "title": "Americans far more likely to turn to doctors for medical advice instead of AI, social media: Gallup",
-          "link": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/"
+          "title": "Live updates: Key bills, nominations await Senate votes",
+          "link": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/"
         },
         {
-          "title": "Hemp businesses to pay the price for federal ban",
-          "link": "https://thehill.com/newsletters/healthcare/6289732-federal-hemp-ban-business-impacts/"
+          "title": "Lutnick's blame game threatens to engulf Trump administration",
+          "link": "https://thehill.com/homenews/administration/6290147-lutnick-blames-besent-greer-nvidia/"
         },
         {
-          "title": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
-          "link": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/"
+          "title": "2027 will be the beginning of the post-Trump era",
+          "link": "https://thehill.com/opinion/campaign/6288776-post-trump-era-begins/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:10.280Z"
+      "updatedAt": "2026-12-18T14:53:32.833Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+        },
         {
           "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
           "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
@@ -134,166 +138,162 @@
         {
           "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
           "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
-        },
-        {
-          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:10.390Z"
+      "updatedAt": "2026-12-18T14:53:32.930Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          "title": "The Snap Specs are a disaster",
+          "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"
         },
         {
-          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-          "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+          "title": "The first live-action Zelda movie footage is coming next week",
+          "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
         },
         {
-          "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-          "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
+          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+          "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
         },
         {
-          "title": "Netflix will stream the World Cup in 2030 and 2034",
-          "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+          "title": "Silksong’s first expansion feels like a grand pirate adventure",
+          "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review"
         },
         {
-          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-          "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:10.492Z"
+      "updatedAt": "2026-12-18T14:53:33.010Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Justin Timberlake tells documentary he was abused as a toddler",
+          "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "German states back commission to assess possible AfD ban",
+          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
           "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Anthropic unveils hundreds of potential biological AI discoveries",
           "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-          "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:10.667Z"
+      "updatedAt": "2026-12-18T14:53:33.165Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "'Judge me on the cost of living' says Burnham",
-          "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss"
+          "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+          "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Why has the King got involved in Burnham's Lords plan?",
+          "link": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
           "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
-          "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss"
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Chaos phase of cyber security is here': How one AI tool is supercharging hacking",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Why some cyclists run red lights - and what could stop them",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+          "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+          "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:10.708Z"
+      "updatedAt": "2026-12-18T14:53:33.183Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-          "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+          "title": "Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral",
+          "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral"
         },
         {
-          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-          "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+          "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
+          "link": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html"
         },
         {
-          "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-          "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
+          "title": "Five Stunning Prices Approved by Medical Arbitrators",
+          "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
         },
         {
-          "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
-          "link": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html"
+          "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+          "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html"
         },
         {
-          "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
-          "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html"
+          "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+          "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T07:57:10.801Z"
+      "updatedAt": "2026-12-18T14:53:33.289Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7196.6,
-        "pct": 2.129120976588619
+        "price": 7226.5,
+        "pct": 2.2689802254969798
       },
       {
         "name": "Dow Jones",
-        "price": 48973.79,
-        "pct": -0.3556561846433349
+        "price": 49241.92,
+        "pct": 0.5062673133868983
       },
       {
         "name": "Nasdaq",
-        "price": 24420.176,
-        "pct": 4.653382096943814
+        "price": 24502.182,
+        "pct": 3.8757993484811815
       },
       {
         "name": "Gold",
-        "price": 3688.5,
-        "pct": -0.029813529921940293
+        "price": 3649.7,
+        "pct": -1.081418039895926
       },
       {
         "name": "Bitcoin",
-        "price": 44719.9,
-        "pct": -2.1374438033080723
+        "price": 44764.14,
+        "pct": -2.040631433733421
       },
       {
         "name": "SpaceX",
-        "price": 152.41,
-        "pct": 9.474213475075418
+        "price": 152.07,
+        "pct": 5.049737496546009
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-18T07:57:11.070Z"
+    "updatedAt": "2026-12-18T14:53:33.451Z"
   }
 }
