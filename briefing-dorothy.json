@@ -1,68 +1,72 @@
 {
-  "fetchedAt": "2026-12-18T03:00:29.690Z",
+  "fetchedAt": "2026-12-18T10:09:17.715Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+          "link": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files"
+        },
+        {
+          "title": "Christmas break in New York's public school system sparks backlash from frustrated parents and teachers",
+          "link": "https://www.foxnews.com/us/christmas-break-new-yorks-public-school-system-sparks-backlash-from-frustrated-parents-teachers"
+        },
+        {
+          "title": "Best College Football Betting Sites and Apps for 2026",
+          "link": "https://www.foxnews.com/outkick-betting/best-college-football-betting-sites-apps-2026"
+        },
+        {
+          "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
+          "link": "https://www.foxnews.com/outkick-sports/49ers-roll-past-chargers-strengthen-grip-nfc-top-playoff-seed"
+        },
+        {
+          "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
+          "link": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp"
+        },
+        {
           "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
           "link": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses"
-        },
-        {
-          "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
-          "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report"
-        },
-        {
-          "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
-          "link": "https://www.foxnews.com/outkick-sports/ex-nfl-player-resigns-high-school-football-coaching-job-arrested-prostitution-ring-report"
-        },
-        {
-          "title": "Erika Kirk puts GOP on notice at AmFest with stark warning for 2028 hopefuls",
-          "link": "https://www.foxnews.com/politics/erika-kirk-puts-gop-notice-amfest-stark-warning-2028-hopefuls"
-        },
-        {
-          "title": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan",
-          "link": "https://www.foxnews.com/media/narnia-director-greta-gerwig-touts-meryl-streeps-astonishing-voice-performance-male-lion-aslan"
-        },
-        {
-          "title": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'",
-          "link": "https://www.foxnews.com/outkick-sports/schiff-cruz-spar-resolution-honor-wnba-valkyries-championship-win-partisan-mud-fight"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:27.728Z"
+      "updatedAt": "2026-12-18T10:09:16.789Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "ICJ's Myanmar Ruling: A Genocide Standard Tailored for Israel",
-          "link": "https://www.realclearpolitics.com/united-nations/links/icjs-myanmar-ruling-a-genocide-standard-tailored-for-israel-2026-12-17"
+          "title": "Trump Vetoes Epstein Files Disclosure Bill",
+          "link": "https://www.realclearpolitics.com/congress/links/trump-vetoes-epstein-files-disclosure-bill-2026-12-17"
         },
         {
-          "title": "Can Eisenkot Stabilize Israel?",
-          "link": "https://www.realclearpolitics.com/middle-east/links/can-eisenkot-stabilize-israel-2026-12-17"
+          "title": "Why Brooklyn Parents Like Their Low Performing School",
+          "link": "https://www.realclearpolitics.com/education/links/why-brooklyn-parents-like-their-low-performing-school-2026-12-17"
         },
         {
-          "title": "The First Lady Has Done Something Remarkable",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/the-first-lady-has-done-something-remarkable-2026-12-17"
+          "title": "If You Want Free Markets, Fight Big Biz, Big Pharma, Big Ag",
+          "link": "https://www.realclearpolitics.com/markets/links/if-you-want-free-markets-fight-big-biz-big-pharma-big-ag-2026-12-17"
         },
         {
-          "title": "Energy, Geopolitics and the Transatlantic Divergence",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/energy-geopolitics-and-the-transatlantic-divergence-2026-12-17"
+          "title": "Countering 'Traditional' Values: What's in State Dept Files",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/countering-traditional-values-whats-in-state-dept-files-2026-12-17"
         },
         {
-          "title": "Secret Behind the Success of Abundance Movement",
-          "link": "https://www.realclearpolitics.com/markets/links/secret-behind-the-success-of-abundance-movement-2026-12-17"
+          "title": "After 26 Years of Public Polling, a Final Piece of Advice to GOP",
+          "link": "https://www.realclearpolitics.com/republican-party/links/after-26-years-of-public-polling-a-final-piece-of-advice-to-gop-2026-12-17"
         },
         {
-          "title": "Why Rubio Is Inevitable",
-          "link": "https://www.realclearpolitics.com/republican-party/links/why-rubio-is-inevitable-2026-12-17"
+          "title": "Trump Is Just Reading Putin's Lines",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/trump-is-just-reading-putins-lines-2026-12-17"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:27.826Z"
+      "updatedAt": "2026-12-18T10:09:16.819Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
+          "link": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/"
+        },
         {
           "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
           "link": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
@@ -78,14 +82,10 @@
         {
           "title": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
           "link": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/"
-        },
-        {
-          "title": "Texas Republican calls for firing of Pentagon's No. 3 official",
-          "link": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:28.497Z"
+      "updatedAt": "2026-12-18T10:09:17.228Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:28.559Z"
+      "updatedAt": "2026-12-18T10:09:17.251Z"
     },
     "The Verge": {
       "items": [
@@ -137,54 +137,50 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:28.703Z"
+      "updatedAt": "2026-12-18T10:09:17.272Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
           "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-          "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:28.905Z"
+      "updatedAt": "2026-12-18T10:09:17.288Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-          "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+          "title": "Palace statement was 'reasonable', Burnham says",
+          "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "What's in the prime minister's plan?",
-          "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -192,45 +188,53 @@
           "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "How MI5 stopped an Iran 'assassination' plot in London",
-          "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+          "title": "How one AI tool is supercharging hacking",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Why some cyclists run red lights - and what could stop them",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:28.929Z"
+      "updatedAt": "2026-12-18T10:09:17.463Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-          "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
-        },
-        {
           "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
           "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+        },
+        {
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
         },
         {
           "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
           "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
         },
         {
-          "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
-          "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html"
+          "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
+          "link": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html"
         },
         {
-          "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
-          "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html"
+          "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
+          "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:29.066Z"
+      "updatedAt": "2026-12-18T10:09:17.484Z"
     },
     "ARTNews": {
       "items": [
+        {
+          "title": "Franz West, Art History’s Mama’s Boy",
+          "link": "https://www.artnews.com/art-in-america/aia-reviews/franz-west-jubilee-wien-city-albertina-modern-meyer-keiner-studio-vienna-1234811026/"
+        },
         {
           "title": "MoMA Store Employee Sues Museum, Alleging Disability Discrimination",
           "link": "https://www.artnews.com/art-news/news/moma-store-employee-sues-museum-disability-discrimination-1234811113/"
@@ -250,14 +254,10 @@
         {
           "title": "Banksy Claims New Mural on Side of Welsh Vape Shop",
           "link": "https://www.artnews.com/art-news/news/banksy-new-mural-newport-wales-vape-shop-1234811086/"
-        },
-        {
-          "title": "Ticket Prices for Leonardo’s ‘Last Supper’ to Jump 67 Percent in 2027",
-          "link": "https://www.artnews.com/art-news/news/last-supper-ticket-prices-increase-january-1234811083/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:29.211Z"
+      "updatedAt": "2026-12-18T10:09:17.507Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:29.595Z"
+      "updatedAt": "2026-12-18T10:09:17.681Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-18T03:00:29.690Z"
+      "updatedAt": "2026-12-18T10:09:17.715Z"
     }
   }
 }
