@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-17T23:14:31.978Z",
+  "fetchedAt": "2026-12-18T03:00:29.690Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Fox News Poll: Voters see cyberattacks as greatest threat to US stability",
-          "link": "https://www.foxnews.com/politics/fox-news-poll-voters-see-cyberattacks-greatest-threat-us-stability"
+          "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+          "link": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses"
         },
         {
-          "title": "Fox News Poll: Voters say 2026 was a bad year for the country, yet many remain hopeful",
-          "link": "https://www.foxnews.com/politics/fox-news-poll-voters-say-2026-bad-year-country-yet-many-remain-hopeful"
+          "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+          "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report"
         },
         {
-          "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
-          "link": "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay"
+          "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
+          "link": "https://www.foxnews.com/outkick-sports/ex-nfl-player-resigns-high-school-football-coaching-job-arrested-prostitution-ring-report"
         },
         {
-          "title": "Greta Gerwig's past remarks calling 'God the Father' alienating resurface amid 'Narnia' casting backlash",
-          "link": "https://www.foxnews.com/media/greta-gerwig-past-remarks-calling-god-father-alienating-resurface-amid-narnia-gender-swap-backlash"
+          "title": "Erika Kirk puts GOP on notice at AmFest with stark warning for 2028 hopefuls",
+          "link": "https://www.foxnews.com/politics/erika-kirk-puts-gop-notice-amfest-stark-warning-2028-hopefuls"
         },
         {
-          "title": "Alex Ovechkin takes himself out of consideration for what would be his final All-Star Game",
-          "link": "https://www.foxnews.com/outkick-sports/alex-ovechkin-takes-himself-out-consideration-final-all-star-game"
+          "title": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan",
+          "link": "https://www.foxnews.com/media/narnia-director-greta-gerwig-touts-meryl-streeps-astonishing-voice-performance-male-lion-aslan"
         },
         {
-          "title": "Illegal immigrant, 15, accused of killing girl days before her Christmas birthday as chief vows justice",
-          "link": "https://www.foxnews.com/us/illegal-immigrant-15-accused-killing-girl-days-before-her-christmas-birthday-chief-vows-justice"
+          "title": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'",
+          "link": "https://www.foxnews.com/outkick-sports/schiff-cruz-spar-resolution-honor-wnba-valkyries-championship-win-partisan-mud-fight"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:29.935Z"
+      "updatedAt": "2026-12-18T03:00:27.728Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,33 +59,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:30.035Z"
+      "updatedAt": "2026-12-18T03:00:27.826Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Lutnick spars with Senate panel",
-          "link": "https://thehill.com/newsletters/technology/6289464-lutnick-spars-with-senate-panel/"
+          "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+          "link": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
         },
         {
-          "title": "'Unanswered questions' from Lutnick's testimony",
-          "link": "https://thehill.com/newsletters/business-economy/6289444-unanswered-questions-from-lutnicks-testimony/"
+          "title": "Americans far more likely to turn to doctors for medical advice instead of AI, social media: Gallup",
+          "link": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/"
         },
         {
-          "title": "Key Senate Republican pledges to hold Trump administration to promises on wind projects",
-          "link": "https://thehill.com/policy/energy-environment/6289424-baaja-capito-permitting-reform-wind-energy/"
+          "title": "Hemp businesses to pay the price for federal ban",
+          "link": "https://thehill.com/newsletters/healthcare/6289732-federal-hemp-ban-business-impacts/"
         },
         {
-          "title": "Senate scrambles to save NDAA after House's triple flop",
-          "link": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
+          "title": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+          "link": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/"
         },
         {
-          "title": "Ben Shapiro scathes Trump's Epstein bill veto: 'This is political suicide'",
-          "link": "https://thehill.com/homenews/administration/6289350-shapiro-slams-trump-veto/"
+          "title": "Texas Republican calls for firing of Pentagon's No. 3 official",
+          "link": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:30.814Z"
+      "updatedAt": "2026-12-18T03:00:28.497Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,10 +111,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:30.929Z"
+      "updatedAt": "2026-12-18T03:00:28.559Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        },
+        {
+          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+        },
         {
           "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
           "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
@@ -126,18 +134,10 @@
         {
           "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
           "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
-        },
-        {
-          "title": "Congress found a guy they’re madder at than Jensen Huang",
-          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
-        },
-        {
-          "title": "I’ve tested many Switch 2 controllers, and these are the best",
-          "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.004Z"
+      "updatedAt": "2026-12-18T03:00:28.703Z"
     },
     "BBC World": {
       "items": [
@@ -146,32 +146,32 @@
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-          "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
           "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
           "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "At least 13 killed by mudslide in Peruvian Andes",
-          "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.227Z"
+      "updatedAt": "2026-12-18T03:00:28.905Z"
     },
     "BBC News": {
       "items": [
@@ -188,7 +188,7 @@
           "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
           "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -196,17 +196,17 @@
           "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Medical experts submit new report to challenge Letby appeal evidence",
-          "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss"
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.315Z"
+      "updatedAt": "2026-12-18T03:00:28.929Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
           "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
         },
         {
@@ -214,20 +214,20 @@
           "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
         },
         {
-          "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-          "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
-        },
-        {
           "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
           "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
         },
         {
-          "title": "Congress Overrides Trump’s Veto of Epstein Bill",
+          "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
           "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html"
+        },
+        {
+          "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
+          "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.423Z"
+      "updatedAt": "2026-12-18T03:00:29.066Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.530Z"
+      "updatedAt": "2026-12-18T03:00:29.211Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.890Z"
+      "updatedAt": "2026-12-18T03:00:29.595Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-17T23:14:31.978Z"
+      "updatedAt": "2026-12-18T03:00:29.690Z"
     }
   }
 }
