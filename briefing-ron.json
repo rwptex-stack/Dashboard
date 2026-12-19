@@ -1,8 +1,16 @@
 {
-  "fetchedAt": "2026-12-19T15:45:32.014Z",
+  "fetchedAt": "2026-12-19T19:40:16.122Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+          "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+        },
         {
           "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
@@ -18,48 +26,40 @@
         {
           "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
           "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-          "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:30.499Z"
+      "updatedAt": "2026-12-19T19:40:14.394Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
-          "link": "https://www.foxnews.com/politics/politicians-raise-alarm-minnesota-omits-word-easter-keeps-eid-session-break-list-wake-up"
+          "title": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
+          "link": "https://www.foxnews.com/outkick-sports/former-ny-mets-infielder-mike-phillips-buddy-keith-hernandez-passes-away-76"
         },
         {
-          "title": "The embarrassing crowd for Alabama's Gasparilla Bowl win over Cincinnati is exactly why bowl games are dying",
-          "link": "https://www.foxnews.com/outkick-sports/embarrassing-crowd-alabamas-gasparilla-bowl-win-over-cincinnati-exactly-why-bowl-games-dying"
+          "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
+          "link": "https://www.foxnews.com/us/colorado-mom-disappeared-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery"
         },
         {
-          "title": "Want thicker hair and glowing skin without a doctor's visit? These devices do it",
-          "link": "https://www.foxnews.com/deals/thicker-hair-glowing-skin-irestore"
+          "title": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
+          "link": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role"
         },
         {
-          "title": "Genie Bouchard looks back at the Sydney Sweeney Novig ad backlash—and leaves the door open for her own",
-          "link": "https://www.foxnews.com/outkick-sports/genie-bouchard-looks-back-sydney-sweeney-novig-ad-backlash-leaves-door-open-own"
+          "title": "Built from Scratch: How a farmers market booth grew into an 8-figure all-natural seasonings brand",
+          "link": "https://www.foxnews.com/lifestyle/built-scratch-farmers-market-booth-grew-8-figure-all-natural-seasonings-brand"
         },
         {
-          "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
-          "link": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump"
+          "title": "Rosie O'Donnell moves back to US, says she may not have to look further for home after fleeing Trump",
+          "link": "https://www.foxnews.com/media/rosie-odonnell-moves-back-us-says-may-not-have-look-further-home-after-fleeing-trump"
         },
         {
-          "title": "Former server claims restaurant forced staff to surrender tips in viral video",
-          "link": "https://www.foxnews.com/food-drink/former-server-claims-restaurant-forced-staff-surrender-tips-viral-video"
+          "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
+          "link": "https://www.foxnews.com/us/national-guard-member-injured-dc-metro-fight-mass-transit-safety-5-juveniles-arrested"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:30.657Z"
+      "updatedAt": "2026-12-19T19:40:14.668Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:30.749Z"
+      "updatedAt": "2026-12-19T19:40:14.804Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Democrats are pledging to 'help' the economy ... and that is truly terrifying",
-          "link": "https://thehill.com/opinion/finance/6291409-democrats-harming-economy-jobs/"
+          "title": "Trump’s economically foolish immigration policies are hurting America",
+          "link": "https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/"
         },
         {
-          "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
-          "link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/"
+          "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
+          "link": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/"
         },
         {
-          "title": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
-          "link": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/"
+          "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+          "link": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/"
         },
         {
-          "title": "Will the AI companion era make us better or worse people?",
-          "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/"
+          "title": "Burchett: ‘If Texas can go blue, Tennessee can’",
+          "link": "https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/"
         },
         {
-          "title": "Oklahoma AG sues DOJ to release additional Epstein documents",
-          "link": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/"
+          "title": "Why has America become such a miserable place?",
+          "link": "https://thehill.com/opinion/6286833-american-dream-dead/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:30.966Z"
+      "updatedAt": "2026-12-19T19:40:15.285Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:31.073Z"
+      "updatedAt": "2026-12-19T19:40:15.438Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+        },
         {
           "title": "The Verge’s 2026 holiday gift guide for kids",
           "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
@@ -160,14 +164,10 @@
         {
           "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
           "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
-        },
-        {
-          "title": "Our favorite Installer things of 2026",
-          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:31.178Z"
+      "updatedAt": "2026-12-19T19:40:15.646Z"
     },
     "BBC World": {
       "items": [
@@ -176,32 +176,32 @@
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "US says thousands of Somali refugees could be deported",
           "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:31.281Z"
+      "updatedAt": "2026-12-19T19:40:15.786Z"
     },
     "BBC News": {
       "items": [
@@ -214,27 +214,35 @@
           "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-          "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
           "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+          "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-          "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
+          "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
+          "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+          "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:31.311Z"
+      "updatedAt": "2026-12-19T19:40:15.821Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+        },
+        {
+          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+          "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+        },
         {
           "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
           "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
@@ -244,20 +252,12 @@
           "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
         },
         {
-          "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
-          "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
-        },
-        {
-          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-          "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
-        },
-        {
-          "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-          "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
+          "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T15:45:31.400Z"
+      "updatedAt": "2026-12-19T19:40:15.961Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 47334.38,
-        "pct": 7.008087258794883
+        "price": 47044.13,
+        "pct": 6.35192365578867
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-19T15:45:32.014Z"
+    "updatedAt": "2026-12-19T19:40:16.122Z"
   }
 }
