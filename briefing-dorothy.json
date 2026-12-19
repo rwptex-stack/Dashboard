@@ -1,68 +1,72 @@
 {
-  "fetchedAt": "2026-12-19T03:53:21.009Z",
+  "fetchedAt": "2026-12-19T09:44:00.152Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
+          "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
+          "link": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb"
+        },
+        {
+          "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
+          "link": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals"
+        },
+        {
+          "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+          "link": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision"
+        },
+        {
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+        },
+        {
+          "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
+          "link": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history"
+        },
+        {
           "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
           "link": "https://www.foxnews.com/outkick-sports/roberto-martinez-poised-become-us-mens-national-team-coach-after-mauricio-pochettino-departure-reports"
-        },
-        {
-          "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
-          "link": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response"
-        },
-        {
-          "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When You Bet on Boise State vs Texas",
-          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-when-you-bet-boise-state-vs-texas"
-        },
-        {
-          "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
-          "link": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster"
-        },
-        {
-          "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
-          "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
-        },
-        {
-          "title": "Alabama holds off Cincinnati to cap College Football Playoff-less season with Gasparilla Bowl win",
-          "link": "https://www.foxnews.com/outkick-sports/alabama-holds-off-cincinnati-cap-college-football-playoff-less-season-gasparilla-bowl-win"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.184Z"
+      "updatedAt": "2026-12-19T09:43:58.396Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "What Lutnick Failed To Understand at Senate Hearing",
-          "link": "https://www.realclearpolitics.com/uncategorized/links/what-lutnick-failed-to-understand-at-senate-hearing-2026-12-18"
+          "title": "What USAID Didn't Want You To Read",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/what-usaid-didnt-want-you-to-read-2026-12-18"
         },
         {
-          "title": "AI for the Factory Floor",
-          "link": "https://www.realclearpolitics.com/trade/links/ai-for-the-factory-floor-2026-12-18"
+          "title": "Is a Drink or Two a Day Dangerous?",
+          "link": "https://www.realclearpolitics.com/health-care/links/is-a-drink-or-two-a-day-dangerous-2026-12-18"
         },
         {
-          "title": "In Raleigh, Rents Fell After a Building Boom",
-          "link": "https://www.realclearpolitics.com/inflation/links/in-raleigh-rents-fell-after-a-building-boom-2026-12-18"
+          "title": "Did Vance Bait the Right Into Calling Him Socialist?",
+          "link": "https://www.realclearpolitics.com/executive/links/did-vance-bait-the-right-into-calling-him-socialist-2026-12-18"
         },
         {
-          "title": "Mamdani Beats Amazon",
-          "link": "https://www.realclearpolitics.com/jobs-and-labor/links/mamdani-beats-amazon-2026-12-18"
+          "title": "Is Trump a 'Phantom Dove'?",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/is-trump-a-phantom-dove-2026-12-18"
         },
         {
-          "title": "Getting Biosimilars to Patients Is a Matter of Life, Health",
-          "link": "https://www.realclearpolitics.com/health-care/links/getting-biosimilars-to-patients-is-a-matter-of-life-health-2026-12-18"
+          "title": "Midterm Lesson: Ditch Election Denial, Get Back to Governing",
+          "link": "https://www.realclearpolitics.com/state-elections/links/midterm-lesson-ditch-election-denial-get-back-to-governing-2026-12-18"
         },
         {
-          "title": "My Early Ranking of the GOP's 2028 Contenders",
-          "link": "https://www.realclearpolitics.com/presidential/links/my-early-ranking-of-the-gops-2028-contenders-2026-12-18"
+          "title": "Chuck Schumer Loved the Job",
+          "link": "https://www.realclearpolitics.com/congress/links/chuck-schumer-loved-the-job-2026-12-18"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.235Z"
+      "updatedAt": "2026-12-19T09:43:58.513Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Ben Sasse: College sports bill 'won’t be enough’ to fix problems",
+          "link": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/"
+        },
         {
           "title": "Trump: NDAA needed to 'finish the job' in Iran",
           "link": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/"
@@ -78,14 +82,10 @@
         {
           "title": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
           "link": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/"
-        },
-        {
-          "title": "Judge orders DOE to restore green funds to blue states",
-          "link": "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.724Z"
+      "updatedAt": "2026-12-19T09:43:59.194Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.778Z"
+      "updatedAt": "2026-12-19T09:43:59.271Z"
     },
     "The Verge": {
       "items": [
@@ -137,7 +137,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.817Z"
+      "updatedAt": "2026-12-19T09:43:59.370Z"
     },
     "BBC World": {
       "items": [
@@ -146,32 +146,32 @@
           "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
           "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.937Z"
+      "updatedAt": "2026-12-19T09:43:59.454Z"
     },
     "BBC News": {
       "items": [
@@ -180,28 +180,28 @@
           "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+          "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+          "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
           "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-          "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+          "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-          "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss"
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:19.984Z"
+      "updatedAt": "2026-12-19T09:43:59.487Z"
     },
     "NY Times": {
       "items": [
@@ -218,16 +218,16 @@
           "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
         },
         {
-          "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-          "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html"
-        },
-        {
           "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
           "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html"
+        },
+        {
+          "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+          "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:20.022Z"
+      "updatedAt": "2026-12-19T09:43:59.591Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:20.140Z"
+      "updatedAt": "2026-12-19T09:43:59.700Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:20.945Z"
+      "updatedAt": "2026-12-19T09:44:00.079Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T03:53:21.009Z"
+      "updatedAt": "2026-12-19T09:44:00.152Z"
     }
   }
 }
