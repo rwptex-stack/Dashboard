@@ -1,124 +1,128 @@
 {
-  "fetchedAt": "2026-12-19T10:34:27.993Z",
+  "fetchedAt": "2026-12-19T15:45:32.014Z",
   "feeds": {
     "MarketWatch": {
       "items": [
-        {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-        },
         {
           "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
         },
         {
+          "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+          "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+          "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
+        },
+        {
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+          "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories"
+        },
+        {
           "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-          "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-          "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
-        },
-        {
-          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-          "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:26.990Z"
+      "updatedAt": "2026-12-19T15:45:30.499Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "How MLB's lockout could deal 'catastrophic' fallout beyond the baseball field: 'We're irrelevant'",
-          "link": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant"
+          "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
+          "link": "https://www.foxnews.com/politics/politicians-raise-alarm-minnesota-omits-word-easter-keeps-eid-session-break-list-wake-up"
         },
         {
-          "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
-          "link": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb"
+          "title": "The embarrassing crowd for Alabama's Gasparilla Bowl win over Cincinnati is exactly why bowl games are dying",
+          "link": "https://www.foxnews.com/outkick-sports/embarrassing-crowd-alabamas-gasparilla-bowl-win-over-cincinnati-exactly-why-bowl-games-dying"
         },
         {
-          "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
-          "link": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals"
+          "title": "Want thicker hair and glowing skin without a doctor's visit? These devices do it",
+          "link": "https://www.foxnews.com/deals/thicker-hair-glowing-skin-irestore"
         },
         {
-          "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
-          "link": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision"
+          "title": "Genie Bouchard looks back at the Sydney Sweeney Novig ad backlash—and leaves the door open for her own",
+          "link": "https://www.foxnews.com/outkick-sports/genie-bouchard-looks-back-sydney-sweeney-novig-ad-backlash-leaves-door-open-own"
         },
         {
-          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-          "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+          "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
+          "link": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump"
         },
         {
-          "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
-          "link": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history"
+          "title": "Former server claims restaurant forced staff to surrender tips in viral video",
+          "link": "https://www.foxnews.com/food-drink/former-server-claims-restaurant-forced-staff-surrender-tips-viral-video"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.140Z"
+      "updatedAt": "2026-12-19T15:45:30.657Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "What USAID Didn't Want You To Read",
-          "link": "https://www.realclearpolitics.com/the-media-free-press/links/what-usaid-didnt-want-you-to-read-2026-12-18"
+          "title": "Epstein Files: Who Are They Protecting?",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/epstein-files-who-are-they-protecting-2026-12-19"
         },
         {
-          "title": "Is a Drink or Two a Day Dangerous?",
-          "link": "https://www.realclearpolitics.com/health-care/links/is-a-drink-or-two-a-day-dangerous-2026-12-18"
+          "title": "Thomas, Alito: Most Independent Justices of Modern Era",
+          "link": "https://www.realclearpolitics.com/supreme-court/links/thomas-alito-most-independent-justices-of-modern-era-2026-12-19"
         },
         {
-          "title": "Did Vance Bait the Right Into Calling Him Socialist?",
-          "link": "https://www.realclearpolitics.com/executive/links/did-vance-bait-the-right-into-calling-him-socialist-2026-12-18"
+          "title": "An Appetite for Bipartisanship?",
+          "link": "https://www.realclearpolitics.com/congress/links/an-appetite-for-bipartisanship-2026-12-19"
         },
         {
-          "title": "Is Trump a 'Phantom Dove'?",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/is-trump-a-phantom-dove-2026-12-18"
+          "title": "Funeral for Jacky Liang Doubles as Call to Action",
+          "link": "https://www.realclearpolitics.com/crime/links/funeral-for-jacky-liang-doubles-as-call-to-action-2026-12-19"
         },
         {
-          "title": "Midterm Lesson: Ditch Election Denial, Get Back to Governing",
-          "link": "https://www.realclearpolitics.com/state-elections/links/midterm-lesson-ditch-election-denial-get-back-to-governing-2026-12-18"
+          "title": "Which People Are the Most Envious?",
+          "link": "https://www.realclearpolitics.com/taxes/links/which-people-are-the-most-envious-2026-12-19"
         },
         {
-          "title": "Chuck Schumer Loved the Job",
-          "link": "https://www.realclearpolitics.com/congress/links/chuck-schumer-loved-the-job-2026-12-18"
+          "title": "Government Must Step In and Slow AI Development",
+          "link": "https://www.realclearpolitics.com/technology/links/government-must-step-in-and-slow-ai-development-2026-12-19"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.222Z"
+      "updatedAt": "2026-12-19T15:45:30.749Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Ben Sasse: College sports bill 'won’t be enough’ to fix problems",
-          "link": "https://thehill.com/policy/sports-gaming/6292459-ben-sasse-protect-college-sports-opinion/"
+          "title": "Democrats are pledging to 'help' the economy ... and that is truly terrifying",
+          "link": "https://thehill.com/opinion/finance/6291409-democrats-harming-economy-jobs/"
         },
         {
-          "title": "Trump: NDAA needed to 'finish the job' in Iran",
-          "link": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/"
+          "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+          "link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/"
         },
         {
-          "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
-          "link": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
+          "title": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
+          "link": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/"
         },
         {
-          "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
-          "link": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+          "title": "Will the AI companion era make us better or worse people?",
+          "link": "https://thehill.com/opinion/technology/6289007-ai-impact-humanity-relationships/"
         },
         {
-          "title": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
-          "link": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/"
+          "title": "Oklahoma AG sues DOJ to release additional Epstein documents",
+          "link": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.432Z"
+      "updatedAt": "2026-12-19T15:45:30.966Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+        },
         {
           "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
           "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
@@ -134,107 +138,111 @@
         {
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
           "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
-        },
-        {
-          "title": "State Department takes systems offline amid cybersecurity investigation",
-          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.520Z"
+      "updatedAt": "2026-12-19T15:45:31.073Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-          "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
         },
         {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
         },
         {
-          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+          "title": "Of course AI can’t make GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
         },
         {
-          "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-          "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+          "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
         },
         {
-          "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-          "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"
+          "title": "Our favorite Installer things of 2026",
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.622Z"
+      "updatedAt": "2026-12-19T15:45:31.178Z"
     },
     "BBC World": {
       "items": [
         {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
           "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Chinese premiere of Dune: Part Three cancelled",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "US says thousands of Somali refugees could be deported",
-          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.770Z"
-    },
-    "BBC News": {
-      "items": [
-        {
-          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-          "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-          "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-          "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
+          "title": "US says thousands of Somali refugees could be deported",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
           "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
           "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.789Z"
+      "updatedAt": "2026-12-19T15:45:31.281Z"
+    },
+    "BBC News": {
+      "items": [
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+          "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+          "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+          "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ok": true,
+      "updatedAt": "2026-12-19T15:45:31.311Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+        },
+        {
+          "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+        },
         {
           "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
           "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
@@ -244,20 +252,12 @@
           "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
         },
         {
-          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-          "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
-        },
-        {
-          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
-          "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html"
-        },
-        {
           "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
           "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T10:34:27.874Z"
+      "updatedAt": "2026-12-19T15:45:31.400Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 46976.53,
-        "pct": 6.199101400618234
+        "price": 47334.38,
+        "pct": 7.008087258794883
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-19T10:34:27.993Z"
+    "updatedAt": "2026-12-19T15:45:32.014Z"
   }
 }
