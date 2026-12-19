@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-19T19:24:34.222Z",
+  "fetchedAt": "2026-12-19T22:38:13.901Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
-          "link": "https://www.foxnews.com/us/colorado-mom-disappeared-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery"
+          "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
+          "link": "https://www.foxnews.com/outkick-sports/bills-star-james-cook-verge-setting-nfl-record-most-consecutive-games-touchdown"
         },
         {
-          "title": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
-          "link": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role"
+          "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+          "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report"
         },
         {
-          "title": "Built from Scratch: How a farmers market booth grew into an 8-figure all-natural seasonings brand",
-          "link": "https://www.foxnews.com/lifestyle/built-scratch-farmers-market-booth-grew-8-figure-all-natural-seasonings-brand"
+          "title": "Meet the Jewish comedians who are fighting antisemitism with apolitical 'joy'",
+          "link": "https://www.foxnews.com/media/jewish-comedians-fighting-antisemitism-apolitical-joy"
         },
         {
-          "title": "Rosie O'Donnell moves back to US, says she may not have to look further for home after fleeing Trump",
-          "link": "https://www.foxnews.com/media/rosie-odonnell-moves-back-us-says-may-not-have-look-further-home-after-fleeing-trump"
+          "title": "Quadruple amputee cornhole pro charged with murder now facing even more charges",
+          "link": "https://www.foxnews.com/outkick-sports/quadruple-amputee-cornhole-pro-charged-murder-facing-more-charges"
         },
         {
-          "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
-          "link": "https://www.foxnews.com/us/national-guard-member-injured-dc-metro-fight-mass-transit-safety-5-juveniles-arrested"
+          "title": "Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead",
+          "link": "https://www.foxnews.com/us/officer-wounded-shooting-near-us-air-force-academy-colorado-springs-suspected-gunman-dead"
         },
         {
-          "title": "Chiefs offensive coordinator rebukes Travis Kelce for sideline outburst, shares how Kelce addressed issue",
-          "link": "https://www.foxnews.com/outkick-sports/chiefs-offensive-coordinator-rebukes-travis-kelce-sideline-outburst-shares-how-kelce-addressed-issue"
+          "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
+          "link": "https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:31.045Z"
+      "updatedAt": "2026-12-19T22:38:12.164Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,36 +59,40 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:31.211Z"
+      "updatedAt": "2026-12-19T22:38:12.213Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
-          "link": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/"
+          "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+          "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/"
         },
         {
-          "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
-          "link": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/"
+          "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+          "link": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
         },
         {
-          "title": "Burchett: ‘If Texas can go blue, Tennessee can’",
-          "link": "https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/"
+          "title": "Vance confronts hecklers at Turning Point USA conference",
+          "link": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
         },
         {
-          "title": "Why has America become such a miserable place?",
-          "link": "https://thehill.com/opinion/6286833-american-dream-dead/"
+          "title": "Thune calls Heritage Foundation president 'ill-informed,' 'irrelevant' after criticism",
+          "link": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/"
         },
         {
-          "title": "Nearly 6 in 10 Americans support death penalty: Survey",
-          "link": "https://thehill.com/homenews/state-watch/6292711-americans-support-of-death-penalty/"
+          "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as 'mistake'",
+          "link": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:32.129Z"
+      "updatedAt": "2026-12-19T22:38:12.632Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+        },
         {
           "title": "Trump aims to cement lax methane rules for oil and gas",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
@@ -104,14 +108,10 @@
         {
           "title": "Mom sues Google, says Gemini urged teen daughter to run away",
           "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
-        },
-        {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:32.290Z"
+      "updatedAt": "2026-12-19T22:38:12.684Z"
     },
     "The Verge": {
       "items": [
@@ -137,7 +137,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:32.505Z"
+      "updatedAt": "2026-12-19T22:38:12.743Z"
     },
     "BBC World": {
       "items": [
@@ -158,20 +158,20 @@
           "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "US says thousands of Somali refugees could be deported",
           "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Fiji extends state of disaster as El Niño fuels severe drought",
           "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:32.675Z"
+      "updatedAt": "2026-12-19T22:38:12.857Z"
     },
     "BBC News": {
       "items": [
@@ -180,8 +180,16 @@
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-          "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Strictly Come Dancing crowns its latest winner",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "King's Christmas message to come from Highgrove for first time",
+          "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -190,18 +198,10 @@
         {
           "title": "Glasgow carnival ride accident 'was like watching a car crash'",
           "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
-          "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-          "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:32.724Z"
+      "updatedAt": "2026-12-19T22:38:12.912Z"
     },
     "NY Times": {
       "items": [
@@ -218,8 +218,8 @@
           "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
         },
         {
-          "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
         },
         {
           "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
@@ -227,7 +227,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:32.926Z"
+      "updatedAt": "2026-12-19T22:38:12.949Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:33.102Z"
+      "updatedAt": "2026-12-19T22:38:13.027Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:34.044Z"
+      "updatedAt": "2026-12-19T22:38:13.829Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T19:24:34.222Z"
+      "updatedAt": "2026-12-19T22:38:13.901Z"
     }
   }
 }
