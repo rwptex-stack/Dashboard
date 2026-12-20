@@ -1,124 +1,128 @@
 {
-  "fetchedAt": "2026-12-20T07:50:20.325Z",
+  "fetchedAt": "2026-12-20T14:15:02.606Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-          "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
         },
         {
-          "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-          "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+          "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
+          "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories"
         },
         {
           "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
         },
         {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+          "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+          "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories"
         },
         {
-          "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-          "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+          "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:19.105Z"
+      "updatedAt": "2026-12-20T14:15:00.991Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
-          "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
+          "title": "Young Americans are right to be frustrated, but socialism isn't the answer",
+          "link": "https://www.foxnews.com/opinion/young-americans-right-frustrated-socialism-isnt-answer"
         },
         {
-          "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
-          "link": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech"
+          "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
+          "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress"
         },
         {
-          "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
-          "link": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
+          "title": "HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say",
+          "link": "https://www.foxnews.com/us/hoa-grinches-squelch-florida-family-christmas-lights-display-holiday-traditions-homeowners-say"
         },
         {
-          "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
-          "link": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash"
+          "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
+          "link": "https://www.foxnews.com/us/new-age-moses-pastor-accused-blowing-2-million-church-funds-cars-trips-beachfront-luxury"
         },
         {
-          "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
-          "link": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting"
+          "title": "Sydney Sweeney's racy Novig ad comes under fire from NYC lawmaker at hearing",
+          "link": "https://www.foxnews.com/outkick-sports/sydney-sweeney-racy-novig-ad-comes-under-fire-nyc-lawmaker-hearing"
         },
         {
-          "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
-          "link": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-slapped-major-sanctions-cap-circumvention-gary-trent-jr-deal"
+          "title": "NYC anti-bullying official under investigation after post praising antisemitic vandalism",
+          "link": "https://www.foxnews.com/us/nyc-anti-bullying-official-investigation-post-praising-antisemitic-vandalism"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:19.234Z"
+      "updatedAt": "2026-12-20T14:15:01.176Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Epstein Files: Who Are They Protecting?",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/epstein-files-who-are-they-protecting-2026-12-19"
+          "title": "The Internet Failed as a Social Technology",
+          "link": "https://www.realclearpolitics.com/technology/links/the-internet-failed-as-a-social-technology-2026-12-20"
         },
         {
-          "title": "Thomas, Alito: Most Independent Justices of Modern Era",
-          "link": "https://www.realclearpolitics.com/supreme-court/links/thomas-alito-most-independent-justices-of-modern-era-2026-12-19"
+          "title": "Lame-Duck Trump Getting Lamer After Bad Week",
+          "link": "https://www.realclearpolitics.com/presidential/links/lame-duck-trump-getting-lamer-after-bad-week-2026-12-20"
         },
         {
-          "title": "An Appetite for Bipartisanship?",
-          "link": "https://www.realclearpolitics.com/congress/links/an-appetite-for-bipartisanship-2026-12-19"
+          "title": "The Left's Dangerous Delusion About the Butler Shooting",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/the-lefts-dangerous-delusion-about-the-butler-shooting-2026-12-20"
         },
         {
-          "title": "Funeral for Jacky Liang Doubles as Call to Action",
-          "link": "https://www.realclearpolitics.com/crime/links/funeral-for-jacky-liang-doubles-as-call-to-action-2026-12-19"
+          "title": "The 5 Most Stunning Moments of 2026",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/the-5-most-stunning-moments-of-2026-2026-12-20"
         },
         {
-          "title": "Which People Are the Most Envious?",
-          "link": "https://www.realclearpolitics.com/taxes/links/which-people-are-the-most-envious-2026-12-19"
+          "title": "Log Off. Life Is Better Than You Think",
+          "link": "https://www.realclearpolitics.com/cultural-issues/links/log-off-life-is-better-than-you-think-2026-12-20"
         },
         {
-          "title": "Government Must Step In and Slow AI Development",
-          "link": "https://www.realclearpolitics.com/technology/links/government-must-step-in-and-slow-ai-development-2026-12-19"
+          "title": "For Safer Streets, Don't Try Kids as Adults, Invest in Them",
+          "link": "https://www.realclearpolitics.com/crime/links/for-safer-streets-dont-try-kids-as-adults-invest-in-them-2026-12-20"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:19.359Z"
+      "updatedAt": "2026-12-20T14:15:01.287Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Senate passes landmark college sports bill, sending it to Trump",
-          "link": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+          "title": "The US can’t reindustrialize alone",
+          "link": "https://thehill.com/opinion/international/6289982-near-global-economy-coalition/"
         },
         {
-          "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
-          "link": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/"
+          "title": "The 5 Democrats who voted for the failed GOP-backed NDAA",
+          "link": "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/"
         },
         {
-          "title": "Senate confirms final Trump district court judge of 119th Congress",
-          "link": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/"
+          "title": "Higher education, heal thyself!",
+          "link": "https://thehill.com/opinion/education/6288881-higher-education-reform-agenda/"
         },
         {
-          "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
-          "link": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/"
+          "title": "US military strikes third suspected drug boat in 3 days, killing 4",
+          "link": "https://thehill.com/policy/defense/6293173-us-military-strike-drug-boat/"
         },
         {
-          "title": "What to know about automatic draft registration",
-          "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/"
+          "title": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration",
+          "link": "https://thehill.com/regulation/court-battles/6291586-trump-administration-pretti-killing-charge-battle/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:19.632Z"
+      "updatedAt": "2026-12-20T14:15:01.726Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+        },
         {
           "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
           "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
@@ -134,17 +138,25 @@
         {
           "title": "PBS station learned “important lessons” after losing access to 50TB of data",
           "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
-        },
-        {
-          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-          "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:19.741Z"
+      "updatedAt": "2026-12-20T14:15:01.878Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+          "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
+        },
+        {
+          "title": "The US is supercharging car dependency",
+          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
         {
           "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
           "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
@@ -152,27 +164,15 @@
         {
           "title": "The Verge’s 2026 holiday gift guide for kids",
           "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
-        },
-        {
-          "title": "The year AI got better, and the backlash got worse",
-          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-        },
-        {
-          "title": "Of course AI can’t make GTA VI",
-          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
-        },
-        {
-          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-          "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:19.861Z"
+      "updatedAt": "2026-12-20T14:15:02.011Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
           "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -180,28 +180,28 @@
           "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+          "title": "Jordan executes three men over deadly church shooting",
+          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Vance calls out hecklers as he's booed at conservative conference",
           "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:20.081Z"
+      "updatedAt": "2026-12-20T14:15:02.344Z"
     },
     "BBC News": {
       "items": [
@@ -210,54 +210,54 @@
           "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
           "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
           "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "title": "William dragging tree with family among festive images as Christmas card released",
+          "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Strictly Come Dancing crowns its latest winner",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
+          "title": "Seven arrested after teenager injured in suspected shooting",
+          "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "King's Christmas message to come from Highgrove for first time",
-          "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:20.137Z"
+      "updatedAt": "2026-12-20T14:15:02.400Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+          "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
         },
         {
-          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
-        },
-        {
-          "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
+          "title": "10 Ways Science Is Under Siege",
+          "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
         },
         {
           "title": "Congress Gives Final Approval to Landmark College Sports Bill",
           "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
         },
         {
-          "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html"
+          "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+        },
+        {
+          "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T07:50:20.217Z"
+      "updatedAt": "2026-12-20T14:15:02.466Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 46579.38,
-        "pct": 5.889806754213703
+        "price": 46484.44,
+        "pct": 5.6739778133122885
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-20T07:50:20.325Z"
+    "updatedAt": "2026-12-20T14:15:02.606Z"
   }
 }
