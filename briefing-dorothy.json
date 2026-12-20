@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-20T01:31:33.255Z",
+  "fetchedAt": "2026-12-20T07:18:29.898Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
-          "link": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise"
+          "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
+          "link": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech"
         },
         {
-          "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
-          "link": "https://www.foxnews.com/outkick-sports/arch-manning-throws-three-td-passes-ryan-wingo-texas-rolls-past-boise-state-44-18"
+          "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
+          "link": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
         },
         {
-          "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
-          "link": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue"
+          "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
+          "link": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash"
         },
         {
-          "title": "Saquon Barkley ruled out of Eagles game with what appears to be a recurring injury for the star RB",
-          "link": "https://www.foxnews.com/outkick-sports/saquon-barkley-ruled-out-eagles-game-recurring-injury-star-rb"
+          "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
+          "link": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting"
         },
         {
-          "title": "Ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
-          "link": "https://www.foxnews.com/travel/ski-town-slams-offenders-steep-fines-need-feel-pain"
+          "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
+          "link": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-slapped-major-sanctions-cap-circumvention-gary-trent-jr-deal"
         },
         {
-          "title": "Devin Haney vs Liam Paro Odds: How to Bet on the Fight and the Best Sportsbook Promos to Claim $2000+",
-          "link": "https://www.foxnews.com/outkick-betting/devin-haney-vs-liam-paro-odds-how-bet-fight-best-sportsbook-promos-claim-2000"
+          "title": "Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'",
+          "link": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:31.405Z"
+      "updatedAt": "2026-12-20T07:18:28.142Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,33 +59,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:31.544Z"
+      "updatedAt": "2026-12-20T07:18:28.231Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "What to know about the automatic draft",
+          "title": "Senate passes landmark college sports bill, sending it to Trump",
+          "link": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+        },
+        {
+          "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+          "link": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/"
+        },
+        {
+          "title": "Senate confirms final Trump district court judge of 119th Congress",
+          "link": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/"
+        },
+        {
+          "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+          "link": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/"
+        },
+        {
+          "title": "What to know about automatic draft registration",
           "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/"
-        },
-        {
-          "title": "Melania Trump fires back at Massie over Epstein files insinuation",
-          "link": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
-        },
-        {
-          "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
-          "link": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/"
-        },
-        {
-          "title": "Carlson says Trump, Miller 'betrayed' voters",
-          "link": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/"
-        },
-        {
-          "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
-          "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.018Z"
+      "updatedAt": "2026-12-20T07:18:28.703Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.086Z"
+      "updatedAt": "2026-12-20T07:18:28.774Z"
     },
     "The Verge": {
       "items": [
@@ -137,41 +137,41 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.143Z"
+      "updatedAt": "2026-12-20T07:18:28.877Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
           "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
           "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "US says thousands of Somali refugees could be deported",
-          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.481Z"
+      "updatedAt": "2026-12-20T07:18:29.145Z"
     },
     "BBC News": {
       "items": [
@@ -180,20 +180,20 @@
           "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Police officers injured as Israel anti-government protests turn violent",
+          "title": "Dozens injured as Israel anti-government protests turn violent",
           "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Strictly Come Dancing crowns its latest winner",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Strictly Come Dancing crowns its latest winner",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "King's Christmas message to come from Highgrove for first time",
@@ -201,7 +201,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.509Z"
+      "updatedAt": "2026-12-20T07:18:29.164Z"
     },
     "NY Times": {
       "items": [
@@ -218,16 +218,16 @@
           "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
         },
         {
-          "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html"
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
         },
         {
-          "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
+          "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.626Z"
+      "updatedAt": "2026-12-20T07:18:29.263Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:32.707Z"
+      "updatedAt": "2026-12-20T07:18:29.475Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:33.136Z"
+      "updatedAt": "2026-12-20T07:18:29.804Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T01:31:33.255Z"
+      "updatedAt": "2026-12-20T07:18:29.898Z"
     }
   }
 }
