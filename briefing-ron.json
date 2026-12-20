@@ -1,8 +1,12 @@
 {
-  "fetchedAt": "2026-12-19T22:53:46.787Z",
+  "fetchedAt": "2026-12-20T01:45:32.725Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+          "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
+        },
         {
           "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
@@ -22,44 +26,40 @@
         {
           "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
           "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-          "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:45.600Z"
+      "updatedAt": "2026-12-20T01:45:31.747Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'",
-          "link": "https://www.foxnews.com/entertainment/denis-villeneuve-robert-pattinson-rock-star-james-bond-inner-darkness"
+          "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
+          "link": "https://www.foxnews.com/outkick-sports/seahawks-rally-critical-win-remain-playoff-position-officially-eliminate-eagles-contention"
         },
         {
-          "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
-          "link": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream"
+          "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
+          "link": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise"
         },
         {
-          "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
-          "link": "https://www.foxnews.com/outkick-sports/bills-star-james-cook-verge-setting-nfl-record-most-consecutive-games-touchdown"
+          "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
+          "link": "https://www.foxnews.com/outkick-sports/arch-manning-throws-three-td-passes-ryan-wingo-texas-rolls-past-boise-state-44-18"
         },
         {
-          "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
-          "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report"
+          "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
+          "link": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue"
         },
         {
-          "title": "Meet the Jewish comedians who are fighting antisemitism with apolitical 'joy'",
-          "link": "https://www.foxnews.com/media/jewish-comedians-fighting-antisemitism-apolitical-joy"
+          "title": "Saquon Barkley ruled out of Eagles game with what appears to be a recurring injury for the star RB",
+          "link": "https://www.foxnews.com/outkick-sports/saquon-barkley-ruled-out-eagles-game-recurring-injury-star-rb"
         },
         {
-          "title": "Quadruple amputee cornhole pro charged with murder now facing even more charges",
-          "link": "https://www.foxnews.com/outkick-sports/quadruple-amputee-cornhole-pro-charged-murder-facing-more-charges"
+          "title": "Ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
+          "link": "https://www.foxnews.com/travel/ski-town-slams-offenders-steep-fines-need-feel-pain"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:45.694Z"
+      "updatedAt": "2026-12-20T01:45:31.842Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:45.778Z"
+      "updatedAt": "2026-12-20T01:45:31.916Z"
     },
     "The Hill": {
       "items": [
         {
+          "title": "What to know about the automatic draft",
+          "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/"
+        },
+        {
+          "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+          "link": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/"
+        },
+        {
+          "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
+          "link": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/"
+        },
+        {
+          "title": "Carlson says Trump, Miller 'betrayed' voters",
+          "link": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/"
+        },
+        {
           "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
           "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/"
-        },
-        {
-          "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
-          "link": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
-        },
-        {
-          "title": "Vance confronts hecklers at Turning Point USA conference",
-          "link": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
-        },
-        {
-          "title": "Thune calls Heritage Foundation president 'ill-informed,' 'irrelevant' after criticism",
-          "link": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/"
-        },
-        {
-          "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as 'mistake'",
-          "link": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:46.213Z"
+      "updatedAt": "2026-12-20T01:45:32.090Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:46.293Z"
+      "updatedAt": "2026-12-20T01:45:32.171Z"
     },
     "The Verge": {
       "items": [
@@ -167,7 +167,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:46.332Z"
+      "updatedAt": "2026-12-20T01:45:32.269Z"
     },
     "BBC World": {
       "items": [
@@ -201,13 +201,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:46.549Z"
+      "updatedAt": "2026-12-20T01:45:32.463Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Police officers injured as Israel anti-government protests turn violent",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -218,31 +222,19 @@
           "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "King's Christmas message to come from Highgrove for first time",
           "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-          "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-          "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:46.556Z"
+      "updatedAt": "2026-12-20T01:45:32.498Z"
     },
     "NY Times": {
       "items": [
-        {
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-        },
-        {
-          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-          "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
-        },
         {
           "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
           "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
@@ -254,10 +246,18 @@
         {
           "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
           "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html"
+        },
+        {
+          "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html"
+        },
+        {
+          "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-19T22:53:46.590Z"
+      "updatedAt": "2026-12-20T01:45:32.602Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 47136.91,
-        "pct": 6.561669940325864
+        "price": 46915.06,
+        "pct": 6.652914600029909
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-19T22:53:46.787Z"
+    "updatedAt": "2026-12-20T01:45:32.725Z"
   }
 }
