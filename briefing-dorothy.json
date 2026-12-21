@@ -1,68 +1,80 @@
 {
-  "fetchedAt": "2026-12-21T00:56:39.295Z",
+  "fetchedAt": "2026-12-21T06:41:07.661Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-          "link": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video"
+          "title": "Frankie Valli, Four Seasons singer who inspired Jersey Boys, dies at 92",
+          "link": "https://www.foxnews.com/entertainment/frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-92"
         },
         {
-          "title": "Fernando Mendoza's 'miracle' touchdown run should give Raiders fans faith in the team's future",
-          "link": "https://www.foxnews.com/outkick-sports/fernando-mendoza-miracle-touchdown-run-should-give-raiders-fans-faith-teams-future"
+          "title": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
+          "link": "https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north"
         },
         {
-          "title": "NORAD puts Santa Claus on its radar as beloved Christmas Eve military tradition enters its 71st year",
-          "link": "https://www.foxnews.com/us/norad-puts-santa-claus-its-radar-beloved-christmas-eve-military-tradition-enters-its-71st-year"
+          "title": "Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing",
+          "link": "https://www.foxnews.com/outkick-sports/dan-quinn-belongs-hot-seat-commanders-blow-another-game-no-business-losing"
         },
         {
-          "title": "Arizona prosecutors seek death penalty after they say first date ended in shallow desert grave",
-          "link": "https://www.foxnews.com/us/arizona-prosecutors-seek-death-penalty-after-say-first-date-ended-shallow-desert-grave"
+          "title": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
+          "link": "https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers"
         },
         {
-          "title": "Polar bear chases group of people into building and paws at glass door in wild viral video",
-          "link": "https://www.foxnews.com/outkick-sports/polar-bear-chases-group-people-building-paws-glass-door-wild-viral-video"
+          "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+          "link": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
         },
         {
-          "title": "Spencer Pratt commits to staying in politics at AmFest, threatens to find ‘patriot farmer’ to challenge Thune",
-          "link": "https://www.foxnews.com/media/spencer-pratt-commits-staying-politics-amfest-threatens-find-patriot-farmer-challenge-thune"
+          "title": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
+          "link": "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:37.433Z"
+      "updatedAt": "2026-12-21T06:41:06.396Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "The GOP Wants Marco Rubio To Save It From JD Vance",
-          "link": "https://www.realclearpolitics.com/republican-party/links/the-gop-wants-marco-rubio-to-save-it-from-jd-vance-2026-12-20"
+          "title": "Sarah Huckabee Sanders Says MAGA Isn't Dead",
+          "link": "https://www.realclearpolitics.com/republican-party/links/sarah-huckabee-sanders-says-maga-isnt-dead-2026-12-20"
         },
         {
-          "title": "Why Faculty Political Balance Matters at Universities",
-          "link": "https://www.realclearpolitics.com/education/links/why-faculty-political-balance-matters-at-universities-2026-12-20"
+          "title": "Mamdani & Hochul Offer Lip Service to Jacky Liang",
+          "link": "https://www.realclearpolitics.com/crime/links/mamdani-hochul-offer-lip-service-to-jacky-liang-2026-12-20"
         },
         {
-          "title": "Expect Another Unhinged Special Counsel",
-          "link": "https://www.realclearpolitics.com/presidential/links/expect-another-unhinged-special-counsel-2026-12-20"
+          "title": "The Internet Failed as a Social Technology",
+          "link": "https://www.realclearpolitics.com/technology/links/the-internet-failed-as-a-social-technology-2026-12-20"
         },
         {
-          "title": "A Quiet Kingmaker Shaping Dems’ Future on Immigration",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/a-quiet-kingmaker-shaping-dems-future-on-immigration-2026-12-20"
+          "title": "Lame-Duck Trump Getting Lamer After Bad Week",
+          "link": "https://www.realclearpolitics.com/presidential/links/lame-duck-trump-getting-lamer-after-bad-week-2026-12-20"
         },
         {
-          "title": "Private Equity Is Making Healthcare Sicker",
-          "link": "https://www.realclearpolitics.com/health-care/links/private-equity-is-making-healthcare-sicker-2026-12-20"
+          "title": "The Left's Dangerous Delusion About the Butler Shooting",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/the-lefts-dangerous-delusion-about-the-butler-shooting-2026-12-20"
         },
         {
-          "title": "Nvidia Employees Gave $1.2 Million to Dems in 2026",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/nvidia-employees-gave-12-million-to-dems-in-2026-2026-12-20"
+          "title": "The 5 Most Stunning Moments of 2026",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/the-5-most-stunning-moments-of-2026-2026-12-20"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:37.503Z"
+      "updatedAt": "2026-12-21T06:41:06.476Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Medicare will soon count the nursing home falls that end in the hospital, reported or not",
+          "link": "https://thehill.com/opinion/healthcare/6293926-cms-to-update-nursing-home-falls/"
+        },
+        {
+          "title": "Trump calls lame-duck period one of history's 'most productive Legislative Sessions'",
+          "link": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
+        },
+        {
+          "title": "GOP rep on potential US operations in Cuba: 'I'll leave that to Marco Rubio'",
+          "link": "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/"
+        },
         {
           "title": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
           "link": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/"
@@ -70,22 +82,10 @@
         {
           "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
           "link": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/"
-        },
-        {
-          "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
-          "link": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/"
-        },
-        {
-          "title": "Dingell criticizes Newsom over understanding of politics",
-          "link": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/"
-        },
-        {
-          "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
-          "link": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.162Z"
+      "updatedAt": "2026-12-21T06:41:06.706Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,10 +111,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.242Z"
+      "updatedAt": "2026-12-21T06:41:06.784Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        },
         {
           "title": "The Verge’s 2026 holiday gift guide",
           "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
@@ -130,52 +134,14 @@
         {
           "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-        },
-        {
-          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.445Z"
+      "updatedAt": "2026-12-21T06:41:06.882Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Jordan executes three men over deadly church shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.652Z"
-    },
-    "BBC News": {
-      "items": [
-        {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
         },
@@ -184,50 +150,84 @@
           "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "William drags Christmas tree as family laugh in festive photos",
-          "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss"
+          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
           "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-          "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
-          "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss"
+          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+          "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.739Z"
+      "updatedAt": "2026-12-21T06:41:07.058Z"
+    },
+    "BBC News": {
+      "items": [
+        {
+          "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Joanne Young says she will look ex-husband in the eye at sentencing over abuse",
+          "link": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ok": true,
+      "updatedAt": "2026-12-21T06:41:07.083Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+          "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html"
+        },
+        {
+          "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+          "link": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html"
+        },
+        {
+          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+          "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html"
+        },
         {
           "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
           "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html"
         },
         {
-          "title": "Cancer Research Has Been Disrupted Under Trump",
-          "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
-        },
-        {
-          "title": "10 Ways Science Is Under Siege",
-          "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
-        },
-        {
-          "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-          "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
-        },
-        {
-          "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-          "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html"
+          "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
+          "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.846Z"
+      "updatedAt": "2026-12-21T06:41:07.185Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:38.935Z"
+      "updatedAt": "2026-12-21T06:41:07.330Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:39.192Z"
+      "updatedAt": "2026-12-21T06:41:07.573Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-21T00:56:39.295Z"
+      "updatedAt": "2026-12-21T06:41:07.661Z"
     }
   }
 }
