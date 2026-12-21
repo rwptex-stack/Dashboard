@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T23:17:27.445Z",
+  "fetchedAt": "2026-12-21T05:00:22.803Z",
   "feeds": {
     "MarketWatch": {
       "items": [
@@ -12,6 +12,10 @@
           "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
         },
         {
+          "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+          "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories"
+        },
+        {
           "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
           "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
         },
@@ -22,100 +26,96 @@
         {
           "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
           "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-          "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:24.761Z"
+      "updatedAt": "2026-12-21T05:00:21.359Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
-          "link": "https://www.foxnews.com/outkick-sports/three-nfl-head-coaches-hot-seat-turn-heat-higher-day-brutal-inexplicable-losses"
+          "title": "Frankie Valli, Four Seasons singer who inspired Jersey Boys, dies at 92",
+          "link": "https://www.foxnews.com/entertainment/frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-92"
         },
         {
-          "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
-          "link": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning"
+          "title": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
+          "link": "https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north"
         },
         {
-          "title": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
-          "link": "https://www.foxnews.com/us/four-arrests-mark-sharp-turn-probe-florida-commissioners-son-shot-dead-inside-tent-while-camping"
+          "title": "Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing",
+          "link": "https://www.foxnews.com/outkick-sports/dan-quinn-belongs-hot-seat-commanders-blow-another-game-no-business-losing"
         },
         {
-          "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
-          "link": "https://www.foxnews.com/outkick-sports/protect-college-sports-act-set-pass-2028-2027-mad-dash-last-true-wild-west-season"
+          "title": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
+          "link": "https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers"
         },
         {
-          "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
-          "link": "https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center"
+          "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+          "link": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
         },
         {
-          "title": "Iowa's win over Tennessee is the latest final straw for Paul Finebaum's SEC-ESPN's marketing campaign",
-          "link": "https://www.foxnews.com/outkick-sports/iowas-win-tennessee-latest-final-straw-paul-finebaums-sec-espn-marketing-campaign"
+          "title": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
+          "link": "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:24.892Z"
+      "updatedAt": "2026-12-21T05:00:21.519Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "The GOP Wants Marco Rubio To Save It From JD Vance",
-          "link": "https://www.realclearpolitics.com/republican-party/links/the-gop-wants-marco-rubio-to-save-it-from-jd-vance-2026-12-20"
+          "title": "Young Americans Are Right to Be Frustrated",
+          "link": "https://www.realclearpolitics.com/markets/links/young-americans-are-right-to-be-frustrated-2026-12-20"
         },
         {
-          "title": "Why Faculty Political Balance Matters at Universities",
-          "link": "https://www.realclearpolitics.com/education/links/why-faculty-political-balance-matters-at-universities-2026-12-20"
+          "title": "Republican Trifecta Ends In Embarrassing Fashion",
+          "link": "https://www.realclearpolitics.com/congress/links/republican-trifecta-ends-in-embarrassing-fashion-2026-12-20"
         },
         {
-          "title": "Expect Another Unhinged Special Counsel",
-          "link": "https://www.realclearpolitics.com/presidential/links/expect-another-unhinged-special-counsel-2026-12-20"
+          "title": "Who Granted AI Billionaires the Right to Play God?",
+          "link": "https://www.realclearpolitics.com/technology/links/who-granted-ai-billionaires-the-right-to-play-god-2026-12-20"
         },
         {
-          "title": "A Quiet Kingmaker Shaping Dems’ Future on Immigration",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/a-quiet-kingmaker-shaping-dems-future-on-immigration-2026-12-20"
+          "title": "Republican Populism After Trump",
+          "link": "https://www.realclearpolitics.com/republican-party/links/republican-populism-after-trump-2026-12-20"
         },
         {
-          "title": "Private Equity Is Making Healthcare Sicker",
-          "link": "https://www.realclearpolitics.com/health-care/links/private-equity-is-making-healthcare-sicker-2026-12-20"
+          "title": "Cuba's Regime-Change Deadline Approaches",
+          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/cubas-regime-change-deadline-approaches-2026-12-20"
         },
         {
-          "title": "Nvidia Employees Gave $1.2 Million to Dems in 2026",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/nvidia-employees-gave-12-million-to-dems-in-2026-2026-12-20"
+          "title": "Vance Is Wrong, Globalism Is Alive and Well",
+          "link": "https://www.realclearpolitics.com/trade/links/vance-is-wrong-globalism-is-alive-and-well-2026-12-20"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:24.987Z"
+      "updatedAt": "2026-12-21T05:00:21.598Z"
     },
     "The Hill": {
       "items": [
         {
+          "title": "Trump calls lame-duck period one of history's 'most productive Legislative Sessions'",
+          "link": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/"
+        },
+        {
+          "title": "GOP rep on potential US operations in Cuba: 'I'll leave that to Marco Rubio'",
+          "link": "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/"
+        },
+        {
+          "title": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
+          "link": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/"
+        },
+        {
+          "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
+          "link": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/"
+        },
+        {
           "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
           "link": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/"
-        },
-        {
-          "title": "Dingell criticizes Newsom over understanding of politics",
-          "link": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/"
-        },
-        {
-          "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
-          "link": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/"
-        },
-        {
-          "title": "This week on the Hill: House holds last votes of the year",
-          "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/"
-        },
-        {
-          "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
-          "link": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:25.674Z"
+      "updatedAt": "2026-12-21T05:00:22.421Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:25.835Z"
+      "updatedAt": "2026-12-21T05:00:22.492Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        },
         {
           "title": "The Verge’s 2026 holiday gift guide",
           "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
@@ -160,104 +164,100 @@
         {
           "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-        },
-        {
-          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:27.012Z"
+      "updatedAt": "2026-12-21T05:00:22.605Z"
     },
     "BBC World": {
       "items": [
-        {
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Jordan executes three men over deadly church shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ok": true,
-      "updatedAt": "2026-12-20T23:17:27.236Z"
-    },
-    "BBC News": {
-      "items": [
-        {
           "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: BBC reports from Hezbollah protest in Beirut",
-          "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+          "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+          "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ok": true,
+      "updatedAt": "2026-12-21T05:00:22.647Z"
+    },
+    "BBC News": {
+      "items": [
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "William drags Christmas tree as family laugh in festive photos",
           "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Snow is on the way - but will it last until Christmas?",
-          "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss"
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:27.267Z"
+      "updatedAt": "2026-12-21T05:00:22.661Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Cancer Research Has Been Disrupted Under Trump",
-          "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+          "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+          "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html"
         },
         {
-          "title": "10 Ways Science Is Under Siege",
-          "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
+          "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+          "link": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html"
+        },
+        {
+          "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
+        },
+        {
+          "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+          "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html"
         },
         {
           "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
           "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
-        },
-        {
-          "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-          "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html"
-        },
-        {
-          "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-          "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-20T23:17:27.324Z"
+      "updatedAt": "2026-12-21T05:00:22.708Z"
     }
   },
   "indices": {
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3677.9,
-        "pct": -1.6104438083518315
+        "price": 3687,
+        "pct": 1.3246125096185506
       },
       {
         "name": "Bitcoin",
-        "price": 46197.34,
-        "pct": 5.021307822446473
+        "price": 45630.82,
+        "pct": 1.9169899582411318
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-20T23:17:27.445Z"
+    "updatedAt": "2026-12-21T05:00:22.803Z"
   }
 }
