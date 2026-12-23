@@ -1,8 +1,20 @@
 {
-  "fetchedAt": "2026-12-23T00:17:01.500Z",
+  "fetchedAt": "2026-12-23T06:59:28.109Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Is it fair to ask a family member for a loan right before Christmas?",
+          "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+        },
+        {
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+          "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
+        },
         {
           "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
           "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
@@ -14,108 +26,96 @@
         {
           "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
           "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Is it fair to ask a family member for a loan right before Christmas?",
-          "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
-        },
-        {
-          "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-          "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:00.235Z"
+      "updatedAt": "2026-12-23T06:59:25.637Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Wayfair End-of-Year Clearance Sale: Save up to 86% on bedding, furniture and at-home fitness finds",
-          "link": "https://www.foxnews.com/deals/wayfair-end-of-year-clearance-sale"
+          "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
+          "link": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor"
         },
         {
-          "title": "LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming",
-          "link": "https://www.foxnews.com/outkick-sports/lebron-james-stays-nike-kevin-durant-firing-jaylen-brown-fuming"
+          "title": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
+          "link": "https://www.foxnews.com/outkick-sports/lsu-mens-basketball-keeps-winning-going-first-game-without-suspended-coach-will-wade"
         },
         {
-          "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
-          "link": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections"
+          "title": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
+          "link": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller"
         },
         {
-          "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
-          "link": "https://www.foxnews.com/travel/one-9-hour-window-absolute-worst-time-drive-christmas-week"
+          "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+          "link": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop"
         },
         {
-          "title": "Bears sign Super Bowl champion to practice squad and Caleb Williams is literally jumping for joy",
-          "link": "https://www.foxnews.com/outkick-sports/bears-sign-super-bowl-champion-practice-squad-caleb-williams-literally-jumping-joy"
+          "title": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
+          "link": "https://www.foxnews.com/outkick-sports/former-nfl-star-chris-johnson-joins-titans-ring-honor-private-ceremony-home-amid-als-battle"
         },
         {
-          "title": "Some Detroit residents urge Sen-elect Abdul El-Sayed to prioritize healthcare over reparations",
-          "link": "https://www.foxnews.com/media/detroit-residents-urge-sen-elect-abdul-el-sayed-prioritize-healthcare-over-reparations"
+          "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
+          "link": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:00.481Z"
+      "updatedAt": "2026-12-23T06:59:25.949Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Would DeSantis Be Even Better Than Vance, Rubio?",
-          "link": "https://www.realclearpolitics.com/presidential/links/vance-vs-rubio-would-desantis-be-even-better-2026-12-22"
+          "title": "I'm Turning to Handwritten Cards This Holiday Season",
+          "link": "https://www.realclearpolitics.com/technology/links/im-turning-to-handwritten-cards-this-holiday-season-2026-12-22"
         },
         {
-          "title": "This Is Why Reform Made a Christmas Ad",
-          "link": "https://www.realclearpolitics.com/europe/links/this-is-why-reform-made-a-christmas-ad-2026-12-22"
+          "title": "How AI Threatens the Powerful With Kevin Bass",
+          "link": "https://www.realclearpolitics.com/technology/links/how-ai-threatens-the-powerful-with-kevin-bass-2026-12-22"
         },
         {
-          "title": "Chance of a Post-American Internet Was Finally Born",
-          "link": "https://www.realclearpolitics.com/technology/links/chance-of-a-post-american-internet-was-finally-born-2026-12-22"
+          "title": "We Don't Have Free Markets--You Are Being Played",
+          "link": "https://www.realclearpolitics.com/the-media-free-press/links/we-dont-have-free-markets--you-are-being-played-2026-12-22"
         },
         {
-          "title": "ProPublica Lying About Me, My Church and the Bible",
-          "link": "https://www.realclearpolitics.com/the-media-free-press/links/propublica-lying-about-me-my-church-and-the-bible-2026-12-22"
+          "title": "Mamdani's 'Sorrow' Rings Hollow",
+          "link": "https://www.realclearpolitics.com/crime/links/mamdanis-sorrow-rings-hollow-2026-12-22"
         },
         {
-          "title": "How Barnyard Epithet Became Field of Scholarly Study",
-          "link": "https://www.realclearpolitics.com/education/links/how-barnyard-epithet-became-field-of-scholarly-study-2026-12-22"
+          "title": "What Sen. Sanders Built",
+          "link": "https://www.realclearpolitics.com/congress/links/what-sen-sanders-built-2026-12-22"
         },
         {
-          "title": "How Crazy Is a Blue Texas?",
-          "link": "https://www.realclearpolitics.com/state-elections/links/how-crazy-is-a-blue-texas-2026-12-22"
+          "title": "Voters Wanted Trump To End Wars, Drain the Swamp",
+          "link": "https://www.realclearpolitics.com/presidential/links/voters-wanted-trump-to-end-wars-drain-the-swamp-2026-12-22"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:00.624Z"
+      "updatedAt": "2026-12-23T06:59:26.298Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "EPA loosens TSCA reviews",
-          "link": "https://thehill.com/newsletters/energy-environment/6298468-epa-loosens-tsca-reviews/"
+          "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+          "link": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/"
         },
         {
-          "title": "Senate to grill Hegseth over Iran war",
-          "link": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/"
+          "title": "Trump warns chip export bill could drive stocks down 'substantially'",
+          "link": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
         },
         {
-          "title": "Chip legislation gets international criticism",
-          "link": "https://thehill.com/newsletters/technology/6298427-chip-legislation-gets-international-criticism/"
+          "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+          "link": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/"
         },
         {
-          "title": "Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say",
-          "link": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/"
+          "title": "SantaCon organizer pleads guilty to tax charge after he's accused of taking $1.4M",
+          "link": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/"
         },
         {
-          "title": "Trump administration loosens chemical safety reviews",
-          "link": "https://thehill.com/policy/energy-environment/6298373-epa-loosens-chemical-safety-reviews/"
+          "title": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
+          "link": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:00.901Z"
+      "updatedAt": "2026-12-23T06:59:27.022Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:00.987Z"
+      "updatedAt": "2026-12-23T06:59:27.193Z"
     },
     "The Verge": {
       "items": [
@@ -167,74 +167,78 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:01.061Z"
+      "updatedAt": "2026-12-23T06:59:27.384Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
           "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "SpaceX makes historic double catch of Starship rocket",
           "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "What we know about Ukraine's new ballistic missile",
-          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:01.148Z"
+      "updatedAt": "2026-12-23T06:59:27.630Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Police hunt seventh suspect in Joanne Young case",
-          "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
+          "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+          "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "What we know about Ukraine's new ballistic missile",
-          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
           "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Inside Trump's $25m deal to buy American Red Cross building",
-          "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss"
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Teenager found with fatal stab wounds after crash",
-          "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+          "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+          "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+          "title": "Mistletoe claims world record for its super-sized genome",
+          "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:01.187Z"
+      "updatedAt": "2026-12-23T06:59:27.660Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+          "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+        },
         {
           "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
           "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
@@ -244,33 +248,29 @@
           "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html"
         },
         {
-          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-          "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html"
+          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
         },
         {
-          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-          "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
-        },
-        {
-          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-          "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+          "title": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
+          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T00:17:01.335Z"
+      "updatedAt": "2026-12-23T06:59:27.868Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7349.16,
-        "pct": 6.610613538049106
+        "price": 7318.07,
+        "pct": 6.159606351527385
       },
       {
         "name": "Dow Jones",
-        "price": 49799.8,
-        "pct": 4.372535158281168
+        "price": 49781.23,
+        "pct": 4.333615363866547
       },
       {
         "name": "Nasdaq",
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3617.4,
-        "pct": -3.1382209607454565
+        "price": 3607.4,
+        "pct": -1.9168547268821883
       },
       {
         "name": "Bitcoin",
-        "price": 47761.04,
-        "pct": 1.5180615743799253
+        "price": 47227.94,
+        "pct": 0.38493552383115603
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-23T00:17:01.500Z"
+    "updatedAt": "2026-12-23T06:59:28.109Z"
   }
 }
