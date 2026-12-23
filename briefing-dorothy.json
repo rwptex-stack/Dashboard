@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-22T19:43:55.347Z",
+  "fetchedAt": "2026-12-23T00:01:36.071Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "NYC man faces federal hate crime charges after alleged subway attack on queer rider",
-          "link": "https://www.foxnews.com/us/nyc-man-faces-federal-hate-crime-charges-after-alleged-subway-attack-queer-rider"
+          "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+          "link": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections"
         },
         {
-          "title": "Why your bank keeps asking you to verify it's really you",
-          "link": "https://www.foxnews.com/tech/why-your-bank-keeps-asking-verify-really-you"
+          "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
+          "link": "https://www.foxnews.com/travel/one-9-hour-window-absolute-worst-time-drive-christmas-week"
         },
         {
-          "title": "'Beer before wine, you'll be fine': Here's what science actually says about drink order",
-          "link": "https://www.foxnews.com/food-drink/beer-before-wine-youll-fine-heres-what-science-actually-says-about-drink-order"
+          "title": "Bears sign Super Bowl champion to practice squad and Caleb Williams is literally jumping for joy",
+          "link": "https://www.foxnews.com/outkick-sports/bears-sign-super-bowl-champion-practice-squad-caleb-williams-literally-jumping-joy"
         },
         {
-          "title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
-          "link": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench"
+          "title": "Some Detroit residents urge Sen.-elect Abdul El-Sayed to prioritize healthcare over reparations",
+          "link": "https://www.foxnews.com/media/detroit-residents-urge-sen-elect-abdul-el-sayed-prioritize-healthcare-over-reparations"
         },
         {
-          "title": "ASU coach Molly Miller delivers Christmas spirit along with another gift-wrapped win and motivational speech",
-          "link": "https://www.foxnews.com/outkick-sports/asu-coach-molly-miller-delivers-christmas-spirit-gift-wrapped-win-motivational-speech"
+          "title": "Ro Khanna allegedly pressed Democratic strategist about an X post as his wife gave birth",
+          "link": "https://www.foxnews.com/media/ro-khanna-allegedly-pressed-democratic-strategist-x-post-wife-gave-birth"
         },
         {
-          "title": "Trump causes Dem rift with move that has top party figures splintering",
-          "link": "https://www.foxnews.com/politics/trump-causes-dem-rift-move-top-party-figures-splintering"
+          "title": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
+          "link": "https://www.foxnews.com/us/santacon-organizer-admits-790k-tax-fraud-after-spending-charity-funds-lakefront-upgrades-trips"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:52.533Z"
+      "updatedAt": "2026-12-23T00:01:34.043Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,62 +59,70 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:52.653Z"
+      "updatedAt": "2026-12-23T00:01:34.227Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Warren: Trump childcare proposal ‘pits families against each other’",
-          "link": "https://thehill.com/policy/healthcare/6297824-elizabeth-warren-donald-trump-childcare-proposal-stay-at-home-families-criticism/"
+          "title": "EPA loosens TSCA reviews",
+          "link": "https://thehill.com/newsletters/energy-environment/6298468-epa-loosens-tsca-reviews/"
         },
         {
-          "title": "Cornyn: GOP can't win without building up 'traditional conservative' coalition",
-          "link": "https://thehill.com/homenews/senate/6297736-cornyn-gop-traditional-coalition-warning/"
+          "title": "Senate to grill Hegseth over Iran war",
+          "link": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/"
         },
         {
-          "title": "Xbox resolves outage that left players locked out of GTA 6, other games",
-          "link": "https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/"
+          "title": "Chip legislation gets international criticism",
+          "link": "https://thehill.com/newsletters/technology/6298427-chip-legislation-gets-international-criticism/"
         },
         {
-          "title": "Marco Rubio threatens to remove Somali refugees who came to US legally",
-          "link": "https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/"
+          "title": "Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say",
+          "link": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/"
         },
         {
-          "title": "Huang says he's '100 percent' back as Nvidia CEO",
-          "link": "https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/"
+          "title": "Trump administration loosens chemical safety reviews",
+          "link": "https://thehill.com/policy/energy-environment/6298373-epa-loosens-chemical-safety-reviews/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:53.194Z"
+      "updatedAt": "2026-12-23T00:01:34.590Z"
     },
     "Ars Technica": {
       "items": [
         {
-          "title": "Live-action Legend of Zelda gets first trailer",
-          "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
         },
         {
-          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-          "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+          "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+          "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
         },
         {
-          "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-          "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
+          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/"
         },
         {
-          "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-          "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
+          "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+          "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
         },
         {
-          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+          "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:53.355Z"
+      "updatedAt": "2026-12-23T00:01:34.691Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+        },
+        {
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        },
         {
           "title": "Xbox service is ‘back to normal’ after this morning’s outage",
           "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
@@ -126,21 +134,25 @@
         {
           "title": "Amazon is now knocking more than 80 percent off select streaming services",
           "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale"
-        },
-        {
-          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-          "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-        },
-        {
-          "title": "Cheap stuff that doesn’t suck, take 4",
-          "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:53.527Z"
+      "updatedAt": "2026-12-23T00:01:34.829Z"
     },
     "BBC World": {
       "items": [
+        {
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "What we know about Ukraine's new ballistic missile",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
@@ -150,28 +162,16 @@
           "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "China and EU criticise US move to restrict AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-          "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Houthis and Yemen government trade blame after strike kills 17",
-          "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:53.748Z"
+      "updatedAt": "2026-12-23T00:01:34.982Z"
     },
     "BBC News": {
       "items": [
@@ -180,57 +180,65 @@
           "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+          "title": "What we know about Ukraine's new ballistic missile",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-          "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss"
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
-          "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss"
+          "title": "Teenager found with fatal stab wounds after crash",
+          "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Festive 1p supermarket veg sale causes farmer fury",
-          "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:53.793Z"
+      "updatedAt": "2026-12-23T00:01:35.080Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
+        },
+        {
+          "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+          "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html"
+        },
         {
           "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
           "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html"
         },
         {
-          "title": "Hegseth Summoned to Testify Before Senate Panel in January",
-          "link": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html"
+          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
         },
         {
-          "title": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
-          "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
-        },
-        {
-          "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-          "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
-        },
-        {
-          "title": "How a Tiny Chip Became America’s Biggest Weapon",
-          "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html"
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:53.872Z"
+      "updatedAt": "2026-12-23T00:01:35.203Z"
     },
     "ARTNews": {
       "items": [
+        {
+          "title": "Picasso’s Guernica Is Worth €0 on the Reina Sofía’s Books",
+          "link": "https://www.artnews.com/art-news/news/reina-sofia-picasso-guernica-zero-euros-valuation-1234811517/"
+        },
+        {
+          "title": "New Tomb Discovery in Egypt Linked to King Ramses II’s Wife and Son",
+          "link": "https://www.artnews.com/art-news/news/new-tomb-discovery-saqqara-egypt-king-ramses-ii-wife-son-1234811512/"
+        },
         {
           "title": "Manhattan D.A.’s Office Returns 24 Looted Antiquities, Many From the Metropolitan Museum of Art, to Six Countries",
           "link": "https://www.artnews.com/art-news/news/manhattan-da-returns-24-looted-antiquities-italy-greece-egypt-1234811509/"
@@ -246,18 +254,10 @@
         {
           "title": "Sale of Record-Breaking Romanian Painting Under Dispute Over Ownership Claim",
           "link": "https://www.artnews.com/art-news/news/romanian-painting-ioan-andreescuauction-ownership-claim-1234811482/"
-        },
-        {
-          "title": "John Waters, Judith Butler, and More Will Curate Cindy Sherman Survey in Milan",
-          "link": "https://www.artnews.com/art-news/news/cindy-sherman-fondazione-prada-john-waters-judith-butler-1234811475/"
-        },
-        {
-          "title": "The Year in Asia: Hong Kong Auctions Jump 35 Percent as Art Market Matures Beyond the Hype",
-          "link": "https://www.artnews.com/list/art-news/market/the-year-in-asia-art-market-1234811259/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:54.908Z"
+      "updatedAt": "2026-12-23T00:01:35.328Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:55.257Z"
+      "updatedAt": "2026-12-23T00:01:35.923Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-22T19:43:55.347Z"
+      "updatedAt": "2026-12-23T00:01:36.071Z"
     }
   }
 }
