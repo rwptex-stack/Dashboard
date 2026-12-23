@@ -1,124 +1,136 @@
 {
-  "fetchedAt": "2026-12-23T06:59:28.109Z",
+  "fetchedAt": "2026-12-23T14:47:42.061Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "Is it fair to ask a family member for a loan right before Christmas?",
-          "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+          "title": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+          "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
         },
         {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-          "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
-        },
-        {
-          "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-          "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
+          "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+          "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
         },
         {
           "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
           "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
         },
         {
-          "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+          "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+          "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
+          "link": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+          "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:25.637Z"
+      "updatedAt": "2026-12-23T14:47:41.139Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
-          "link": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor"
+          "title": "LeBron James backs Cooper Flagg in the face of bubbling anti-White basketball player narrative",
+          "link": "https://www.foxnews.com/outkick-sports/lebron-james-backs-cooper-flagg-face-bubbling-anti-white-basketball-player-narrative"
         },
         {
-          "title": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
-          "link": "https://www.foxnews.com/outkick-sports/lsu-mens-basketball-keeps-winning-going-first-game-without-suspended-coach-will-wade"
+          "title": "United flight to Las Vegas aborts landing when high winds rock aircraft",
+          "link": "https://www.foxnews.com/us/united-flight-las-vegas-aborts-landing-high-winds-rock-aircraft"
         },
         {
-          "title": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
-          "link": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller"
+          "title": "Hockey kid steals the show during Penguins intermission with a ruthless shot at Mike McCarthy",
+          "link": "https://www.foxnews.com/outkick-sports/hockey-kid-steals-show-penguins-intermission-ruthless-shot-mike-mccarthy"
         },
         {
-          "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
-          "link": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop"
+          "title": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
+          "link": "https://www.foxnews.com/entertainment/justin-timberlake-denies-romantic-moment-co-star-jessica-biel-admits-broke-heart"
         },
         {
-          "title": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
-          "link": "https://www.foxnews.com/outkick-sports/former-nfl-star-chris-johnson-joins-titans-ring-honor-private-ceremony-home-amid-als-battle"
+          "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
+          "link": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj"
         },
         {
-          "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
-          "link": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm"
+          "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
+          "link": "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:25.949Z"
+      "updatedAt": "2026-12-23T14:47:41.220Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "I'm Turning to Handwritten Cards This Holiday Season",
-          "link": "https://www.realclearpolitics.com/technology/links/im-turning-to-handwritten-cards-this-holiday-season-2026-12-22"
+          "title": "Clint Eastwood, Iconic Film Star and Director, Dies at 96",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/clint-eastwood-iconic-film-star-and-director-dies-at-96-2026-12-23"
         },
         {
-          "title": "How AI Threatens the Powerful With Kevin Bass",
-          "link": "https://www.realclearpolitics.com/technology/links/how-ai-threatens-the-powerful-with-kevin-bass-2026-12-22"
+          "title": "The ‘NY Times’ Is All Lies All the Time on Immigration",
+          "link": "https://www.realclearpolitics.com/immigration/links/the-ny-times-is-all-lies-all-the-time-on-immigration-2026-12-23"
         },
         {
-          "title": "We Don't Have Free Markets--You Are Being Played",
-          "link": "https://www.realclearpolitics.com/the-media-free-press/links/we-dont-have-free-markets--you-are-being-played-2026-12-22"
+          "title": "Dems’ Newfound Political Power Bodes Ill for the Law-Abiding",
+          "link": "https://www.realclearpolitics.com/crime/links/dems-newfound-political-power-bodes-ill-for-the-law-abiding-2026-12-23"
         },
         {
-          "title": "Mamdani's 'Sorrow' Rings Hollow",
-          "link": "https://www.realclearpolitics.com/crime/links/mamdanis-sorrow-rings-hollow-2026-12-22"
+          "title": "Don’t Buy Timothée Chalamet’s Anti-AI Panic",
+          "link": "https://www.realclearpolitics.com/technology/links/dont-buy-timothee-chalamets-anti-ai-panic-2026-12-23"
         },
         {
-          "title": "What Sen. Sanders Built",
-          "link": "https://www.realclearpolitics.com/congress/links/what-sen-sanders-built-2026-12-22"
+          "title": "Young Conservatives at TPUSA See a ‘Betrayal’ by Trump",
+          "link": "https://www.realclearpolitics.com/republican-party/links/young-conservatives-at-tpusa-see-a-betrayal-by-trump-2026-12-23"
         },
         {
-          "title": "Voters Wanted Trump To End Wars, Drain the Swamp",
-          "link": "https://www.realclearpolitics.com/presidential/links/voters-wanted-trump-to-end-wars-drain-the-swamp-2026-12-22"
+          "title": "Time for Trump to Oust Cuba’s Miguel Díaz-Canel",
+          "link": "https://www.realclearpolitics.com/caribbean/links/time-for-trump-to-oust-cubas-miguel-diaz-canel-2026-12-23"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:26.298Z"
+      "updatedAt": "2026-12-23T14:47:41.457Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-          "link": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/"
+          "title": "Trump wants to hide his defamatory statements behind the US government",
+          "link": "https://thehill.com/opinion/white-house/6292321-trump-carroll-supreme-court-appeal/"
         },
         {
-          "title": "Trump warns chip export bill could drive stocks down 'substantially'",
-          "link": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+          "title": "Senate Republican warns Trump on Cuba: No ‘imminent threat’",
+          "link": "https://thehill.com/homenews/senate/6298981-jerry-moran-senate-gop-trump-administration-cuba-threat/"
         },
         {
-          "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-          "link": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/"
+          "title": "To stop measles, states must tighten non-medical school vaccine exemptions",
+          "link": "https://thehill.com/opinion/healthcare/6295328-measles-outbreak-costs-millions/"
         },
         {
-          "title": "SantaCon organizer pleads guilty to tax charge after he's accused of taking $1.4M",
-          "link": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/"
+          "title": "Trump confirms communications director pick",
+          "link": "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/"
         },
         {
-          "title": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
-          "link": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/"
+          "title": "Live updates: Trump slated to sign farm bill, signals opposition to chip export controls",
+          "link": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:27.022Z"
+      "updatedAt": "2026-12-23T14:47:41.656Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Slate's sub-$25k electric truck goes into production",
+          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/"
+        },
+        {
+          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
+        },
+        {
+          "title": "Ars Technica's top video games of 2026",
+          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
+        },
         {
           "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
           "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
@@ -126,48 +138,36 @@
         {
           "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
           "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
-        },
-        {
-          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/"
-        },
-        {
-          "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-          "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
-        },
-        {
-          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-          "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:27.193Z"
+      "updatedAt": "2026-12-23T14:47:41.742Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+          "title": "Friend’s AI pendant is now $999 per month",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
         },
         {
-          "title": "Mathematicians challenge OpenAI to show its receipts",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
         },
         {
-          "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+          "title": "The year wearables got creepy",
+          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
         },
         {
-          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-          "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
+          "title": "Meta is glasslighting me on smart glasses privacy",
+          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
         },
         {
-          "title": "Amazon is now knocking more than 80 percent off select streaming services",
-          "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale"
+          "title": "No human in the loop",
+          "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:27.384Z"
+      "updatedAt": "2026-12-23T14:47:41.808Z"
     },
     "BBC World": {
       "items": [
@@ -180,28 +180,28 @@
           "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "SpaceX makes historic double catch of Starship rocket",
-          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Inside Trump's $25m deal to buy American Red Cross building",
-          "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss"
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:27.630Z"
+      "updatedAt": "2026-12-23T14:47:41.866Z"
     },
     "BBC News": {
       "items": [
@@ -210,42 +210,38 @@
           "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+          "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+          "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
           "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-          "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss"
+          "title": "Farage to receive state-funded armed security after increase in threats",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Mistletoe claims world record for its super-sized genome",
-          "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:27.660Z"
+      "updatedAt": "2026-12-23T14:47:41.890Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-          "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+          "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+          "link": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
         },
         {
-          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
-        },
-        {
-          "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
-          "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html"
+          "title": "Here’s How the United States Is Ruling Venezuela",
+          "link": "https://www.nytimes.com/article/venezuela-government-us-trump.html"
         },
         {
           "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
@@ -254,46 +250,50 @@
         {
           "title": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
           "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html"
+        },
+        {
+          "title": "The Subtle Choreography of the Vigilant Subway Rider",
+          "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T06:59:27.868Z"
+      "updatedAt": "2026-12-23T14:47:41.927Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7318.07,
-        "pct": 6.159606351527385
+        "price": 7343.08,
+        "pct": 5.2910204643479855
       },
       {
         "name": "Dow Jones",
-        "price": 49781.23,
-        "pct": 4.333615363866547
+        "price": 49971.83,
+        "pct": 4.289573386325614
       },
       {
         "name": "Nasdaq",
-        "price": 24745.98,
-        "pct": 7.095643939803765
+        "price": 24866.035,
+        "pct": 6.045312066869949
       },
       {
         "name": "Gold",
-        "price": 3607.4,
-        "pct": -1.9168547268821883
+        "price": 3599.5,
+        "pct": -2.131651214007996
       },
       {
         "name": "Bitcoin",
-        "price": 47227.94,
-        "pct": 0.38493552383115603
+        "price": 46531.77,
+        "pct": -1.094802541467184
       },
       {
         "name": "SpaceX",
-        "price": 150.35,
-        "pct": 0.7370184254606328
+        "price": 155.74,
+        "pct": 5.794443312274982
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-23T06:59:28.109Z"
+    "updatedAt": "2026-12-23T14:47:42.061Z"
   }
 }
