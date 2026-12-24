@@ -48,7 +48,7 @@ async function fetchFeed(name, url, n) {
 }
 
 async function fetchIndex(sym, name) {
-  const url = 'https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(sym) + '?interval=1d&range=5d';
+  const url = 'https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(sym) + '?interval=1d&range=1d';
   const r = await fetch(url, {
     headers: { 'User-Agent': 'Mozilla/5.0 (compatible; RonDashboardBot/1.0)' },
     signal: AbortSignal.timeout(15000),
