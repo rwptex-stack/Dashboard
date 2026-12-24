@@ -1,8 +1,16 @@
 {
-  "fetchedAt": "2026-12-24T01:17:01.874Z",
+  "fetchedAt": "2026-12-24T08:35:54.881Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+          "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
+        },
+        {
+          "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+          "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories"
+        },
         {
           "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
           "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
@@ -16,83 +24,83 @@
           "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
         },
         {
-          "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-          "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-        },
-        {
           "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-          "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:00.844Z"
+      "updatedAt": "2026-12-24T08:35:53.847Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start",
-          "link": "https://www.foxnews.com/outkick-sports/will-howard-girlfriend-skyler-skoglund-shares-nfl-highlights-ahead-steelers-quarterback-first-start"
+          "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+          "link": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed"
         },
         {
-          "title": "UCLA basketball's Mick Cronin says Protect College Sports Act's international roster cap 'sold out' players",
-          "link": "https://www.foxnews.com/outkick-sports/ucla-basketball-mick-cronin-protect-college-sports-act-international-roster-cap-sold-out-players"
+          "title": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
+          "link": "https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot"
         },
         {
-          "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for big hit",
-          "link": "https://www.foxnews.com/outkick-sports/patriots-star-drew-flag-lighting-patrick-mahomes-says-nfl-fined-big-hit"
+          "title": "LeBron James sells Futures Basketball League stake, says 'nothing is changing with Nike and me'",
+          "link": "https://www.foxnews.com/outkick-sports/lebron-james-sells-futures-basketball-league-stake-nothing-changing-nike"
         },
         {
-          "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
-          "link": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo"
+          "title": "SEC's College Football Playoff problems against the Big Ten are even worse than they look | Ian Miller",
+          "link": "https://www.foxnews.com/outkick-sports/secs-college-football-playoff-problems-against-big-ten-worse-than-they-look-ian-miller"
         },
         {
-          "title": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
-          "link": "https://www.foxnews.com/outkick-sports/liberty-executive-arrested-allegedly-taking-phone-amazon-worker-heated-confrontation-report"
+          "title": "NYC hospital criminally probed over pregnancy drug consent allegations",
+          "link": "https://www.foxnews.com/us/nyc-hospital-criminally-probed-over-pregnancy-drug-consent-allegations"
         },
         {
-          "title": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
-          "link": "https://www.foxnews.com/outkick-sports/retired-ufc-fighter-dustin-poirier-irreversible-damage-brain-years-fighting"
+          "title": "Cowboys star CeeDee Lamb says he has been fined over $200,000 for his 'appearance' on the field",
+          "link": "https://www.foxnews.com/outkick-sports/cowboys-star-ceedee-lamb-fined-over-200000-appearance-field"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:00.922Z"
+      "updatedAt": "2026-12-24T08:35:54.008Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Trump in Limbo",
-          "link": "https://www.realclearpolitics.com/executive/links/trump-in-limbo-2026-12-23"
+          "title": "Democrats Should Start With Bipartisanship",
+          "link": "https://www.realclearpolitics.com/democratic-party/links/democrats-should-start-with-bipartisanship-2026-12-23"
         },
         {
-          "title": "8 Dems With a Real Shot at the 2028 Nomination",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/8-dems-with-a-real-shot-at-the-2028-nomination-2026-12-23"
+          "title": "Israel's Power Struggle Comes to America",
+          "link": "https://www.realclearpolitics.com/middle-east/links/israels-power-struggle-comes-to-america-2026-12-23"
         },
         {
-          "title": "‘A Christmas Story’ Still Hits",
-          "link": "https://www.realclearpolitics.com/uncategorized/links/a-christmas-story-still-hits-2026-12-23"
+          "title": "Time for Trump To Oust Cuba’s Miguel Díaz-Canel",
+          "link": "https://www.realclearpolitics.com/caribbean/links/time-for-trump-to-oust-cubas-miguel-diaz-canel-2026-12-23"
         },
         {
-          "title": "All I Want for Christmas Is Dynamic Pricing",
-          "link": "https://www.realclearpolitics.com/legislation/links/all-i-want-for-christmas-is-dynamic-pricing-2026-12-23"
+          "title": "Dems' First Test: Stop Trump's Red Cross Land Grab",
+          "link": "https://www.realclearpolitics.com/presidential/links/dems-first-test-stop-trumps-red-cross-land-grab-2026-12-23"
         },
         {
-          "title": "Watch What They Do, Not What They Say",
-          "link": "https://www.realclearpolitics.com/technology/links/watch-what-they-do-not-what-they-say-2026-12-23"
+          "title": "Clint Eastwood, Iconic Film Star and Director, Dies at 96",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/clint-eastwood-iconic-film-star-and-director-dies-at-96-2026-12-23"
         },
         {
-          "title": "China’s Advantage in the AI Race",
-          "link": "https://www.realclearpolitics.com/technology/links/chinas-advantage-in-the-ai-race-2026-12-23"
+          "title": "The ‘NY Times’ Is All Lies All the Time on Immigration",
+          "link": "https://www.realclearpolitics.com/immigration/links/the-ny-times-is-all-lies-all-the-time-on-immigration-2026-12-23"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.036Z"
+      "updatedAt": "2026-12-24T08:35:54.096Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
+          "link": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/"
+        },
+        {
+          "title": "Trump calls the Fed the ‘Biggest Problem'",
+          "link": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
+        },
         {
           "title": "DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations",
           "link": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/"
@@ -104,18 +112,10 @@
         {
           "title": "Pentagon deliberates Cuba military options as signs of action multiply",
           "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
-        },
-        {
-          "title": "Trump signs farm bill into law",
-          "link": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/"
-        },
-        {
-          "title": "Democrats ask CMS: Who's signed up for ACA coverage?",
-          "link": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.472Z"
+      "updatedAt": "2026-12-24T08:35:54.326Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.544Z"
+      "updatedAt": "2026-12-24T08:35:54.479Z"
     },
     "The Verge": {
       "items": [
@@ -167,16 +167,16 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.579Z"
+      "updatedAt": "2026-12-24T08:35:54.585Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US-China trade truce extended by six months",
+          "title": "US and China agree to extend trade truce by six months",
           "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -188,12 +188,12 @@
           "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+          "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
           "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
@@ -201,12 +201,12 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.603Z"
+      "updatedAt": "2026-12-24T08:35:54.647Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
           "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -214,24 +214,24 @@
           "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Who died in 2026? Notable deaths of the year",
           "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US-China trade truce extended by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          "title": "One in four Church of England senior bishop posts vacant at Christmas",
+          "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Lord offers £50k for ex-minister's stolen medals",
-          "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+          "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+          "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.718Z"
+      "updatedAt": "2026-12-24T08:35:54.664Z"
     },
     "NY Times": {
       "items": [
@@ -252,12 +252,12 @@
           "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html"
         },
         {
-          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+          "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+          "link": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T01:17:01.770Z"
+      "updatedAt": "2026-12-24T08:35:54.777Z"
     }
   },
   "indices": {
@@ -269,8 +269,8 @@
       },
       {
         "name": "Dow Jones",
-        "price": 50106.46,
-        "pct": 4.570541789223821
+        "price": 50106.5,
+        "pct": 4.570625267914426
       },
       {
         "name": "Nasdaq",
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3627.7,
-        "pct": -1.364909323255126
+        "price": 3670.4,
+        "pct": -0.2039207156257647
       },
       {
         "name": "Bitcoin",
-        "price": 47152.02,
-        "pct": 1.606871303979425
+        "price": 48193.96,
+        "pct": 3.852125345831048
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-24T01:17:01.874Z"
+    "updatedAt": "2026-12-24T08:35:54.881Z"
   }
 }
