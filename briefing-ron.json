@@ -1,65 +1,65 @@
 {
-  "fetchedAt": "2026-12-24T16:16:38.386Z",
+  "fetchedAt": "2026-12-24T17:22:55.561Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
+          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+          "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Is it fair to ask a family member for a loan right before Christmas?",
+          "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Cyberattacks are driving the next big AI trade",
+          "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+        },
+        {
           "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
           "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
-        },
-        {
-          "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-        },
-        {
-          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-          "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
-        },
-        {
-          "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-          "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.030Z"
+      "updatedAt": "2026-12-24T17:22:54.444Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Bronny James plays it coy ahead of father-son matchup against LeBron James on Christmas Day",
-          "link": "https://www.foxnews.com/outkick-sports/bronny-james-plays-coy-ahead-father-son-matchup-against-lebron-james-christmas-day"
+          "title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+          "link": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers"
         },
         {
-          "title": "GOP push to keep Sharia law out of government programs moves to statehouses",
-          "link": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses"
+          "title": "Brazilian commentator could face up to five years in prison over allegations of transphobia",
+          "link": "https://www.foxnews.com/media/brazilian-commentator-face-five-years-prison-allegations-transphobia"
         },
         {
-          "title": "‘Duck Dynasty’ star Phil Robertson wanted once-secret daughter to ‘break him out’ of memory care",
-          "link": "https://www.foxnews.com/entertainment/duck-dynasty-star-phil-robertson-wanted-once-secret-daughter-break-him-out-memory-care"
+          "title": "From ATVs to Rolex watches to geode crystals, NFL quarterbacks celebrate Christmas gift-giving tradition",
+          "link": "https://www.foxnews.com/outkick-sports/atvs-rolex-watches-geode-crystals-nfl-quarterbacks-celebrate-christmas-gift-giving-tradition"
         },
         {
-          "title": "Inside a $2.6 million RV that expands when you park",
-          "link": "https://www.foxnews.com/tech/inside-2-6-million-rv-expands-when-you-park"
+          "title": "WWE NXT recruit reminds fans about the reason for the Christmas season",
+          "link": "https://www.foxnews.com/outkick-sports/wwe-nxt-recruit-reminds-fans-reason-christmas-season"
         },
         {
-          "title": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release",
-          "link": "https://www.foxnews.com/outkick-culture/morgan-wallen-new-music-tease-dont-let-me-goes-viral-fans-await-official-release"
+          "title": "Buffalo Bills seek revenge against Denver Broncos on Christmas with Josh Allen leading the way",
+          "link": "https://www.foxnews.com/outkick-betting/buffalo-bills-seek-revenge-denver-broncos-christmas-josh-allen-leading-way"
         },
         {
-          "title": "Miami Heat dancer collapses on court during halftime performance in frightening medical emergency",
-          "link": "https://www.foxnews.com/outkick-sports/miami-heat-dancer-collapses-court-halftime-performance-frightening-medical-emergency"
+          "title": "Texans vs Eagles 'Thursday Night Football' preview pits two struggling teams in Week 16",
+          "link": "https://www.foxnews.com/outkick-betting/texans-vs-eagles-thursday-night-football-preview-pits-two-struggling-teams-week-15"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.221Z"
+      "updatedAt": "2026-12-24T17:22:54.553Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,10 +89,22 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.313Z"
+      "updatedAt": "2026-12-24T17:22:54.646Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "America pressured Ukraine to become non-nuclear. It cannot now walk away.",
+          "link": "https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/"
+        },
+        {
+          "title": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column",
+          "link": "https://thehill.com/media/6301428-el-sayed-wsj-retraction-libel/"
+        },
+        {
+          "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are 'calm'",
+          "link": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/"
+        },
         {
           "title": "New rule must not be allowed to strip patients' control of their healthcare data",
           "link": "https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/"
@@ -100,22 +112,10 @@
         {
           "title": "UAE official ditches stake in Trump family crypto company: Report",
           "link": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/"
-        },
-        {
-          "title": "Ramaswamy loaned himself $65.4 million in Ohio governor's race",
-          "link": "https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/"
-        },
-        {
-          "title": "Trump orders EPA to finish 4 pesticide reviews by early 2029 amid MAHA ire over farm bill deadline extension",
-          "link": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/"
-        },
-        {
-          "title": "Ratcliffe, Pulte clashed in heated Mar-a-Lago encounter over security clearance: Report",
-          "link": "https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.554Z"
+      "updatedAt": "2026-12-24T17:22:55.201Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.666Z"
+      "updatedAt": "2026-12-24T17:22:55.247Z"
     },
     "The Verge": {
       "items": [
@@ -167,12 +167,12 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.796Z"
+      "updatedAt": "2026-12-24T17:22:55.323Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -184,29 +184,29 @@
           "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
           "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-          "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:37.997Z"
+      "updatedAt": "2026-12-24T17:22:55.379Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -226,19 +226,15 @@
           "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
-          "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss"
+          "title": "Nasa shares image of 'Christmas Tree' star cluster",
+          "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:38.156Z"
+      "updatedAt": "2026-12-24T17:22:55.388Z"
     },
     "NY Times": {
       "items": [
-        {
-          "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
-          "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html"
-        },
         {
           "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
           "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
@@ -254,46 +250,50 @@
         {
           "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
           "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
+        },
+        {
+          "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+          "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T16:16:38.282Z"
+      "updatedAt": "2026-12-24T17:22:55.453Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7433.08,
-        "pct": 3.28599616485562
+        "price": 7433.64,
+        "pct": 0.7481256200497766
       },
       {
         "name": "Dow Jones",
-        "price": 50503.86,
-        "pct": 3.124262998636617
+        "price": 50533.94,
+        "pct": 0.853143486887725
       },
       {
         "name": "Nasdaq",
-        "price": 25249.691,
-        "pct": 3.396825903822161
+        "price": 25215.24,
+        "pct": 0.744245776383152
       },
       {
         "name": "Gold",
-        "price": 3650.1,
-        "pct": 0.3905497950988701
+        "price": 3647.4,
+        "pct": 0.7958879124523347
       },
       {
         "name": "Bitcoin",
-        "price": 49744.88,
-        "pct": 7.194169416111973
+        "price": 49783.64,
+        "pct": 5.921579082081515
       },
       {
         "name": "SpaceX",
-        "price": 156.41,
-        "pct": 2.6244997047437835
+        "price": 155.64,
+        "pct": 0.4712413659544185
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-24T16:16:38.386Z"
+    "updatedAt": "2026-12-24T17:22:55.561Z"
   }
 }
