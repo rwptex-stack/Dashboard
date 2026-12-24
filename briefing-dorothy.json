@@ -1,54 +1,38 @@
 {
-  "fetchedAt": "2026-12-24T15:12:22.945Z",
+  "fetchedAt": "2026-12-24T20:55:48.532Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "John Cleese dares UK police to arrest him after ex-officer convicted for anti-Islam post",
-          "link": "https://www.foxnews.com/media/john-cleese-dares-uk-police-arrest-ex-officer-convicted-anti-islam-post"
+          "title": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
+          "link": "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington"
         },
         {
-          "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
-          "link": "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land"
+          "title": "Major city slaps short-stay cruise passengers with steep new tax hike",
+          "link": "https://www.foxnews.com/travel/major-european-hot-spot-slaps-short-stay-cruise-passengers-steep-new-tax-hike"
         },
         {
-          "title": "AEW star Chris Jericho says Clint Eastwood 'personally' asked for him to audition for 'American Sniper'",
-          "link": "https://www.foxnews.com/outkick-sports/aew-star-chris-jericho-clint-eastwood-personally-asked-audition-american-sniper"
+          "title": "Aaron Rodgers spends Christmas week with family in Tennessee while Steelers crash out during playoff chase",
+          "link": "https://www.foxnews.com/outkick-sports/aaron-rodgers-spends-christmas-week-family-tennessee-steelers-crash-playoff-chase"
         },
         {
-          "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
-          "link": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh"
+          "title": "Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
+          "link": "https://www.foxnews.com/outkick-sports/former-combat-soldier-working-colorado-defense-contractor-left-shaken-bigfoot-sighting"
         },
         {
-          "title": "Troy Aikman says NFL's Roger Goodell has 'taken exception to some things that I've said' during broadcasts",
-          "link": "https://www.foxnews.com/outkick-sports/troy-aikman-nfl-roger-goodell-taken-exception-things-said-broadcasts"
+          "title": "UK city council tells Christmas markets not to be too Christian: report",
+          "link": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report"
         },
         {
-          "title": "TNT's Adam Lefkoe owns up to his awkward 'Playoff Marco' postgame moment with Miami's Mario Cristobal",
-          "link": "https://www.foxnews.com/outkick-sports/tnt-adam-lefkoe-owns-awkward-playoff-marco-postgame-moment-miami-mario-cristobal"
+          "title": "How an iconic White House Christmas tradition honors fallen troops",
+          "link": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.454Z"
+      "updatedAt": "2026-12-24T20:55:47.391Z"
     },
     "Real Clear Politics": {
       "items": [
-        {
-          "title": "That's What Christmas Is All About, Charlie Brown",
-          "link": "https://www.realclearpolitics.com/cultural-issues/links/charles-schulz-stood-up-for-christmas-we-should-too-2026-12-24"
-        },
-        {
-          "title": "The Art of Seeing: On 'Theo of Golden'",
-          "link": "https://www.realclearpolitics.com/cultural-issues/links/the-art-of-seeing-on-theo-of-golden-2026-12-24"
-        },
-        {
-          "title": "How Clint Eastwood Kept Surprising Us",
-          "link": "https://www.realclearpolitics.com/cultural-issues/links/clint-eastwood-kept-surprising-us-2026-12-24"
-        },
-        {
-          "title": "A Christmas Walk",
-          "link": "https://www.realclearpolitics.com/cultural-issues/links/a-christmas-walk-2026-12-24"
-        },
         {
           "title": "Clint Eastwood--the Babe Ruth of Hollywood",
           "link": "https://www.realclearpolitics.com/cultural-issues/links/clint-eastwood--the-babe-ruth-of-hollywood-2026-12-24"
@@ -56,39 +40,59 @@
         {
           "title": "Don't Squander Greatest U.S. Strategic Advantage",
           "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/dont-squander-greatest-us-strategic-advantage-2026-12-24"
+        },
+        {
+          "title": "The Paradoxical American Voter",
+          "link": "https://www.realclearpolitics.com/state-elections/links/the-paradoxical-american-voter-2026-12-24"
+        },
+        {
+          "title": "Even Big, Brand-Name Colleges Are Struggling",
+          "link": "https://www.realclearpolitics.com/education/links/even-big-brand-name-colleges-are-struggling-2026-12-24"
+        },
+        {
+          "title": "Anthropic Weakens Human Control, Aims for Monopoly",
+          "link": "https://www.realclearpolitics.com/technology/links/anthropic-weakens-human-control-aims-for-monopoly-2026-12-24"
+        },
+        {
+          "title": "Trump Will Choose a Successor--or Else",
+          "link": "https://www.realclearpolitics.com/presidential/links/trump-will-choose-a-successor--or-else-2026-12-24"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.489Z"
+      "updatedAt": "2026-12-24T20:55:47.446Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "AI is already fueling human trafficking — Congress must act",
-          "link": "https://thehill.com/opinion/criminal-justice/6280583-ai-is-already-fueling-human-trafficking-congress-must-act/"
+          "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba: Report",
+          "link": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
         },
         {
-          "title": "Singapore to bring criminal charges against Megaspeed",
-          "link": "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/"
+          "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
+          "link": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/"
         },
         {
-          "title": "Judge dismisses challenge to planned Trump library in Miami",
-          "link": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/"
+          "title": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer's diagnosis",
+          "link": "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/"
         },
         {
-          "title": "Hillary Clinton: 'I think they're going to move on Cuba'",
-          "link": "https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action/"
+          "title": "Pentagon names director of its new Office of Religious Affairs",
+          "link": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/"
         },
         {
-          "title": "Panetta on idea of Cuba strikes: It 'doesn't make a hell of a lot of sense'",
-          "link": "https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion/"
+          "title": "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers",
+          "link": "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.571Z"
+      "updatedAt": "2026-12-24T20:55:47.624Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+        },
         {
           "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
           "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
@@ -104,17 +108,21 @@
         {
           "title": "In Memoriam: Our top 12 Clint Eastwood films",
           "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
-        },
-        {
-          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.643Z"
+      "updatedAt": "2026-12-24T20:55:47.687Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        },
+        {
+          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
+        },
         {
           "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
@@ -126,23 +134,15 @@
         {
           "title": "Meta ordered to stop selling smart glasses in the Netherlands",
           "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-        },
-        {
-          "title": "The night sky is not your server farm",
-          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-        },
-        {
-          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-          "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.665Z"
+      "updatedAt": "2026-12-24T20:55:47.735Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -150,42 +150,38 @@
           "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Australian mainland set for first white Christmas in 20 years",
           "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-          "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-          "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.687Z"
+      "updatedAt": "2026-12-24T20:55:47.879Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
           "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Drone restrictions introduced at over 150 UK defence sites",
-          "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
@@ -196,19 +192,19 @@
           "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
-          "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss"
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.697Z"
+      "updatedAt": "2026-12-24T20:55:47.890Z"
     },
     "NY Times": {
       "items": [
-        {
-          "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
-          "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html"
-        },
         {
           "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
           "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
@@ -222,12 +218,16 @@
           "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
         },
         {
+          "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+          "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html"
+        },
+        {
           "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
           "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.716Z"
+      "updatedAt": "2026-12-24T20:55:47.942Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.745Z"
+      "updatedAt": "2026-12-24T20:55:48.186Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.873Z"
+      "updatedAt": "2026-12-24T20:55:48.445Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T15:12:22.945Z"
+      "updatedAt": "2026-12-24T20:55:48.532Z"
     }
   }
 }
