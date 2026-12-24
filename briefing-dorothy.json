@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-23T20:17:12.501Z",
+  "fetchedAt": "2026-12-24T00:59:18.111Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "One common snack may slash diabetes risk, while another popular favorite falls short",
-          "link": "https://www.foxnews.com/health/common-snack-may-slash-diabetes-risk-popular-favorite-falls-short"
+          "title": "UCLA basketball's Mick Cronin says Protect College Sports Act's international roster cap 'sold out' players",
+          "link": "https://www.foxnews.com/outkick-sports/ucla-basketball-mick-cronin-protect-college-sports-act-international-roster-cap-sold-out-players"
         },
         {
-          "title": "Joe Rogan questions socialist LA mayor’s mostly-female hires, compares ‘girl power’ to ‘White power’",
-          "link": "https://www.foxnews.com/media/joe-rogan-questions-socialist-la-mayors-mostly-female-hires-compares-girl-power-white-power"
+          "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for big hit",
+          "link": "https://www.foxnews.com/outkick-sports/patriots-star-drew-flag-lighting-patrick-mahomes-says-nfl-fined-big-hit"
         },
         {
-          "title": "The NFL's lackluster schedule during Christmas week is a disservice to all football fans",
-          "link": "https://www.foxnews.com/outkick-sports/nfl-lackluster-schedule-christmas-week-disservice-football-fans"
+          "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+          "link": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo"
         },
         {
-          "title": "Panama police arrest 6 suspects in ‘execution’ of 2 American women on cacao farm",
-          "link": "https://www.foxnews.com/us/panama-police-arrest-6-suspects-execution-2-american-women-cacao-farm"
+          "title": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
+          "link": "https://www.foxnews.com/outkick-sports/liberty-executive-arrested-allegedly-taking-phone-amazon-worker-heated-confrontation-report"
         },
         {
-          "title": "Democratic governors split as McMahon pushes holdout states on federal scholarship tax credit program",
-          "link": "https://www.foxnews.com/media/linda-mcmahon-presses-democratic-governors-arizona-virginia-illinois-join-school-choice-program"
+          "title": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
+          "link": "https://www.foxnews.com/outkick-sports/retired-ufc-fighter-dustin-poirier-irreversible-damage-brain-years-fighting"
         },
         {
-          "title": "Dems offer rare praise of Musk’s generous Christmastime gift to children’s Trump accounts",
-          "link": "https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts"
+          "title": "Major League Baseball is misleading fans again, says the league has been losing money with record revenues",
+          "link": "https://www.foxnews.com/outkick-sports/major-league-baseball-misleading-fans-league-losing-money-record-revenues"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:10.065Z"
+      "updatedAt": "2026-12-24T00:59:15.991Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,36 +59,44 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:10.200Z"
+      "updatedAt": "2026-12-24T00:59:16.114Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
-          "link": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/"
+          "title": "DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations",
+          "link": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/"
         },
         {
-          "title": "300,000 immigrants on Medicare may lose coverage Feb. 1",
-          "link": "https://thehill.com/policy/healthcare/6299221-medicare-coverage-losses-trump-immigration-crackdown/"
+          "title": "Moskowitz says Trump 'trying to draw' Democrats into early impeachment to unite GOP",
+          "link": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/"
         },
         {
-          "title": "Metabolic and bariatric surgeries outperform GLP-1s: Study",
-          "link": "https://thehill.com/policy/healthcare/6299759-metabolic-and-bariatric-surgeries-outperform-glp-1s-study/"
+          "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+          "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
         },
         {
-          "title": "Court rules TikTok violated Texas parental controls law",
-          "link": "https://thehill.com/policy/technology/6299819-texas-tiktok-scope-act-violation/"
+          "title": "Trump signs farm bill into law",
+          "link": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/"
         },
         {
-          "title": "Slotkin proposes age cap, term limits for Supreme Court justices",
-          "link": "https://thehill.com/homenews/senate/6299859-elissa-slotkin-age-cap-term-limits-supreme-court-justices/"
+          "title": "Democrats ask CMS: Who's signed up for ACA coverage?",
+          "link": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:10.782Z"
+      "updatedAt": "2026-12-24T00:59:16.724Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "In Memoriam: Clint Eastwood",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+        },
+        {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        },
         {
           "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
@@ -100,21 +108,21 @@
         {
           "title": "Hundreds of papers include randomly generated data",
           "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
-        },
-        {
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
-        },
-        {
-          "title": "Roku's home screen is recommending Fox apps following acquisition",
-          "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:10.869Z"
+      "updatedAt": "2026-12-24T00:59:16.786Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+        },
+        {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+        },
         {
           "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
           "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
@@ -126,24 +134,24 @@
         {
           "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-        },
-        {
-          "title": "2026, shipped",
-          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped"
-        },
-        {
-          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-          "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:10.957Z"
+      "updatedAt": "2026-12-24T00:59:16.886Z"
     },
     "BBC World": {
       "items": [
         {
           "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -160,74 +168,66 @@
         {
           "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
           "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:11.166Z"
+      "updatedAt": "2026-12-24T00:59:17.048Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+          "title": "Drone restrictions introduced at over 150 UK defence sites",
+          "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
           "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-          "link": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss"
+          "title": "Who died in 2026? Notable deaths of the year",
+          "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Charity offers £50k for ex-minister's stolen medals",
+          "title": "US-China trade truce extended by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Lord offers £50k for ex-minister's stolen medals",
           "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Man jailed after abuse victim signalled stranger",
-          "link": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:11.200Z"
+      "updatedAt": "2026-12-24T00:59:17.079Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-          "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
-        },
-        {
-          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-        },
-        {
-          "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-          "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"
-        },
-        {
-          "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+          "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
           "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
         },
         {
           "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
           "link": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html"
+        },
+        {
+          "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+          "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
+        },
+        {
+          "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
+          "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html"
+        },
+        {
+          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:11.342Z"
+      "updatedAt": "2026-12-24T00:59:17.171Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:11.586Z"
+      "updatedAt": "2026-12-24T00:59:17.312Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:12.377Z"
+      "updatedAt": "2026-12-24T00:59:17.975Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-23T20:17:12.501Z"
+      "updatedAt": "2026-12-24T00:59:18.111Z"
     }
   }
 }
