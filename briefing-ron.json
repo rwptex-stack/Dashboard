@@ -1,8 +1,12 @@
 {
-  "fetchedAt": "2026-12-25T02:19:03.339Z",
+  "fetchedAt": "2026-12-25T10:07:20.000Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+          "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories"
+        },
         {
           "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
           "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
@@ -22,44 +26,40 @@
         {
           "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
           "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
-        },
-        {
-          "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:02.432Z"
+      "updatedAt": "2026-12-25T10:07:19.365Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Super Bowl champion calls college football a 's--- show,' says it should follow NFL model amid NIL chaos",
-          "link": "https://www.foxnews.com/outkick-sports/super-bowl-champion-calls-college-football-s-show-says-should-follow-nfl-model-amid-nil-chaos"
+          "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+          "link": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death"
         },
         {
-          "title": "Former Miami Dolphins, Chargers coach Mike McDaniel set to join Netflix's Christmas Day NFL broadcast",
-          "link": "https://www.foxnews.com/outkick-sports/former-miami-dolphins-chargers-coach-mike-mcdaniel-join-netflix-christmas-day-nfl-broadcast"
+          "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
+          "link": "https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve"
         },
         {
-          "title": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever'",
-          "link": "https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever"
+          "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
+          "link": "https://www.foxnews.com/outkick-sports/shaquille-oneal-rob-gronkowski-share-go-to-christmas-movies-all-time"
         },
         {
-          "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
-          "link": "https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing"
+          "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
+          "link": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says"
         },
         {
-          "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
-          "link": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve"
+          "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+          "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms"
         },
         {
-          "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-          "link": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns"
+          "title": "Best Sportsbook Promos for Christmas Day NFL: $2000+ up for Grabs for Bears-Packers, Broncos-Bills, Seahawks-R",
+          "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-christmas-day-nfl-2000-up-grabs-bears-packers-broncos-bills-seahawks-r"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:02.537Z"
+      "updatedAt": "2026-12-25T10:07:19.472Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,10 +89,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:02.632Z"
+      "updatedAt": "2026-12-25T10:07:19.561Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
+          "link": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/"
+        },
+        {
+          "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+          "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
+        },
         {
           "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
           "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
@@ -104,18 +112,10 @@
         {
           "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
           "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
-        },
-        {
-          "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
-          "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
-        },
-        {
-          "title": "OpenAI resuming internal use of AI model that planned wedding",
-          "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:02.860Z"
+      "updatedAt": "2026-12-25T10:07:19.721Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:02.934Z"
+      "updatedAt": "2026-12-25T10:07:19.766Z"
     },
     "The Verge": {
       "items": [
@@ -167,20 +167,20 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:03.076Z"
+      "updatedAt": "2026-12-25T10:07:19.806Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
           "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -201,20 +201,20 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:03.132Z"
+      "updatedAt": "2026-12-25T10:07:19.867Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
           "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Royal Family to attend traditional Christmas service at Sandringham",
+          "title": "Camilla to miss traditional service at Sandringham due to flu",
           "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -231,17 +231,21 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:03.146Z"
+      "updatedAt": "2026-12-25T10:07:19.879Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-          "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+          "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+          "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
         },
         {
           "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
           "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+        },
+        {
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
         },
         {
           "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
@@ -250,14 +254,10 @@
         {
           "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
           "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html"
-        },
-        {
-          "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-          "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T02:19:03.201Z"
+      "updatedAt": "2026-12-25T10:07:19.918Z"
     }
   },
   "indices": {
@@ -270,7 +270,7 @@
       {
         "name": "Dow Jones",
         "price": 50539.15,
-        "pct": 0.863541347762349
+        "pct": 0.8634608284354355
       },
       {
         "name": "Nasdaq",
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 49450.59,
-        "pct": 0.5240155817886533
+        "price": 50266.37,
+        "pct": 2.1823472909009647
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-25T02:19:03.339Z"
+    "updatedAt": "2026-12-25T10:07:20.000Z"
   }
 }
