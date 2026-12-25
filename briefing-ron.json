@@ -1,8 +1,20 @@
 {
-  "fetchedAt": "2026-12-25T17:34:09.230Z",
+  "fetchedAt": "2026-12-25T22:40:31.793Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+        },
+        {
+          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
+        },
         {
           "title": "Is it fair to ask a family member for a loan right before Christmas?",
           "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
@@ -12,54 +24,42 @@
           "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
         },
         {
-          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
-        },
-        {
           "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
           "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-          "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories"
-        },
-        {
-          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-          "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.223Z"
+      "updatedAt": "2026-12-25T22:40:30.159Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Prince William, Kate Middleton 'relieved' as Harry and Meghan spend eighth Christmas apart from royals: expert",
-          "link": "https://www.foxnews.com/entertainment/prince-william-kate-middleton-relieved-harry-meghan-spend-eighth-christmas-apart-royals-expert"
+          "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
+          "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
         },
         {
-          "title": "James Carville says Marco Rubio has 'more skill than I thought' ahead of 2028 Republican race",
-          "link": "https://www.foxnews.com/media/james-carville-says-marco-rubio-more-skill-than-i-thought-ahead-2028-republican-race"
+          "title": "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
+          "link": "https://www.foxnews.com/outkick-sports/bears-give-fans-ultimate-christmas-present-playoff-berth-win-archrival-packers"
         },
         {
-          "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
-          "link": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
+          "title": "Former Nickelodeon star quit acting to 'do drugs freely': 'Is there an adult anywhere?'",
+          "link": "https://www.foxnews.com/entertainment/former-nickelodeon-star-quit-acting-do-drugs-freely-is-there-adult-anywhere"
         },
         {
-          "title": "Social Security cuts state access after cyberattacks",
-          "link": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks"
+          "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+          "link": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
         },
         {
-          "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
-          "link": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns"
+          "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
+          "link": "https://www.foxnews.com/outkick-sports/serena-williams-ripped-shreds-social-media-sharing-plans-build-ai-agent"
         },
         {
-          "title": "Mark Wahlberg hopes ‘non-negotiable’ faith routine rubs off on his four kids",
-          "link": "https://www.foxnews.com/entertainment/mark-wahlberg-hopes-non-negotiable-faith-routine-rubs-off-his-four-kids"
+          "title": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
+          "link": "https://www.foxnews.com/outkick-sports/san-antonio-spurs-push-nba-best-record-27-6-christmas-day-win-new-york-knicks"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.327Z"
+      "updatedAt": "2026-12-25T22:40:30.292Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.405Z"
+      "updatedAt": "2026-12-25T22:40:30.374Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Washington needs a simple rule: Pay for your policy priorities",
-          "link": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/"
+          "title": "Top House Democrat clashes with Justice Department over Epstein files",
+          "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
         },
         {
-          "title": "Gen Z's love affair with AI is hitting a wall",
-          "link": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/"
+          "title": "Diesel below $5 for first time in months",
+          "link": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
         },
         {
-          "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
-          "link": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/"
+          "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+          "link": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
         },
         {
-          "title": "Holiday spending to cross $1 trillion this season",
-          "link": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/"
+          "title": "Trump shares Christmas message on crime, midterm losses",
+          "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
         },
         {
-          "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-          "link": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/"
+          "title": "The 3 Trump projects at the center of a legal fight with DC",
+          "link": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.621Z"
+      "updatedAt": "2026-12-25T22:40:30.955Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.711Z"
+      "updatedAt": "2026-12-25T22:40:31.080Z"
     },
     "The Verge": {
       "items": [
@@ -167,24 +167,20 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.767Z"
+      "updatedAt": "2026-12-25T22:40:31.179Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -192,16 +188,20 @@
           "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.917Z"
+      "updatedAt": "2026-12-25T22:40:31.446Z"
     },
     "BBC News": {
       "items": [
@@ -214,50 +214,50 @@
           "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Camilla misses traditional service at Sandringham due to flu",
-          "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-          "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+          "title": "Strictly Come Dancing crowns its Christmas champions",
+          "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:08.924Z"
+      "updatedAt": "2026-12-25T22:40:31.467Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+          "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+          "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
+        },
+        {
+          "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+          "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
+        },
+        {
+          "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+          "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
         },
         {
           "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
           "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
         },
         {
-          "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-          "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html"
-        },
-        {
-          "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
-          "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html"
-        },
-        {
-          "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-          "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html"
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T17:34:09.092Z"
+      "updatedAt": "2026-12-25T22:40:31.647Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 49342.18,
-        "pct": 0.30363785668524546
+        "price": 49882.45,
+        "pct": 1.401908067381875
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-25T17:34:09.230Z"
+    "updatedAt": "2026-12-25T22:40:31.793Z"
   }
 }
