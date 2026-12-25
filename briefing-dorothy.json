@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-25T00:57:53.678Z",
+  "fetchedAt": "2026-12-25T07:20:46.947Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
-          "link": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve"
+          "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+          "link": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death"
         },
         {
-          "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-          "link": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns"
+          "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
+          "link": "https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve"
         },
         {
-          "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-          "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+          "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
+          "link": "https://www.foxnews.com/outkick-sports/shaquille-oneal-rob-gronkowski-share-go-to-christmas-movies-all-time"
         },
         {
-          "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-          "link": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it"
+          "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
+          "link": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says"
         },
         {
-          "title": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
-          "link": "https://www.foxnews.com/outkick-sports/jake-paul-suffers-second-straight-sixth-round-loss-shocking-christmas-eve-knockout"
+          "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+          "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms"
         },
         {
-          "title": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
-          "link": "https://www.foxnews.com/outkick-sports/major-league-baseball-commissioner-rob-manfred-admits-they-dont-care-results-world-series"
+          "title": "Best Sportsbook Promos for Christmas Day NFL: $2000+ up for Grabs for Bears-Packers, Broncos-Bills, Seahawks-R",
+          "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-christmas-day-nfl-2000-up-grabs-bears-packers-broncos-bills-seahawks-r"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.098Z"
+      "updatedAt": "2026-12-25T07:20:44.910Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,33 +59,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.191Z"
+      "updatedAt": "2026-12-25T07:20:45.043Z"
     },
     "The Hill": {
       "items": [
         {
+          "title": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
+          "link": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/"
+        },
+        {
+          "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+          "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
+        },
+        {
+          "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
+          "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
+        },
+        {
+          "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+          "link": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/"
+        },
+        {
           "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
           "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
-        },
-        {
-          "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
-          "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
-        },
-        {
-          "title": "OpenAI resuming internal use of AI model that planned wedding",
-          "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
-        },
-        {
-          "title": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
-          "link": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/"
-        },
-        {
-          "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
-          "link": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.436Z"
+      "updatedAt": "2026-12-25T07:20:45.520Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.567Z"
+      "updatedAt": "2026-12-25T07:20:45.602Z"
     },
     "The Verge": {
       "items": [
@@ -137,20 +137,20 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.642Z"
+      "updatedAt": "2026-12-25T07:20:45.661Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
           "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -171,17 +171,21 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.703Z"
+      "updatedAt": "2026-12-25T07:20:45.774Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
           "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Royal Family to attend traditional service at Sandringham",
+          "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -192,30 +196,26 @@
           "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
-          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.723Z"
+      "updatedAt": "2026-12-25T07:20:45.795Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-          "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
-        },
-        {
-          "title": "Inside Elon Musk’s Relationship With Jensen Huang",
-          "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"
+          "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+          "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
         },
         {
           "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
           "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+        },
+        {
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
         },
         {
           "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
@@ -227,7 +227,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.817Z"
+      "updatedAt": "2026-12-25T07:20:45.928Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:52.966Z"
+      "updatedAt": "2026-12-25T07:20:46.227Z"
     },
     "Hyperallergic": {
       "items": [
@@ -309,7 +309,7 @@
         },
         {
           "title": "Announcement",
-          "link": ""
+          "link": "https://www.contemporaryartdaily.com"
         },
         {
           "title": "Sherrie Levine at Galerie Buchholz",
@@ -317,10 +317,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:53.600Z"
+      "updatedAt": "2026-12-25T07:20:46.849Z"
     },
     "Booooooom": {
       "items": [
+        {
+          "title": "Fav Photos Found in 2026: 40 Photos by 40 Photographers",
+          "link": "https://www.booooooom.com/2026/12/24/fav-photos-found-in-2026-40-photos-by-40-photographers/"
+        },
         {
           "title": "Fav Art Found in 2026: 40 Artworks by 40 Artists",
           "link": "https://www.booooooom.com/2026/12/24/fav-art-found-in-2026/"
@@ -340,14 +344,10 @@
         {
           "title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
           "link": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/"
-        },
-        {
-          "title": "Illustrator Spotlight: Celine Ka Wing Lau",
-          "link": "https://www.booooooom.com/2026/12/14/illustrator-spotlight-celine-ka-wing-lau/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T00:57:53.678Z"
+      "updatedAt": "2026-12-25T07:20:46.947Z"
     }
   }
 }
