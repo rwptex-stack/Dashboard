@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-24T20:55:48.532Z",
+  "fetchedAt": "2026-12-25T00:57:53.678Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
-          "link": "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington"
+          "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
+          "link": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve"
         },
         {
-          "title": "Major city slaps short-stay cruise passengers with steep new tax hike",
-          "link": "https://www.foxnews.com/travel/major-european-hot-spot-slaps-short-stay-cruise-passengers-steep-new-tax-hike"
+          "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+          "link": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns"
         },
         {
-          "title": "Aaron Rodgers spends Christmas week with family in Tennessee while Steelers crash out during playoff chase",
-          "link": "https://www.foxnews.com/outkick-sports/aaron-rodgers-spends-christmas-week-family-tennessee-steelers-crash-playoff-chase"
+          "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+          "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
         },
         {
-          "title": "Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
-          "link": "https://www.foxnews.com/outkick-sports/former-combat-soldier-working-colorado-defense-contractor-left-shaken-bigfoot-sighting"
+          "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+          "link": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it"
         },
         {
-          "title": "UK city council tells Christmas markets not to be too Christian: report",
-          "link": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report"
+          "title": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
+          "link": "https://www.foxnews.com/outkick-sports/jake-paul-suffers-second-straight-sixth-round-loss-shocking-christmas-eve-knockout"
         },
         {
-          "title": "How an iconic White House Christmas tradition honors fallen troops",
-          "link": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops"
+          "title": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
+          "link": "https://www.foxnews.com/outkick-sports/major-league-baseball-commissioner-rob-manfred-admits-they-dont-care-results-world-series"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.391Z"
+      "updatedAt": "2026-12-25T00:57:52.098Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,33 +59,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.446Z"
+      "updatedAt": "2026-12-25T00:57:52.191Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba: Report",
-          "link": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+          "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
+          "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
         },
         {
-          "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
-          "link": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/"
+          "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+          "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
         },
         {
-          "title": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer's diagnosis",
-          "link": "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/"
+          "title": "OpenAI resuming internal use of AI model that planned wedding",
+          "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
         },
         {
-          "title": "Pentagon names director of its new Office of Religious Affairs",
-          "link": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/"
+          "title": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
+          "link": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/"
         },
         {
-          "title": "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers",
-          "link": "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/"
+          "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+          "link": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.624Z"
+      "updatedAt": "2026-12-25T00:57:52.436Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.687Z"
+      "updatedAt": "2026-12-25T00:57:52.567Z"
     },
     "The Verge": {
       "items": [
@@ -137,7 +137,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.735Z"
+      "updatedAt": "2026-12-25T00:57:52.642Z"
     },
     "BBC World": {
       "items": [
@@ -146,32 +146,32 @@
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
           "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Belgium's king uses Christmas message to call for end to political crisis",
           "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-          "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.879Z"
+      "updatedAt": "2026-12-25T00:57:52.703Z"
     },
     "BBC News": {
       "items": [
@@ -180,28 +180,28 @@
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-          "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-          "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss"
+          "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Who died in 2026? Notable deaths of the year",
-          "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
+          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+          "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
+          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-          "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss"
+          "title": "Storms bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.890Z"
+      "updatedAt": "2026-12-25T00:57:52.723Z"
     },
     "NY Times": {
       "items": [
@@ -214,20 +214,20 @@
           "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"
         },
         {
-          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-          "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
+        },
+        {
+          "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+          "link": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
         },
         {
           "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
           "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html"
-        },
-        {
-          "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-          "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:47.942Z"
+      "updatedAt": "2026-12-25T00:57:52.817Z"
     },
     "ARTNews": {
       "items": [
@@ -236,7 +236,7 @@
           "link": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/"
         },
         {
-          "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+          "title": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
           "link": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/"
         },
         {
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:48.186Z"
+      "updatedAt": "2026-12-25T00:57:52.966Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:48.445Z"
+      "updatedAt": "2026-12-25T00:57:53.600Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T20:55:48.532Z"
+      "updatedAt": "2026-12-25T00:57:53.678Z"
     }
   }
 }
