@@ -1,8 +1,12 @@
 {
-  "fetchedAt": "2026-12-24T21:54:05.675Z",
+  "fetchedAt": "2026-12-25T02:19:03.339Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+          "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
+        },
         {
           "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
           "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
@@ -22,44 +26,40 @@
         {
           "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
           "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:03.849Z"
+      "updatedAt": "2026-12-25T02:19:02.432Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
-          "link": "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington"
+          "title": "Super Bowl champion calls college football a 's--- show,' says it should follow NFL model amid NIL chaos",
+          "link": "https://www.foxnews.com/outkick-sports/super-bowl-champion-calls-college-football-s-show-says-should-follow-nfl-model-amid-nil-chaos"
         },
         {
-          "title": "Major city slaps short-stay cruise passengers with steep new tax hike",
-          "link": "https://www.foxnews.com/travel/major-european-hot-spot-slaps-short-stay-cruise-passengers-steep-new-tax-hike"
+          "title": "Former Miami Dolphins, Chargers coach Mike McDaniel set to join Netflix's Christmas Day NFL broadcast",
+          "link": "https://www.foxnews.com/outkick-sports/former-miami-dolphins-chargers-coach-mike-mcdaniel-join-netflix-christmas-day-nfl-broadcast"
         },
         {
-          "title": "Aaron Rodgers spends Christmas week with family in Tennessee while Steelers crash out during playoff chase",
-          "link": "https://www.foxnews.com/outkick-sports/aaron-rodgers-spends-christmas-week-family-tennessee-steelers-crash-playoff-chase"
+          "title": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever'",
+          "link": "https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever"
         },
         {
-          "title": "Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
-          "link": "https://www.foxnews.com/outkick-sports/former-combat-soldier-working-colorado-defense-contractor-left-shaken-bigfoot-sighting"
+          "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
+          "link": "https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing"
         },
         {
-          "title": "UK city council tells Christmas markets not to be too Christian: report",
-          "link": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report"
+          "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
+          "link": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve"
         },
         {
-          "title": "How an iconic White House Christmas tradition honors fallen troops",
-          "link": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops"
+          "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+          "link": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:04.101Z"
+      "updatedAt": "2026-12-25T02:19:02.537Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:04.201Z"
+      "updatedAt": "2026-12-25T02:19:02.632Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Arkansas attorneys sue to halt suspensions in wake of bar exam scandal",
-          "link": "https://thehill.com/regulation/court-battles/6301776-attorneys-challenge-arkansas-bar-suspensions/"
+          "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
+          "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
         },
         {
-          "title": "Kansas City mayor says he'll decide on Missouri statewide run in next few months",
-          "link": "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/"
+          "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+          "link": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/"
         },
         {
-          "title": "McEntee says support from Fuentes is 'welcome'",
-          "link": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/"
+          "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
+          "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
         },
         {
-          "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-          "link": "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/"
+          "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+          "link": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
         },
         {
-          "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-          "link": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
+          "title": "OpenAI resuming internal use of AI model that planned wedding",
+          "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:04.864Z"
+      "updatedAt": "2026-12-25T02:19:02.860Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:05.033Z"
+      "updatedAt": "2026-12-25T02:19:02.934Z"
     },
     "The Verge": {
       "items": [
@@ -167,7 +167,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:05.153Z"
+      "updatedAt": "2026-12-25T02:19:03.076Z"
     },
     "BBC World": {
       "items": [
@@ -180,16 +180,16 @@
           "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
           "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Belgium's king uses Christmas message to call for end to political crisis",
@@ -201,7 +201,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:05.255Z"
+      "updatedAt": "2026-12-25T02:19:03.132Z"
     },
     "BBC News": {
       "items": [
@@ -214,24 +214,24 @@
           "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "title": "Royal Family to attend traditional Christmas service at Sandringham",
+          "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+          "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Who died in 2026? Notable deaths of the year",
-          "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Exceptionally mild Christmas puts century-old record at risk",
-          "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:05.284Z"
+      "updatedAt": "2026-12-25T02:19:03.146Z"
     },
     "NY Times": {
       "items": [
@@ -240,12 +240,12 @@
           "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
         },
         {
-          "title": "Inside Elon Musk’s Relationship With Jensen Huang",
-          "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
         },
         {
-          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-          "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+          "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+          "link": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
         },
         {
           "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-24T21:54:05.437Z"
+      "updatedAt": "2026-12-25T02:19:03.201Z"
     }
   },
   "indices": {
@@ -280,12 +280,12 @@
       {
         "name": "Gold",
         "price": 3646.7,
-        "pct": 0.7765434145802219
+        "pct": 0
       },
       {
         "name": "Bitcoin",
-        "price": 48536.73,
-        "pct": 3.268605611816226
+        "price": 49450.59,
+        "pct": 0.5240155817886533
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-24T21:54:05.675Z"
+    "updatedAt": "2026-12-25T02:19:03.339Z"
   }
 }
