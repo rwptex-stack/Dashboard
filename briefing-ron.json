@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T22:40:31.793Z",
+  "fetchedAt": "2026-12-26T02:50:49.888Z",
   "feeds": {
     "MarketWatch": {
       "items": [
@@ -29,37 +29,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:30.159Z"
+      "updatedAt": "2026-12-26T02:50:47.765Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
-          "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
+          "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+          "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
         },
         {
-          "title": "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
-          "link": "https://www.foxnews.com/outkick-sports/bears-give-fans-ultimate-christmas-present-playoff-berth-win-archrival-packers"
+          "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
+          "link": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x"
         },
         {
-          "title": "Former Nickelodeon star quit acting to 'do drugs freely': 'Is there an adult anywhere?'",
-          "link": "https://www.foxnews.com/entertainment/former-nickelodeon-star-quit-acting-do-drugs-freely-is-there-adult-anywhere"
+          "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
+          "link": "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day"
         },
         {
-          "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
-          "link": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
+          "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+          "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns"
         },
         {
-          "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
-          "link": "https://www.foxnews.com/outkick-sports/serena-williams-ripped-shreds-social-media-sharing-plans-build-ai-agent"
+          "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
+          "link": "https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed"
         },
         {
-          "title": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
-          "link": "https://www.foxnews.com/outkick-sports/san-antonio-spurs-push-nba-best-record-27-6-christmas-day-win-new-york-knicks"
+          "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
+          "link": "https://www.foxnews.com/outkick-sports/inflatable-rudolph-red-nosed-reindeer-wants-steelers-coach-mike-mccarthy-fired"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:30.292Z"
+      "updatedAt": "2026-12-26T02:50:47.956Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:30.374Z"
+      "updatedAt": "2026-12-26T02:50:48.044Z"
     },
     "The Hill": {
       "items": [
         {
+          "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+          "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
+        },
+        {
+          "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+          "link": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+        },
+        {
+          "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
+          "link": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
+        },
+        {
+          "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
+          "link": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
+        },
+        {
           "title": "Top House Democrat clashes with Justice Department over Epstein files",
           "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
-        },
-        {
-          "title": "Diesel below $5 for first time in months",
-          "link": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
-        },
-        {
-          "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
-          "link": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
-        },
-        {
-          "title": "Trump shares Christmas message on crime, midterm losses",
-          "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
-        },
-        {
-          "title": "The 3 Trump projects at the center of a legal fight with DC",
-          "link": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:30.955Z"
+      "updatedAt": "2026-12-26T02:50:48.578Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:31.080Z"
+      "updatedAt": "2026-12-26T02:50:48.715Z"
     },
     "The Verge": {
       "items": [
@@ -167,12 +167,12 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:31.179Z"
+      "updatedAt": "2026-12-26T02:50:49.338Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -201,37 +201,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:31.446Z"
+      "updatedAt": "2026-12-26T02:50:49.558Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
           "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: The King's Christmas message in full",
-          "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          "title": "Bruce Willis' wife calls for US dementia registry",
+          "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Strictly Come Dancing crowns its Christmas champions",
           "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Harry Potter fans and critics give their verdicts on new TV show",
-          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+          "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:31.467Z"
+      "updatedAt": "2026-12-26T02:50:49.597Z"
     },
     "NY Times": {
       "items": [
@@ -248,16 +248,16 @@
           "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
         },
         {
-          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-        },
-        {
           "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
           "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+        },
+        {
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T22:40:31.647Z"
+      "updatedAt": "2026-12-26T02:50:49.787Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 49882.45,
-        "pct": 1.401908067381875
+        "price": 49648.99,
+        "pct": -0.41897687473012774
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-25T22:40:31.793Z"
+    "updatedAt": "2026-12-26T02:50:49.888Z"
   }
 }
