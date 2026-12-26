@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-25T20:58:49.797Z",
+  "fetchedAt": "2026-12-26T00:54:31.592Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
-          "link": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays"
+          "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
+          "link": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
         },
         {
-          "title": "BetMGM Christmas Day Odds Flash: Get the Best Odds All Day on NFL and NBA + $1500 Bonus With Code FOXNEWS",
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-christmas-day-odds-flash-get-best-odds-all-day-nfl-nba-1500-bonus-code-foxnews"
+          "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+          "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
         },
         {
-          "title": "Betr Promo Code FOXNEWS Rewards New Users With a 50% Deposit Match up to $100 + a Mystery Free Entry",
-          "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-rewards-new-users-50-deposit-match-up-100-mystery-free-entry"
+          "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+          "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
         },
         {
-          "title": "BetMGM Bonus Code FOXNEWS Covers Your Seahawks vs Rams Bet up to $1500 to Celebrate Christmas Day",
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-seahawks-vs-rams-bet-up-1500-celebrate-christmas-day"
+          "title": "Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'",
+          "link": "https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty"
         },
         {
-          "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash Available for New Users Betting on Bills-Broncos on C",
-          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-users-betting-bills-broncos-c"
+          "title": "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams",
+          "link": "https://www.foxnews.com/outkick-sports/boston-celtics-dominate-miami-heat-christmas-day-showdown-eastern-conference-two-best-teams"
         },
         {
-          "title": "BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for the Bills-Broncos Christmas Day Game",
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-bills-broncos-christmas-day-game"
+          "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
+          "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:47.884Z"
+      "updatedAt": "2026-12-26T00:54:29.150Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,10 +59,22 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:47.945Z"
+      "updatedAt": "2026-12-26T00:54:29.307Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
+          "link": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
+        },
+        {
+          "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
+          "link": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
+        },
+        {
+          "title": "Top House Democrat clashes with Justice Department over Epstein files",
+          "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+        },
         {
           "title": "Diesel below $5 for first time in months",
           "link": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
@@ -70,22 +82,10 @@
         {
           "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
           "link": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
-        },
-        {
-          "title": "Trump shares Christmas message on crime, midterm losses",
-          "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
-        },
-        {
-          "title": "The 3 Trump projects at the center of a legal fight with DC",
-          "link": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
-        },
-        {
-          "title": "This Christmas, remember children in Ukraine and in detention centers",
-          "link": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:48.447Z"
+      "updatedAt": "2026-12-26T00:54:29.928Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:48.537Z"
+      "updatedAt": "2026-12-26T00:54:30.039Z"
     },
     "The Verge": {
       "items": [
@@ -137,24 +137,20 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:48.615Z"
+      "updatedAt": "2026-12-26T00:54:30.151Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
           "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -162,16 +158,20 @@
           "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:48.882Z"
+      "updatedAt": "2026-12-26T00:54:30.337Z"
     },
     "BBC News": {
       "items": [
@@ -184,24 +184,24 @@
           "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Strictly Come Dancing crowns its Christmas champions",
           "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
           "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:48.945Z"
+      "updatedAt": "2026-12-26T00:54:30.377Z"
     },
     "NY Times": {
       "items": [
@@ -227,7 +227,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:49.165Z"
+      "updatedAt": "2026-12-26T00:54:30.432Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:49.294Z"
+      "updatedAt": "2026-12-26T00:54:30.706Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:49.723Z"
+      "updatedAt": "2026-12-26T00:54:31.496Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-25T20:58:49.797Z"
+      "updatedAt": "2026-12-26T00:54:31.592Z"
     }
   }
 }
