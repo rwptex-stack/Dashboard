@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T02:50:49.888Z",
+  "fetchedAt": "2026-12-26T09:38:52.538Z",
   "feeds": {
     "MarketWatch": {
       "items": [
@@ -29,37 +29,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:47.765Z"
+      "updatedAt": "2026-12-26T09:38:51.059Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-          "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+          "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+          "link": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say"
         },
         {
-          "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
-          "link": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x"
+          "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
+          "link": "https://www.foxnews.com/deals/end-of-year-sales"
         },
         {
-          "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
-          "link": "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day"
+          "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+          "link": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
         },
         {
-          "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-          "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns"
+          "title": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
+          "link": "https://www.foxnews.com/outkick-sports/seahawks-verge-playoff-spot-beating-division-rival-rams"
         },
         {
-          "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
-          "link": "https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed"
+          "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+          "link": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border"
         },
         {
-          "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
-          "link": "https://www.foxnews.com/outkick-sports/inflatable-rudolph-red-nosed-reindeer-wants-steelers-coach-mike-mccarthy-fired"
+          "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
+          "link": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:47.956Z"
+      "updatedAt": "2026-12-26T09:38:51.220Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,10 +89,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:48.044Z"
+      "updatedAt": "2026-12-26T09:38:51.419Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "US Navy warship spotted off the coast of Cuba",
+          "link": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+        },
         {
           "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
           "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
@@ -108,14 +112,10 @@
         {
           "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
           "link": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
-        },
-        {
-          "title": "Top House Democrat clashes with Justice Department over Epstein files",
-          "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:48.578Z"
+      "updatedAt": "2026-12-26T09:38:51.923Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:48.715Z"
+      "updatedAt": "2026-12-26T09:38:52.082Z"
     },
     "The Verge": {
       "items": [
@@ -167,13 +167,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:49.338Z"
+      "updatedAt": "2026-12-26T09:38:52.181Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "China warns of global economic chaos over US chip law",
@@ -184,54 +188,50 @@
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
           "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
           "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "ok": true,
-      "updatedAt": "2026-12-26T02:50:49.558Z"
-    },
-    "BBC News": {
-      "items": [
-        {
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Harry Potter fans and critics give their verdicts on new TV show",
           "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ok": true,
+      "updatedAt": "2026-12-26T09:38:52.353Z"
+    },
+    "BBC News": {
+      "items": [
+        {
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Unlicensed betting sponsors to be banned from Premier League",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Bruce Willis' wife calls for US dementia registry",
           "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Strictly Come Dancing crowns its Christmas champions",
-          "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
+          "title": "Man arrested on suspicion of Christmas Day murder",
+          "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-          "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+          "title": "Japan's defence minister admits communication failures over soldier's death",
+          "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+          "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:49.597Z"
+      "updatedAt": "2026-12-26T09:38:52.392Z"
     },
     "NY Times": {
       "items": [
@@ -244,8 +244,8 @@
           "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
         },
         {
-          "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-          "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+          "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
         },
         {
           "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T02:50:49.787Z"
+      "updatedAt": "2026-12-26T09:38:52.445Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 49648.99,
-        "pct": -0.41897687473012774
+        "price": 49061.49,
+        "pct": -1.597326143992122
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-26T02:50:49.888Z"
+    "updatedAt": "2026-12-26T09:38:52.538Z"
   }
 }
