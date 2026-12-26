@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-26T00:54:31.592Z",
+  "fetchedAt": "2026-12-26T06:51:29.302Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
-          "link": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
+          "title": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
+          "link": "https://www.foxnews.com/outkick-sports/seahawks-verge-playoff-spot-beating-division-rival-rams"
         },
         {
-          "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-          "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+          "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+          "link": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border"
         },
         {
-          "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-          "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
+          "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
+          "link": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement"
         },
         {
-          "title": "Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'",
-          "link": "https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty"
+          "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
+          "link": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police"
         },
         {
-          "title": "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams",
-          "link": "https://www.foxnews.com/outkick-sports/boston-celtics-dominate-miami-heat-christmas-day-showdown-eastern-conference-two-best-teams"
+          "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+          "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
         },
         {
-          "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
-          "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
+          "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
+          "link": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:29.150Z"
+      "updatedAt": "2026-12-26T06:51:26.953Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,10 +59,22 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:29.307Z"
+      "updatedAt": "2026-12-26T06:51:27.061Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "US Navy warship spotted off the coast of Cuba",
+          "link": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+        },
+        {
+          "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+          "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
+        },
+        {
+          "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
+          "link": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+        },
         {
           "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
           "link": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
@@ -70,22 +82,10 @@
         {
           "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
           "link": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
-        },
-        {
-          "title": "Top House Democrat clashes with Justice Department over Epstein files",
-          "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
-        },
-        {
-          "title": "Diesel below $5 for first time in months",
-          "link": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
-        },
-        {
-          "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
-          "link": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:29.928Z"
+      "updatedAt": "2026-12-26T06:51:27.604Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:30.039Z"
+      "updatedAt": "2026-12-26T06:51:27.696Z"
     },
     "The Verge": {
       "items": [
@@ -137,12 +137,12 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:30.151Z"
+      "updatedAt": "2026-12-26T06:51:27.804Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -162,8 +162,8 @@
           "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -171,37 +171,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:30.337Z"
+      "updatedAt": "2026-12-26T06:51:28.166Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Watch: The King's Christmas message in full",
-          "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Strictly Come Dancing crowns its Christmas champions",
-          "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
+          "title": "Unlicensed betting sponsors to be banned from Premier League",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Harry Potter fans and critics give their verdicts on new TV show",
           "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-          "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+          "title": "Bruce Willis' wife calls for US dementia registry",
+          "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Japan's defence minister admits communication failures in soldier's death",
+          "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:30.377Z"
+      "updatedAt": "2026-12-26T06:51:28.190Z"
     },
     "NY Times": {
       "items": [
@@ -214,8 +214,8 @@
           "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html"
         },
         {
-          "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-          "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+          "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
         },
         {
           "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
@@ -227,7 +227,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:30.432Z"
+      "updatedAt": "2026-12-26T06:51:28.263Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:30.706Z"
+      "updatedAt": "2026-12-26T06:51:28.385Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:31.496Z"
+      "updatedAt": "2026-12-26T06:51:29.230Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T00:54:31.592Z"
+      "updatedAt": "2026-12-26T06:51:29.302Z"
     }
   }
 }
