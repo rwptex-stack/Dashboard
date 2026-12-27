@@ -1,8 +1,12 @@
 {
-  "fetchedAt": "2026-12-27T00:29:47.163Z",
+  "fetchedAt": "2026-12-27T06:57:59.113Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+        },
         {
           "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
           "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
@@ -22,44 +26,40 @@
         {
           "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
           "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-          "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:45.195Z"
+      "updatedAt": "2026-12-27T06:57:57.881Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-          "link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+          "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+          "link": "https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive"
         },
         {
-          "title": "Photo shows referees missed critical call on Broncos' fumble that sealed Bills comeback win",
-          "link": "https://www.foxnews.com/outkick-sports/photo-shows-referees-missed-critical-call-broncos-fumble-sealed-bills-comeback-win"
+          "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
+          "link": "https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away"
         },
         {
-          "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-          "link": "https://www.foxnews.com/entertainment/riley-green-blunt-message-anti-hunting-critics-nasty-comments-posts"
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
         },
         {
-          "title": "Headset outage leads to chaotic ending in Pinstripe Bowl between Northwestern and Virginia",
-          "link": "https://www.foxnews.com/outkick-sports/headset-outage-leads-chaotic-ending-pinstripe-bowl-northwestern-virginia"
+          "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
+          "link": "https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite"
         },
         {
-          "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
-          "link": "https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific"
+          "title": "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
+          "link": "https://www.foxnews.com/outkick-sports/sharks-captain-macklin-celebrini-addresses-controversial-tekashi-6ix9ine-locker-room-visit"
         },
         {
-          "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
-          "link": "https://www.foxnews.com/outkick-sports/sean-mcvay-takes-full-blame-rams-loss-seahawks-playoff-hopes-jeopardy"
+          "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+          "link": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:45.503Z"
+      "updatedAt": "2026-12-27T06:57:57.967Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,10 +89,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:45.642Z"
+      "updatedAt": "2026-12-27T06:57:58.032Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "US raises pressure on Cuba amid signs of possible military action",
+          "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+        },
+        {
+          "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+          "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/"
+        },
         {
           "title": "Texas state Rep. wins reelection by 5 votes after recount",
           "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/"
@@ -104,18 +112,10 @@
         {
           "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
           "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/"
-        },
-        {
-          "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
-          "link": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/"
-        },
-        {
-          "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
-          "link": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:46.098Z"
+      "updatedAt": "2026-12-27T06:57:58.591Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:46.252Z"
+      "updatedAt": "2026-12-27T06:57:58.707Z"
     },
     "The Verge": {
       "items": [
@@ -167,13 +167,17 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:46.370Z"
+      "updatedAt": "2026-12-27T06:57:58.744Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
           "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -188,76 +192,72 @@
           "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
           "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+          "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+          "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:46.730Z"
+      "updatedAt": "2026-12-27T06:57:58.847Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-          "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+          "title": "England faces more water restrictions this summer unless heavy rain falls",
+          "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
           "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
           "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
           "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+          "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:46.761Z"
+      "updatedAt": "2026-12-27T06:57:58.877Z"
     },
     "NY Times": {
       "items": [
+        {
+          "title": "Will Serbia’s New Government Take On Russia?",
+          "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+        },
         {
           "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
           "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
         },
         {
-          "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-          "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
-        },
-        {
-          "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-          "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+          "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
         },
         {
           "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
           "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
         },
         {
-          "title": "For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin",
-          "link": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
+          "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+          "link": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-27T00:29:46.916Z"
+      "updatedAt": "2026-12-27T06:57:59.009Z"
     }
   },
   "indices": {
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3646.7,
-        "pct": 0
+        "price": 3651.5,
+        "pct": 0.13162585351139885
       },
       {
         "name": "Bitcoin",
-        "price": 49395.24,
-        "pct": 0.19833677046071527
+        "price": 49279.37,
+        "pct": -0.03670574136011637
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-27T00:29:47.163Z"
+    "updatedAt": "2026-12-27T06:57:59.113Z"
   }
 }
