@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-26T22:31:20.497Z",
+  "fetchedAt": "2026-12-27T02:04:53.644Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "How the death of bowl season stole another holiday tradition from college football fans",
-          "link": "https://www.foxnews.com/outkick-sports/death-bowl-season-stole-another-holiday-tradition-college-football-fans"
+          "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+          "link": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns"
         },
         {
-          "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
-          "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day"
+          "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+          "link": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena"
         },
         {
-          "title": "Couples warned against 5 sneaky relationship habits that erode trust and intimacy",
-          "link": "https://www.foxnews.com/lifestyle/couples-warned-against-5-sneaky-relationship-habits-erode-trust-intimacy"
+          "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
+          "link": "https://www.foxnews.com/outkick-sports/anthony-richardson-bid-revive-colts-career-crashes-2026-nfl-single-game-high-turnovers"
         },
         {
-          "title": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
-          "link": "https://www.foxnews.com/media/jk-rowling-gushes-hbo-harry-potter-reboot-shuts-down-casting-backlash-christmas-x-spree"
+          "title": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
+          "link": "https://www.foxnews.com/outkick-sports/illinois-defeats-unc-dukes-mayo-bowl-robbing-nation-seeing-bill-belichick-take-mayo-bath"
         },
         {
-          "title": "Amid backlash, agent of Packers' Zaire Franklin releases statement saying injury to Bears star not intentional",
-          "link": "https://www.foxnews.com/outkick-sports/amid-backlash-agent-packers-zaire-franklin-releases-statement-saying-injury-bears-star-not-intentional"
+          "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+          "link": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report"
         },
         {
-          "title": "Tacko Fall palms Kevin Hart's head like a basketball in viral moment before Lakers-76ers game",
-          "link": "https://www.foxnews.com/outkick-sports/tacko-fall-palms-kevin-hart-head-like-basketball-viral-moment-lakers-76ers-game"
+          "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+          "link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:19.554Z"
+      "updatedAt": "2026-12-27T02:04:51.970Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,10 +59,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:19.634Z"
+      "updatedAt": "2026-12-27T02:04:52.050Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+          "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/"
+        },
+        {
+          "title": "Texas state Rep. wins reelection by 5 votes after recount",
+          "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/"
+        },
         {
           "title": "Cornyn launches a Substack as he prepares to exit Senate",
           "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/"
@@ -74,18 +82,10 @@
         {
           "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
           "link": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/"
-        },
-        {
-          "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
-          "link": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/"
-        },
-        {
-          "title": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
-          "link": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:19.778Z"
+      "updatedAt": "2026-12-27T02:04:52.352Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:19.845Z"
+      "updatedAt": "2026-12-27T02:04:52.460Z"
     },
     "The Verge": {
       "items": [
@@ -137,10 +137,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:19.881Z"
+      "updatedAt": "2026-12-27T02:04:52.596Z"
     },
     "BBC World": {
       "items": [
+        {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
@@ -150,20 +158,12 @@
           "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
           "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
           "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -171,7 +171,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:20.016Z"
+      "updatedAt": "2026-12-27T02:04:52.682Z"
     },
     "BBC News": {
       "items": [
@@ -201,7 +201,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:20.045Z"
+      "updatedAt": "2026-12-27T02:04:52.714Z"
     },
     "NY Times": {
       "items": [
@@ -210,24 +210,24 @@
           "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
         },
         {
-          "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-          "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+          "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
         },
         {
           "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
           "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
         },
         {
-          "title": "For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin",
-          "link": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
-        },
-        {
           "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
           "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+        },
+        {
+          "title": "For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin",
+          "link": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:20.084Z"
+      "updatedAt": "2026-12-27T02:04:52.824Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:20.167Z"
+      "updatedAt": "2026-12-27T02:04:53.013Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:20.416Z"
+      "updatedAt": "2026-12-27T02:04:53.553Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-26T22:31:20.497Z"
+      "updatedAt": "2026-12-27T02:04:53.644Z"
     }
   }
 }
