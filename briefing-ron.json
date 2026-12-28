@@ -1,176 +1,180 @@
 {
-  "fetchedAt": "2026-12-28T05:47:39.056Z",
+  "fetchedAt": "2026-12-28T16:06:08.657Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+          "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+          "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Markets face two new threats as a wild year draws to a close",
+          "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories"
+        },
+        {
+          "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+          "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories"
+        },
+        {
+          "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+          "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+          "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories"
         },
         {
           "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-          "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-          "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
-        },
-        {
-          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-          "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:37.898Z"
+      "updatedAt": "2026-12-28T16:06:07.197Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Dak Prescott nearly pulls off a Sunday night miracle against Jaguars before Cowboys defense gives it away",
-          "link": "https://www.foxnews.com/outkick-sports/dak-prescott-nearly-pulls-off-sunday-night-miracle-against-jaguars-before-cowboys-defense-gives-it-away"
+          "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
+          "link": "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder"
         },
         {
-          "title": "Six injured in shooting at California Sikh temple, suspect arrested",
-          "link": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple"
+          "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
+          "link": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight"
         },
         {
-          "title": "Florida woman accused of killing 3-month-old found in toilet in alleged act of ‘spite’",
-          "link": "https://www.foxnews.com/us/florida-woman-accused-killing-3-month-old-found-toilet-alleged-act-spite"
+          "title": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss",
+          "link": "https://www.foxnews.com/outkick-sports/shedeur-sanders-shares-mind-numbing-answer-staying-bounds-crucial-play-browns-loss"
         },
         {
-          "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
-          "link": "https://www.foxnews.com/media/abdul-el-sayed-warns-against-military-action-cuba-vows-accountability-illegal-unjustifiable-wars"
+          "title": "Famed tropical getaway's stark divide exposed by faith crackdown on Christmas",
+          "link": "https://www.foxnews.com/travel/famed-tropical-getaways-stark-divide-exposed-faith-crackdown-christmas"
         },
         {
-          "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
-          "link": "https://www.foxnews.com/outkick-sports/mike-tomlin-lays-violent-playbook-cowboys-should-follow-nbc-colleagues-float-his-name-head-coach"
+          "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+          "link": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january"
         },
         {
-          "title": "Zach Ertz still hasn't spoken to Nick Sirianni after Eagles denied him receptions record: report",
-          "link": "https://www.foxnews.com/outkick-sports/zach-ertz-hasnt-spoken-nick-sirianni-eagles-denied-receptions-record-report"
+          "title": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+          "link": "https://www.foxnews.com/politics/us-strikes-havana-dsa-singham-funded-network-activate-hands-off-cuba-protest"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.075Z"
+      "updatedAt": "2026-12-28T16:06:07.430Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Can We Just Not? Defeat AI Apocalypse With Laziness",
-          "link": "https://www.realclearpolitics.com/technology/links/can-we-just-not-defeat-ai-apocalypse-with-laziness-2026-12-27"
+          "title": "Public Agrees on Citizen-Only Voting. Why Can’t Congress?",
+          "link": "https://www.realclearpolitics.com/ballot-initiatives/links/public-agrees-on-citizen-only-voting-why-cant-congress-2026-12-28"
         },
         {
-          "title": "The Two Faces of JD Vance: MAGA's Contradictions",
-          "link": "https://www.realclearpolitics.com/republican-party/links/the-two-faces-of-jd-vance-magas-contradictions-2026-12-27"
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+          "link": "https://www.realclearpolitics.com/north-america/links/rubio-finds-in-history-a-blueprint-for-a-new-us-imperialism-2026-12-28"
         },
         {
-          "title": "Trump Still Controls the Fate of the GOP",
-          "link": "https://www.realclearpolitics.com/republican-party/links/trump-still-controls-the-fate-of-the-gop-2026-12-27"
+          "title": "What It'll Take To Be Trump's Heir Apparent",
+          "link": "https://www.realclearpolitics.com/republican-party/links/what-itll-take-to-be-trumps-heir-apparent-2026-12-28"
         },
         {
-          "title": "Mayor Nithya Raman Faces Socialiat Civil War",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/mayor-nithya-raman-faces-socialiat-civil-war-2026-12-27"
+          "title": "Trump Says U.S. Launched 'Precision Strike' on Cuba",
+          "link": "https://www.realclearpolitics.com/caribbean/links/trump-says-us-launched-precision-strike-on-cuba-2026-12-28"
         },
         {
-          "title": "Can Mamdani Deliver 700,000 New Homes?",
-          "link": "https://www.realclearpolitics.com/local-elections/links/can-mamdani-deliver-700000-new-homes-2026-12-27"
+          "title": "AI Just Destroyed Climate Change 'Hockey Stick' Graph",
+          "link": "https://www.realclearpolitics.com/energy/links/ai-just-destroyed-michael-manns-climate-change-hockey-stick-graph-2026-12-28"
         },
         {
-          "title": "Napoleon, Trump and the Tragedy of Character",
-          "link": "https://www.realclearpolitics.com/presidential/links/napoleon-trump-and-the-tragedy-of-character-2026-12-27"
+          "title": "Why Britain Should Be Proud of its Imperial Past",
+          "link": "https://www.realclearpolitics.com/europe/links/britain-should-be-proud-of-its-imperial-past-2026-12-28"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.167Z"
+      "updatedAt": "2026-12-28T16:06:07.545Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign",
-          "link": "https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/"
+          "title": "Trump on Cuba: 'We may go all the way'",
+          "link": "https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/"
         },
         {
-          "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
-          "link": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/"
+          "title": "Cuba orders US diplomats out of the country",
+          "link": "https://thehill.com/policy/international/6304188-cuba-expels-us-diplomats-strike/"
         },
         {
-          "title": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
-          "link": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/"
+          "title": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+          "link": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
         },
         {
-          "title": "Pompeo: Overthrowing Cuban regime would 'benefit' US and Cuba",
-          "link": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/"
+          "title": "Live updates: Trump says 'we're not finished' in Cuba, Rubio leading talks with Havana",
+          "link": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/"
         },
         {
-          "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
-          "link": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+          "title": "China, Russia condemn 'unlawful' Cuba strike, pledge support",
+          "link": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.670Z"
+      "updatedAt": "2026-12-28T16:06:07.780Z"
     },
     "Ars Technica": {
       "items": [
         {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+        },
+        {
+          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+        },
+        {
+          "title": "2026 was the year that AI changed security forever",
+          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+        },
+        {
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+        },
+        {
           "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
           "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-        },
-        {
-          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-        },
-        {
-          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-        },
-        {
-          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
-        },
-        {
-          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.765Z"
+      "updatedAt": "2026-12-28T16:06:07.924Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-          "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
         },
         {
-          "title": "How China’s EVs became an existential threat to the US",
-          "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
         },
         {
-          "title": "One company says Congress just gave it a green light for deep-sea mining",
-          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
         },
         {
-          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+          "title": "I’m ready to hand my inbox over to AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
         },
         {
-          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+          "title": "The year AI broke our faith in the written world",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.860Z"
+      "updatedAt": "2026-12-28T16:06:08.050Z"
     },
     "BBC World": {
       "items": [
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
@@ -194,106 +198,102 @@
         {
           "title": "Funeral held for Hezbollah commander killed in Israeli strike",
           "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.918Z"
+      "updatedAt": "2026-12-28T16:06:08.411Z"
     },
     "BBC News": {
       "items": [
         {
+          "title": "What we know so far about US attack on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UK 'concerned' after US military strike on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
           "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
           "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-          "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+          "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.937Z"
+      "updatedAt": "2026-12-28T16:06:08.449Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-          "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+          "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html"
         },
         {
-          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-          "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+          "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html"
         },
         {
-          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-          "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+          "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
+          "link": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html"
         },
         {
-          "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-          "link": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html"
+          "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+          "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
         },
         {
-          "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-          "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+          "title": "Days of Rain and Snow Predicted for California",
+          "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T05:47:38.971Z"
+      "updatedAt": "2026-12-28T16:06:08.534Z"
     }
   },
   "indices": {
     "data": [
       {
         "name": "S&P 500",
-        "price": 7430.93,
-        "pct": 0.7113969890654487
+        "price": 7389.53,
+        "pct": -0.557130803277659
       },
       {
         "name": "Dow Jones",
-        "price": 50539.15,
-        "pct": 0.8634608284354355
+        "price": 50403.6,
+        "pct": -0.2682079140626681
       },
       {
         "name": "Nasdaq",
-        "price": 25187.15,
-        "pct": 0.6318670342402871
+        "price": 24952.72,
+        "pct": -0.9307523876262311
       },
       {
         "name": "Gold",
-        "price": 3613.5,
-        "pct": -0.9104121534538027
+        "price": 3606.2,
+        "pct": -1.1105931390023858
       },
       {
         "name": "Bitcoin",
-        "price": 48351.08,
-        "pct": -1.8078048602568453
+        "price": 48432.8,
+        "pct": -1.6418464951733782
       },
       {
         "name": "SpaceX",
-        "price": 155.15,
-        "pct": 0.15492866825899496
+        "price": 153.78,
+        "pct": -0.8830164357073829
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-28T05:47:39.056Z"
+    "updatedAt": "2026-12-28T16:06:08.657Z"
   }
 }
