@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-28T19:43:42.150Z",
+  "fetchedAt": "2026-12-29T02:41:07.797Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Woman went toe-to-toe with a raccoon on Christmas night to save dog the determined animal repeatedly attacked",
-          "link": "https://www.foxnews.com/outkick-sports/woman-went-toe-to-toe-raccoon-christmas-night-save-dog-determined-animal-repeatedly-attacked"
+          "title": "Carmelo Hayes, Cruz Montana bring tag team gold to 946 as duo stays hot",
+          "link": "https://www.foxnews.com/outkick-sports/carmelo-hayes-cruz-montana-bring-tag-team-gold-946-duo-stays-hot"
         },
         {
-          "title": "Mike Florio's Joe Mixon report was so bad that even NBC Sports would've been better off ignoring it",
-          "link": "https://www.foxnews.com/outkick-sports/mike-florio-joe-mixon-report-so-bad-nbc-sports-wouldve-been-better-off-ignoring-it"
+          "title": "California school board member who campaigned on protecting students from ICE resigns amid 32 felony charges",
+          "link": "https://www.foxnews.com/media/california-school-board-member-who-campaigned-protecting-students-from-ice-resigns-amid-32-felony-charges"
         },
         {
-          "title": "Dangerous medical advice given by digital health tools in Harvard study",
-          "link": "https://www.foxnews.com/health/dangerous-medical-advice-given-digital-health-tools-harvard-study"
+          "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+          "link": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest"
         },
         {
-          "title": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump",
-          "link": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump"
+          "title": "Villanova suspends Devin Royal indefinitely after arrest for driving 143 mph, fleeing police",
+          "link": "https://www.foxnews.com/outkick-sports/villanova-suspends-devin-royal-indefinitely-arrest-driving-143-mph-fleeing-police"
         },
         {
-          "title": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back",
-          "link": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back"
+          "title": "Kansas City Chiefs reaffirmed that they're Super Bowl contenders in NFL's ugly Week 16",
+          "link": "https://www.foxnews.com/outkick-sports/kansas-city-chiefs-reaffirmed-super-bowl-contenders-nfl-ugly-week-16"
         },
         {
-          "title": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
-          "link": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism"
+          "title": "Los Angeles Times reports immigrant smugglers 'struggling' after Trump closed the border",
+          "link": "https://www.foxnews.com/media/los-angeles-times-reports-immigrant-smugglers-struggling-after-trump-closed-border"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:38.255Z"
+      "updatedAt": "2026-12-29T02:41:05.868Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,36 +59,40 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:38.450Z"
+      "updatedAt": "2026-12-29T02:41:05.970Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Republican warns Cuba could spur Democratic push to 'Defund the Military'",
-          "link": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/"
+          "title": "US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz",
+          "link": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/"
         },
         {
-          "title": "Live updates: Trump defends Cuba attack as Democrats vow action",
-          "link": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/"
+          "title": "Experts divided on Trump claims about Cuban drones",
+          "link": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/"
         },
         {
-          "title": "Georgia Supreme Court pauses order overturning state House Democrat's victory",
-          "link": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/"
+          "title": "Haley Stevens calls on Cuba to ‘disarm and stand down,' takes aim at socialism in America",
+          "link": "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/"
         },
         {
-          "title": "Taiwan asserts autonomy after Trump refers to island as 'China'",
-          "link": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/"
+          "title": "Judge deals blow to Medicaid work requirements",
+          "link": "https://thehill.com/newsletters/healthcare/6305117-judge-blocks-medicaid-work-rules/"
         },
         {
-          "title": "Trump signs major veteran benefits bill into law",
-          "link": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/"
+          "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+          "link": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:38.958Z"
+      "updatedAt": "2026-12-29T02:41:06.531Z"
     },
     "Ars Technica": {
       "items": [
+        {
+          "title": "Trump's attempts to prop up coal aren't working",
+          "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+        },
         {
           "title": "Scientists turned fish cells into lasers",
           "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
@@ -104,14 +108,10 @@
         {
           "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
           "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
-        },
-        {
-          "title": "2026 was the year that AI changed security forever",
-          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:39.113Z"
+      "updatedAt": "2026-12-29T02:41:06.586Z"
     },
     "The Verge": {
       "items": [
@@ -137,13 +137,13 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:39.222Z"
+      "updatedAt": "2026-12-29T02:41:06.621Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -171,66 +171,70 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:39.458Z"
+      "updatedAt": "2026-12-29T02:41:06.777Z"
     },
     "BBC News": {
       "items": [
         {
-          "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-          "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "'It's bombs, not thunder': Cubans at home and abroad react",
           "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+          "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "What we know so far about US attack on Cuba",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Macron and UN say US strikes on Cuba violated international law",
-          "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss"
+          "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-          "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:39.516Z"
+      "updatedAt": "2026-12-29T02:41:06.859Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-          "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+          "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
         },
         {
-          "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-          "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+          "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
         },
         {
-          "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
-          "link": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html"
-        },
-        {
-          "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
-          "link": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html"
+          "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
         },
         {
           "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
           "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+        },
+        {
+          "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
+          "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:39.666Z"
+      "updatedAt": "2026-12-29T02:41:06.891Z"
     },
     "ARTNews": {
       "items": [
+        {
+          "title": "Sotheby’s Hong Kong Maison Drew 1.6 Million Visitors in 2026, Asia Chairman Says",
+          "link": "https://www.artnews.com/art-news/market/sothebys-hong-kong-maison-visitors-nicolas-chow-1234811864/"
+        },
         {
           "title": "London Mayor Sadiq Khan Named British Museum Trustee, Calls For ‘Sharing’ Parthenon Marbles",
           "link": "https://www.artnews.com/art-news/news/london-mayor-sadiq-khan-british-museum-trustee-parthenon-marbles-1234811826/"
@@ -250,14 +254,10 @@
         {
           "title": "Artists David Manzur, Velu Viswanathan, and Hassan Abdulrahman Ali Al Mulla Have Died, and More: Morning Links for December 28, 2026",
           "link": "https://www.artnews.com/art-news/news/david-manzur-velu-viswanathan-and-hassan-abdulrahman-ali-al-mulla-dead-1234811800/"
-        },
-        {
-          "title": "Our Most-Read Stories of 2026",
-          "link": "https://www.artnews.com/list/art-in-america/features/our-most-read-stories-of-1234811188/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:41.278Z"
+      "updatedAt": "2026-12-29T02:41:06.979Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:42.050Z"
+      "updatedAt": "2026-12-29T02:41:07.706Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-28T19:43:42.150Z"
+      "updatedAt": "2026-12-29T02:41:07.797Z"
     }
   }
 }
