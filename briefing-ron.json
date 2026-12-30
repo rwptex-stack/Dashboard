@@ -1,65 +1,65 @@
 {
-  "fetchedAt": "2026-12-29T22:38:37.712Z",
+  "fetchedAt": "2026-12-30T03:23:01.875Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+          "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
+        },
         {
           "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
           "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
         },
         {
-          "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-          "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-          "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories"
-        },
-        {
-          "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-          "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
+          "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+          "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
         },
         {
           "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
           "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+        },
+        {
+          "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+          "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+          "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:35.778Z"
+      "updatedAt": "2026-12-30T03:23:00.777Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Tuesday NBA best bets: The public is laying points, and the big money is on four underdogs",
-          "link": "https://www.foxnews.com/outkick-betting/tuesday-nba-best-bets-public-laying-points-big-money-four-underdogs"
+          "title": "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
+          "link": "https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still"
         },
         {
-          "title": "Dan Dakich lays into Warriors coach Steve Kerr, others for criticizing President Trump's Cuba strikes",
-          "link": "https://www.foxnews.com/outkick-sports/dan-dakich-lays-warriors-coach-steve-kerr-others-criticizing-president-trumps-cuba-strikes"
+          "title": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
+          "link": "https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters"
         },
         {
-          "title": "Bruins star had a cardiac scare after a morning skate, says it 'freaked' him out",
-          "link": "https://www.foxnews.com/outkick-sports/bruins-star-cardiac-scare-morning-skate-freaked-him-out"
+          "title": "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
+          "link": "https://www.foxnews.com/outkick-sports/former-nfl-defensive-end-jonathan-massaquoi-dead-38-atlanta-falcons-solemnly-announce"
         },
         {
-          "title": "Nicaragua's pro-Marxist-run baseball league expels Cuban player over Instagram post urging freedom for Cuba",
-          "link": "https://www.foxnews.com/outkick-sports/nicaraguas-pro-marxist-run-baseball-league-expels-cuban-player-instagram-post-urging-freedom-cuba"
+          "title": "Bucky Irving hints at NFL return after saying he would not play for Buccaneers again: 'Personal'",
+          "link": "https://www.foxnews.com/outkick-sports/bucky-irving-hints-nfl-return-after-saying-would-not-play-buccaneers-again-personal"
         },
         {
-          "title": "Boater’s body found in pond on wealthy resort island after Christmas search: report",
-          "link": "https://www.foxnews.com/us/boaters-body-found-pond-wealthy-resort-island-christmas-search-report"
+          "title": "Dem guest gets pushback from MS NOW host after arguing Iran was not an imminent threat to US",
+          "link": "https://www.foxnews.com/media/dem-guest-pushback-ms-now-host-claims-iran-not-imminent-threat-us"
         },
         {
-          "title": "Podcaster clarifies her apology for laughing at morbid Kirk joke was for gun victims, not TPUSA",
-          "link": "https://www.foxnews.com/media/podcaster-clarifies-apology-laughing-morbid-kirk-joke-gun-victims-not-tpusa"
+          "title": "Tiki Barber issues blunt warning about Malik Nabers' NFL future after costly drops in Giants' loss to Lions",
+          "link": "https://www.foxnews.com/outkick-sports/tiki-barber-issues-blunt-warning-malik-nabers-nfl-future-costly-drops-giants-loss-lions"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:35.974Z"
+      "updatedAt": "2026-12-30T03:23:00.881Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:36.075Z"
+      "updatedAt": "2026-12-30T03:23:00.951Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Trump signs sweeping bipartisan health package into law",
-          "link": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/"
+          "title": "Haley criticizes President Trump for military strikes against Cuba",
+          "link": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/"
         },
         {
-          "title": "House Judiciary Democrat: Trump 'trying to provoke' impeachment over Cuba strikes",
-          "link": "https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/"
+          "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
+          "link": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/"
         },
         {
-          "title": "Which committee assignments did new Senate Democrats land?",
-          "link": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/"
+          "title": "Trump says Rubio and Cuban government having \"extremely good talks\"",
+          "link": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/"
         },
         {
-          "title": "Fetterman nabs seat on Senate Foreign Relations panel",
-          "link": "https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/"
+          "title": "Meta exec said AI tech will slowly hollow out 'the entirety of human society': Report",
+          "link": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/"
         },
         {
-          "title": "Former Trump Defense secretary calls claims of imminent Cuba threat 'dubious'",
-          "link": "https://thehill.com/policy/defense/6306734-esper-dubious-cuba-drone-threat/"
+          "title": "Whitmer opts into Trump-backed scholarship tax credit",
+          "link": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:36.568Z"
+      "updatedAt": "2026-12-30T03:23:01.360Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:36.715Z"
+      "updatedAt": "2026-12-30T03:23:01.407Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+        },
+        {
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
         {
           "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
           "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
@@ -156,18 +164,10 @@
         {
           "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
           "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review"
-        },
-        {
-          "title": "A new app tries to redefine your relationship with phone calls",
-          "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
-        },
-        {
-          "title": "PlayStation has been training AI on your personal data for months",
-          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:36.890Z"
+      "updatedAt": "2026-12-30T03:23:01.439Z"
     },
     "BBC World": {
       "items": [
@@ -176,32 +176,32 @@
           "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Cuba backlash puts distance between US and European allies",
+          "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Cubans tell of anxiety and fears over what could follow US strikes",
           "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "One dead and five injured after California Sikh temple shooting",
-          "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+          "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-          "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
           "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:37.159Z"
+      "updatedAt": "2026-12-30T03:23:01.624Z"
     },
     "BBC News": {
       "items": [
@@ -210,28 +210,28 @@
           "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+          "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "UK 'can't support' US strikes on Cuba, says Burnham",
           "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-          "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+          "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Discount retailer Poundstretcher on brink of administration",
-          "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
-          "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
+          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+          "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:37.187Z"
+      "updatedAt": "2026-12-30T03:23:01.746Z"
     },
     "NY Times": {
       "items": [
@@ -240,24 +240,24 @@
           "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
         },
         {
-          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-          "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
-        },
-        {
-          "title": "Why Trump Ordered Strikes on Cuba",
-          "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html"
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
         },
         {
           "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
           "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
         },
         {
-          "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-          "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+          "title": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
+          "link": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html"
+        },
+        {
+          "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+          "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-29T22:38:37.363Z"
+      "updatedAt": "2026-12-30T03:23:01.787Z"
     }
   },
   "indices": {
@@ -279,13 +279,13 @@
       },
       {
         "name": "Gold",
-        "price": 3556.2,
-        "pct": -1.3016569065526933
+        "price": 3562.5,
+        "pct": -0.0476965377924869
       },
       {
         "name": "Bitcoin",
-        "price": 47953.28,
-        "pct": -2.0672305874073467
+        "price": 48221.75,
+        "pct": 0.3914479000513907
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-29T22:38:37.712Z"
+    "updatedAt": "2026-12-30T03:23:01.875Z"
   }
 }
