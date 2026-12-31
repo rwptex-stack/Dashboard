@@ -1,68 +1,72 @@
 {
-  "fetchedAt": "2026-12-31T01:24:21.442Z",
+  "fetchedAt": "2026-12-31T08:44:46.406Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
-          "link": "https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap"
+          "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
+          "link": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect"
         },
         {
-          "title": "Democrats 'heading for conflict' over Fetterman on Foreign Relations Committee, CNN analyst warns",
-          "link": "https://www.foxnews.com/media/democrats-heading-conflict-fetterman-foreign-relations-committee-cnn-analyst-warns"
+          "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+          "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers"
         },
         {
-          "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
-          "link": "https://www.foxnews.com/outkick-sports/jets-quarterback-geno-smith-calls-out-patriots-defender-hit-knocked-him-out-game"
+          "title": "Beat the winter chill with these popular $50 ski jackets from Amazon",
+          "link": "https://www.foxnews.com/deals/amazon-winter-jacket-deals"
         },
         {
-          "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
-          "link": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force"
+          "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+          "link": "https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-routs-miami-fiesta-bowl-reach-cfp-semifinals"
         },
         {
-          "title": "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
-          "link": "https://www.foxnews.com/outkick-sports/bijan-robinson-commits-week-17-comeback-despite-falcons-out-playoff-contention-ready-go"
+          "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
+          "link": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court"
         },
         {
-          "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
-          "link": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy"
+          "title": "Rams QB Stetson Bennett IV suspended for violating NFL's substances policy, Sean McVay cites 'honest mistake'",
+          "link": "https://www.foxnews.com/outkick-sports/rams-qb-stetson-bennett-iv-suspended-violating-nfl-substances-policy-sean-mcvay-cites-honest-mistake"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:18.955Z"
+      "updatedAt": "2026-12-31T08:44:44.739Z"
     },
     "Real Clear Politics": {
       "items": [
         {
-          "title": "Is Tesla's Cybercab the Future?",
-          "link": "https://www.realclearpolitics.com/technology/links/i-was-a-self-driving-skeptic-then-i-took-a-cybercab-2026-12-30"
+          "title": "My Year of Grieving My Son in Front of Millions",
+          "link": "https://www.realclearpolitics.com/cultural-issues/links/my-year-of-grieving-my-son-in-front-of-millions-2026-12-30"
         },
         {
-          "title": "Year of Turmoil Hurt Trust & Viewership at 60 Minutes",
-          "link": "https://www.realclearpolitics.com/the-media-free-press/links/year-of-turmoil-hurt-trust-viewership-at-60-minutes-2026-12-30"
+          "title": "New York City Is Thriving Under Mamdani",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/new-york-city-is-thriving-under-mamdani-2026-12-30"
         },
         {
-          "title": "Newsom’s Catholicism His Latest Ridiculous Vanity Project",
-          "link": "https://www.realclearpolitics.com/freedom-of-religion/links/newsoms-catholicism-his-latest-ridiculous-vanity-project-2026-12-30"
+          "title": "Why 1176 BC Was the Best Year in History",
+          "link": "https://www.realclearpolitics.com/uncategorized/links/why-1176bc-was-the-best-year-in-history-2026-12-30"
         },
         {
-          "title": "Sen Slotkin's 'Reform the Court Act' Is a Judicial Heist",
-          "link": "https://www.realclearpolitics.com/supreme-court/links/sen-slotkins-reform-the-court-act-is-a-judicial-heist-2026-12-30"
+          "title": "Inside China's Effort To Turn US Laws Against Its Critics",
+          "link": "https://www.realclearpolitics.com/asia/links/inside-chinas-effort-to-turn-us-laws-against-its-critics-2026-12-30"
         },
         {
-          "title": "Polls on Cuba Look Bad for Trump, But History Is Kinder",
-          "link": "https://www.realclearpolitics.com/caribbean/links/polls-on-cuba-look-bad-for-trump-but-history-is-kinder-2026-12-30"
+          "title": "The Dems' Game Plan: From Day 1 to Day 100",
+          "link": "https://www.realclearpolitics.com/democratic-party/links/the-dems-game-plan-from-day-1-to-day-100-2026-12-30"
         },
         {
-          "title": "I Negotiated the Deal With Cuba Trump Just Blew Up",
-          "link": "https://www.realclearpolitics.com/caribbean/links/i-negotiated-the-deal-with-cuba-trump-just-blew-up-2026-12-30"
+          "title": "Rein In AI Before It’s Too Late",
+          "link": "https://www.realclearpolitics.com/technology/links/rein-in-ai-before-its-too-late-2026-12-30"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:19.122Z"
+      "updatedAt": "2026-12-31T08:44:44.855Z"
     },
     "The Hill": {
       "items": [
+        {
+          "title": "Trump weighing resumption of major military strikes on Iran: Report",
+          "link": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+        },
         {
           "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
           "link": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
@@ -78,14 +82,10 @@
         {
           "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
           "link": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/"
-        },
-        {
-          "title": "Days later, Trump formally informs Congress of Cuba strikes",
-          "link": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:19.547Z"
+      "updatedAt": "2026-12-31T08:44:45.257Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,7 +111,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:19.716Z"
+      "updatedAt": "2026-12-31T08:44:45.322Z"
     },
     "The Verge": {
       "items": [
@@ -137,41 +137,41 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:19.816Z"
+      "updatedAt": "2026-12-31T08:44:45.361Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "New year ceasefire between Russia and Ukraine appears to be holding",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+          "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
           "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
           "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-          "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:20.006Z"
+      "updatedAt": "2026-12-31T08:44:45.414Z"
     },
     "BBC News": {
       "items": [
@@ -180,33 +180,37 @@
           "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Mums who pushed for online safety changes get New Year Honours",
+          "title": "'I started a petition as a worried mum' - honours for social media campaigners",
           "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
           "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+          "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
           "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "The dogs that survived a house of 'horror' and found loving homes",
-          "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss"
+          "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:20.070Z"
+      "updatedAt": "2026-12-31T08:44:45.459Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Trump Weighing New Round of Major Strikes Against Iran",
+          "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+        },
+        {
+          "title": "Trump Weighs New Round of Major Strikes Against Iran",
           "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
         },
         {
@@ -214,20 +218,16 @@
           "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
         },
         {
-          "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-          "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+          "title": "Cuban Officials Say They Are Digging In for a Fight",
+          "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
         },
         {
-          "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-          "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
-        },
-        {
-          "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
-          "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html"
+          "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+          "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:20.168Z"
+      "updatedAt": "2026-12-31T08:44:45.495Z"
     },
     "ARTNews": {
       "items": [
@@ -257,7 +257,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:20.420Z"
+      "updatedAt": "2026-12-31T08:44:45.569Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:21.342Z"
+      "updatedAt": "2026-12-31T08:44:46.327Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T01:24:21.442Z"
+      "updatedAt": "2026-12-31T08:44:46.406Z"
     }
   }
 }
