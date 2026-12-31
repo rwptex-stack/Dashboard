@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-31T16:51:40.123Z",
+  "fetchedAt": "2026-12-31T22:24:00.652Z",
   "feeds": {
     "Fox News": {
       "items": [
         {
-          "title": "The best vacuum deals for keeping your home clean, up to 58% off",
-          "link": "https://www.foxnews.com/deals/best-vacuum-deals"
+          "title": "Luigi Mangione’s family makes New Year’s Eve jail visit as judge pushes for killer to be closer to home",
+          "link": "https://www.foxnews.com/us/luigi-mangione-family-new-years-eve-jail-visit-judge-pushes-killer-closer-home"
         },
         {
-          "title": "Ilhan Omar shredded for essay vowing to ‘survive’ growing scandal, multiple investigations",
-          "link": "https://www.foxnews.com/politics/ilhan-omar-shredded-essay-vowing-survive-growing-scandal-multiple-investigations"
+          "title": "After Tucson F-16 ground crash, why Taiwan’s jets train under US codes — and what Washington gains",
+          "link": "https://www.foxnews.com/us/tucson-f-16-ground-crash-taiwan-jets-train-us-codes-washington-gains"
         },
         {
-          "title": "Organize your closet instantly: These six storage bins are less than $3 each",
-          "link": "https://www.foxnews.com/deals/lifewit-fabric-bins-deal"
+          "title": "Don't let Big AI labs and Democrats turn safety panic into total control",
+          "link": "https://www.foxnews.com/opinion/dont-let-big-ai-labs-democrats-turn-safety-panic-total-control"
         },
         {
-          "title": "If Trump strikes Iran again, securing the Strait of Hormuz must come first",
-          "link": "https://www.foxnews.com/opinion/trump-strikes-iran-securing-strait-hormuz-must-come-first"
+          "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+          "link": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
         },
         {
-          "title": "Olympic triumph, baseball heartbreak and World Cup drama: Team USA’s 2026 in review during America250",
-          "link": "https://www.foxnews.com/outkick-sports/olympic-triumph-baseball-heartbreak-world-cup-drama-team-usa-2026-review-america250"
+          "title": "From the Knicks' 29-point comeback to Lane Kiffin's return to Ole Miss, we ranked the top games of 2026",
+          "link": "https://www.foxnews.com/outkick-sports/knicks-29-point-comeback-lane-kiffin-return-ole-miss-ranked-top-games-2026"
         },
         {
-          "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
-          "link": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+          "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+          "link": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:38.777Z"
+      "updatedAt": "2026-12-31T22:23:59.755Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -59,33 +59,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:38.834Z"
+      "updatedAt": "2026-12-31T22:23:59.793Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Trump bans money transfers to Somalia in latest crackdown",
-          "link": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/"
+          "title": "Stephen Miller says Trump’s domestic terrorism directive will be a priority in 2027",
+          "link": "https://thehill.com/homenews/administration/6310770-trump-directive-political-violence-2027-crackdown/"
         },
         {
-          "title": "Microsoft AI exec predicts 'serious loss of control' incident in 2027",
-          "link": "https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/"
+          "title": "Scaramucci says wife 'begged' him not to work for Trump",
+          "link": "https://thehill.com/homenews/administration/6310804-scaramucci-wife-donald-trump-communications-director/"
         },
         {
-          "title": "The constitutional gamble behind the National Popular Vote Compact",
-          "link": "https://thehill.com/opinion/campaign/6306466-national-popular-vote-compact-crisis/"
+          "title": "State Department sacks employee who joined McEntee at events",
+          "link": "https://thehill.com/homenews/administration/6310777-state-department-fires-ali-motamedi/"
         },
         {
-          "title": "Lutnick says Commerce Department never received TikTok settlement funds",
-          "link": "https://thehill.com/homenews/administration/6309811-lutnick-denies-tiktok-settlement-funds-received/"
+          "title": "Live updates: Trump names Zeldin interim UN ambassador; Lincoln Memorial, golf course plans go up for debate",
+          "link": "https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/"
         },
         {
-          "title": "Iran warns US against renewed strikes as oil prices jump",
-          "link": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/"
+          "title": "Trump names Zeldin acting UN ambassador in addition to EPA role",
+          "link": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.000Z"
+      "updatedAt": "2026-12-31T22:24:00.141Z"
     },
     "Ars Technica": {
       "items": [
@@ -111,10 +111,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.123Z"
+      "updatedAt": "2026-12-31T22:24:00.162Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+        },
         {
           "title": "2026: a year in art on The Verge",
           "link": "https://www.theverge.com/tech/1063368/art-2026-best"
@@ -130,17 +134,21 @@
         {
           "title": "The EPA won’t pull the plug on its online archive just yet",
           "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
-        },
-        {
-          "title": "Trump signs ban on prediction market gambling involving war and death",
-          "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.200Z"
+      "updatedAt": "2026-12-31T22:24:00.184Z"
     },
     "BBC World": {
       "items": [
+        {
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
           "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
@@ -150,28 +158,20 @@
           "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Trump signs legislation to ban Chinese cars from US market",
           "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.457Z"
+      "updatedAt": "2026-12-31T22:24:00.307Z"
     },
     "BBC News": {
       "items": [
@@ -180,12 +180,12 @@
           "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+          "title": "Child killer Mary Bell has died",
+          "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
@@ -196,41 +196,49 @@
           "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.521Z"
+      "updatedAt": "2026-12-31T22:24:00.388Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
         },
         {
-          "title": "Trump Weighs New Round of Major Strikes Against Iran",
-          "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+          "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+          "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
         },
         {
-          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+          "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+          "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
         },
         {
-          "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-          "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+          "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+          "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
         },
         {
-          "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
-          "link": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html"
+          "title": "California Faces Flooding as Storm Disrupts New Years Plans",
+          "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.664Z"
+      "updatedAt": "2026-12-31T22:24:00.412Z"
     },
     "ARTNews": {
       "items": [
+        {
+          "title": "In Lawsuit, Pennsylvania Gallery Accused of Aiding Warhol Forgery Scam Says It’s the Victim",
+          "link": "https://www.artnews.com/art-news/news/warhol-forgery-scam-dane-fine-art-lawsuit-leslie-roberts-1234812423/"
+        },
+        {
+          "title": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeological Site",
+          "link": "https://www.artnews.com/art-news/news/dog-park-archaeological-site-japan-1234812412/"
+        },
         {
           "title": "Frank Gaard, ‘Sado-Picturist’ Artist Who Tested Taboos, Dies at 82",
           "link": "https://www.artnews.com/art-news/news/frank-gaard-artist-dead-1234812066/"
@@ -246,18 +254,10 @@
         {
           "title": "2027 Preview: 20 Museum Openings, Art Exhibitions, and Biennials to Look Forward To",
           "link": "https://www.artnews.com/list/art-news/news/2027-art-preview-openings-exhibitions-biennials-1234811624/"
-        },
-        {
-          "title": "In 2026, Museums, Galleries, and Publications Explored the Breadth of Latinx Art",
-          "link": "https://www.artnews.com/list/art-news/news/latinx-art-2026-year-in-review-1234811823/"
-        },
-        {
-          "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion, Looted Artworks Found in Ukraine, and More: Morning Links for December 31, 2026",
-          "link": "https://www.artnews.com/art-news/news/gwangju-biennale-president-looted-art-ukraine-morning-links-1234812344/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:39.794Z"
+      "updatedAt": "2026-12-31T22:24:00.435Z"
     },
     "Hyperallergic": {
       "items": [
@@ -317,7 +317,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:40.037Z"
+      "updatedAt": "2026-12-31T22:24:00.598Z"
     },
     "Booooooom": {
       "items": [
@@ -347,7 +347,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T16:51:40.123Z"
+      "updatedAt": "2026-12-31T22:24:00.652Z"
     }
   }
 }
