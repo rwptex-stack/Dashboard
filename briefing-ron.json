@@ -1,8 +1,24 @@
 {
-  "fetchedAt": "2026-12-31T22:33:58.539Z",
+  "fetchedAt": "2027-01-01T03:40:33.444Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+        },
+        {
+          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+        },
+        {
+          "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+          "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+        },
+        {
+          "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+          "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
+        },
         {
           "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
           "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
@@ -10,56 +26,40 @@
         {
           "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
           "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
-        },
-        {
-          "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-          "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-          "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
-        },
-        {
-          "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-          "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
-        },
-        {
-          "title": "How the stock market has been transformed heading into 2027",
-          "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:56.937Z"
+      "updatedAt": "2027-01-01T03:40:32.289Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say",
-          "link": "https://www.foxnews.com/us/uber-driver-admits-targeting-elderly-passenger-shocking-26k-credit-card-scam-police-say"
+          "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+          "link": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square"
         },
         {
-          "title": "'It's a boy': Ronda Rousey and husband Travis Browne expecting their first son together",
-          "link": "https://www.foxnews.com/outkick-sports/its-boy-ronda-rousey-husband-travis-browne-expecting-first-son-together"
+          "title": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
+          "link": "https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video"
         },
         {
-          "title": "Luigi Mangione’s family makes New Year’s Eve jail visit as judge pushes for killer to be closer to home",
-          "link": "https://www.foxnews.com/us/luigi-mangione-family-new-years-eve-jail-visit-judge-pushes-killer-closer-home"
+          "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+          "link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program"
         },
         {
-          "title": "After Tucson F-16 ground crash, why Taiwan’s jets train under US codes — and what Washington gains",
-          "link": "https://www.foxnews.com/us/tucson-f-16-ground-crash-taiwan-jets-train-us-codes-washington-gains"
+          "title": "UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Bruins' once promising season ends in CFP heartbreak",
+          "link": "https://www.foxnews.com/outkick-sports/ucla-qb-ty-dieffenbach-exits-sun-bowl-injury-bruins-season-ends-cfp-heartbreak"
         },
         {
-          "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
-          "link": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
+          "title": "Nirvana co-founder mocks socialism as 'hipster thing' among US activists, politicians",
+          "link": "https://www.foxnews.com/media/nirvana-co-founder-mocks-socialism-hipster-thing-us-activists-politicians"
         },
         {
-          "title": "Don't let Big AI labs and Democrats turn safety panic into total control",
-          "link": "https://www.foxnews.com/opinion/dont-let-big-ai-labs-democrats-turn-safety-panic-total-control"
+          "title": "No 21 Ole Miss rallies from early double-digit deficit to defeat No 12 USC in the Las Vegas Bowl",
+          "link": "https://www.foxnews.com/outkick-sports/no-21-ole-miss-rallies-early-double-digit-deficit-defeat-no-12-usc-las-vegas-bowl"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:57.234Z"
+      "updatedAt": "2027-01-01T03:40:32.409Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:57.305Z"
+      "updatedAt": "2027-01-01T03:40:32.456Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Key Republicans condemn Trump's latest vetoes, eye overrides",
-          "link": "https://thehill.com/policy/energy-environment/6310951-republicans-trump-veto-permitting-reform/"
+          "title": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
+          "link": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/"
         },
         {
-          "title": "GOP attacks Newsom's farewell video: 'Watching you govern has been the horror of a lifetime'",
-          "link": "https://thehill.com/homenews/state-watch/6310664-gop-attacks-newsom-farewell-video/"
+          "title": "Cuban drones could reach Mar-a-Lago, Trump says",
+          "link": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/"
         },
         {
-          "title": "Stephen Miller says Trump’s domestic terrorism directive will be a priority in 2027",
-          "link": "https://thehill.com/homenews/administration/6310770-trump-directive-political-violence-2027-crackdown/"
+          "title": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
+          "link": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/"
         },
         {
-          "title": "Scaramucci says wife 'begged' him not to work for Trump",
-          "link": "https://thehill.com/homenews/administration/6310804-scaramucci-wife-donald-trump-communications-director/"
+          "title": "DC planning commission approves Trump's East Potomac Park golf course renovations",
+          "link": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/"
         },
         {
-          "title": "State Department sacks employee who joined McEntee at events",
-          "link": "https://thehill.com/homenews/administration/6310777-state-department-fires-ali-motamedi/"
+          "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
+          "link": "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:57.865Z"
+      "updatedAt": "2027-01-01T03:40:32.934Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:57.964Z"
+      "updatedAt": "2027-01-01T03:40:32.989Z"
     },
     "The Verge": {
       "items": [
@@ -167,10 +167,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:58.085Z"
+      "updatedAt": "2027-01-01T03:40:33.025Z"
     },
     "BBC World": {
       "items": [
+        {
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "'The toughest year for Cubans' - BBC reports from Havana",
           "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
@@ -180,28 +188,20 @@
           "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-          "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:58.186Z"
+      "updatedAt": "2027-01-01T03:40:33.207Z"
     },
     "BBC News": {
       "items": [
@@ -210,28 +210,28 @@
           "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+          "title": "Energy bills rise for millions as new price cap kicks in",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'This is no way to live': Cubans call for change after US strikes",
-          "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss"
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Child killer Mary Bell has died",
-          "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+          "title": "'They only want change' - One Cuban's hope for the future of the island",
+          "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+          "title": "Lifelong smoking ban for under-18s starts in UK",
+          "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-          "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+          "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+          "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:58.207Z"
+      "updatedAt": "2027-01-01T03:40:33.323Z"
     },
     "NY Times": {
       "items": [
@@ -240,24 +240,24 @@
           "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
         },
         {
-          "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
-          "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+          "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
         },
         {
-          "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-          "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
+          "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+          "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
         },
         {
-          "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-          "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+          "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+          "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
         },
         {
-          "title": "California Faces Flooding as Storm Disrupts New Years Plans",
-          "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+          "title": "New Year’s 2027: Celebrations Around the World",
+          "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2026-12-31T22:33:58.317Z"
+      "updatedAt": "2027-01-01T03:40:33.364Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 49508.82,
-        "pct": -0.8656987542940607
+        "price": 49217.52,
+        "pct": -0.21271860081207894
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2026-12-31T22:33:58.539Z"
+    "updatedAt": "2027-01-01T03:40:33.444Z"
   }
 }
