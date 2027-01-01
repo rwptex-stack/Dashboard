@@ -1,65 +1,65 @@
 {
-  "fetchedAt": "2027-01-01T12:27:43.782Z",
+  "fetchedAt": "2027-01-01T20:45:27.030Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-          "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+          "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+          "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
         },
         {
-          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-          "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+          "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories"
         },
         {
-          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+          "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+          "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
         },
         {
-          "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-          "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
         },
         {
-          "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-          "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
+          "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+          "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
         },
         {
-          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-          "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:42.828Z"
+      "updatedAt": "2027-01-01T20:45:26.665Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Heart surgery, addiction and homelessness led retired NYPD detective to life-saving faith discovery",
-          "link": "https://www.foxnews.com/health/heart-surgery-addiction-homelessness-led-retired-nypd-detective-life-saving-faith-discovery"
+          "title": "Utah's Jackson Bennee shares cool moment with cop at Winter Classic after whirlwind Fiesta Bowl",
+          "link": "https://www.foxnews.com/outkick-sports/utah-jackson-bennee-shares-cool-moment-cop-winter-classic-whirlwind-fiesta-bowl"
         },
         {
-          "title": "Navy veteran dies nearly 2 years after alleged bus beatdown in another public transit killing in city",
-          "link": "https://www.foxnews.com/us/navy-veteran-dies-nearly-2-years-after-alleged-bus-beatdown-another-public-transit-killing-city"
+          "title": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
+          "link": "https://www.foxnews.com/media/donald-trump-rings-new-year-calling-democrats-republicans-unify-2027"
         },
         {
-          "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
-          "link": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes"
+          "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
+          "link": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown"
         },
         {
-          "title": "Fox News Digital's News Quiz: January 1, 2027",
-          "link": "https://www.foxnews.com/lifestyle/fox-news-digitals-news-quiz-january-1-2027"
+          "title": "Jane Seymour credits Dick Van Dyke, 101, for the aging lesson she still uses",
+          "link": "https://www.foxnews.com/entertainment/jane-seymour-credits-dick-van-dyke-101-aging-lesson-still-uses"
         },
         {
-          "title": "Karmelo Anthony pardon petition fuels Texas Republican's warning over incoming governor's crime policies",
-          "link": "https://www.foxnews.com/us/karmelo-anthony-pardon-petition-fuels-texas-republican-warning-incoming-governor-crime-policies"
+          "title": "Fanatics Sportsbook promo code FOXNEWS: $1000 in FanCash available on New Year's Day for BYU vs Georgia",
+          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-years-day-byu-vs-georgia"
         },
         {
-          "title": "Nutrition coach says one cheap breakfast staple is worth eating every single day",
-          "link": "https://www.foxnews.com/food-drink/nutrition-coach-says-one-cheap-breakfast-staple-worth-eating-every-single-day"
+          "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry ahead of BYU vs Georgia",
+          "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-ahead-byu-vs-georgia"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:42.924Z"
+      "updatedAt": "2027-01-01T20:45:26.721Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,175 +89,175 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:42.975Z"
+      "updatedAt": "2027-01-01T20:45:26.757Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
-          "link": "https://thehill.com/homenews/6300558-trump-lame-duck-presidency-challenges/"
+          "title": "China threatens countermeasures after Trump signs car import ban",
+          "link": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
         },
         {
-          "title": "Gen Z is skeptical of Trump’s wars. Cuba is no exception",
-          "link": "https://thehill.com/homenews/house/6310861-gen-z-is-skeptical-trumps-wars-cuba-maxwell-frost/"
+          "title": "Rose Bowl game postponed due to Southern California storm",
+          "link": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/"
         },
         {
-          "title": "5 moments that defined Washington's relationship with AI in 2026",
-          "link": "https://thehill.com/policy/technology/6309650-ai-moments-defined-2026/"
+          "title": "UK pulls embassy staff from Iran amid tensions",
+          "link": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/"
         },
         {
-          "title": "How a Trump appointee is trying to keep power over DC projects",
-          "link": "https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/"
+          "title": "Multiple people hurt after vehicle explodes in New York City: FDNY",
+          "link": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/"
         },
         {
-          "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-          "link": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+          "title": "El-Sayed hails new Michigan governor in appearance at inauguration",
+          "link": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:43.401Z"
+      "updatedAt": "2027-01-01T20:45:26.835Z"
     },
     "Ars Technica": {
       "items": [
         {
-          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
         },
         {
-          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+          "title": "Bacterial debris can reset cells' internal clocks",
+          "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
         },
         {
-          "title": "The best cars Ars Technica drove in 2026",
-          "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+          "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
         },
         {
-          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-          "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+          "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+          "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
         },
         {
-          "title": "The Trump Administration doesn't have a science policy; it has four",
-          "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+          "title": "Strange prehistoric squid was the chunkiest of its kind",
+          "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:43.463Z"
+      "updatedAt": "2027-01-01T20:45:26.856Z"
     },
     "The Verge": {
       "items": [
         {
-          "title": "What made California storms bad enough to postpone the Rose Parade",
-          "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
         },
         {
-          "title": "2026: a year in art on The Verge",
-          "link": "https://www.theverge.com/tech/1063368/art-2026-best"
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
         },
         {
-          "title": "2026’s biggest power play",
-          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+          "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+          "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
         },
         {
-          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-          "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+          "title": "Meet the new tech laws of 2027",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
         },
         {
-          "title": "The EPA won’t pull the plug on its online archive just yet",
-          "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+          "title": "What to expect at CES 2027",
+          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:43.497Z"
+      "updatedAt": "2027-01-01T20:45:26.883Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "In pictures: World rings in new year with spectacular celebrations",
           "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-          "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:43.628Z"
+      "updatedAt": "2027-01-01T20:45:26.913Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Energy bills rise for millions as price cap jumps by 26%",
           "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-          "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+          "title": "Inside the Havana shipyard targeted by US strikes",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-          "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Lifelong smoking ban for under-18s starts in UK",
-          "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:43.667Z"
+      "updatedAt": "2027-01-01T20:45:26.925Z"
     },
     "NY Times": {
       "items": [
         {
+          "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+          "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
+        },
+        {
+          "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+          "link": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html"
+        },
+        {
+          "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+          "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
+        },
+        {
+          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+          "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+        },
+        {
           "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
           "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html"
-        },
-        {
-          "title": "The Coming Collision Between Congress’s Wish List and Social Security",
-          "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
-        },
-        {
-          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-          "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
-        },
-        {
-          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-          "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
-        },
-        {
-          "title": "Southern California Braces for Peak of an Already Powerful Storm System",
-          "link": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T12:27:43.700Z"
+      "updatedAt": "2027-01-01T20:45:26.942Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 49374.89,
-        "pct": 0.10634510808244614
+        "price": 48858.65,
+        "pct": -0.9403184814181336
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2027-01-01T12:27:43.782Z"
+    "updatedAt": "2027-01-01T20:45:27.030Z"
   }
 }
