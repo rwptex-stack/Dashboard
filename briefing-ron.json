@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2027-01-02T01:53:17.568Z",
+  "fetchedAt": "2027-01-02T08:57:11.909Z",
   "feeds": {
     "MarketWatch": {
       "items": [
         {
-          "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
           "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
         },
         {
@@ -29,37 +29,37 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:15.785Z"
+      "updatedAt": "2027-01-02T08:57:11.296Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
+          "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+          "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective"
+        },
+        {
+          "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+          "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes"
+        },
+        {
+          "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+          "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+        },
+        {
+          "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+          "link": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you"
+        },
+        {
+          "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+          "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes"
+        },
+        {
+          "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
           "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes"
-        },
-        {
-          "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
-          "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials"
-        },
-        {
-          "title": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
-          "link": "https://www.foxnews.com/outkick-sports/byu-came-atlanta-chasing-miracle-georgia-made-sure-fairytale-ended-now-awaits-next-victim"
-        },
-        {
-          "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
-          "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
-        },
-        {
-          "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
-          "link": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season"
-        },
-        {
-          "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
-          "link": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:15.983Z"
+      "updatedAt": "2027-01-02T08:57:11.353Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:16.146Z"
+      "updatedAt": "2027-01-02T08:57:11.402Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
-          "link": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
+          "title": "Read: White House declassifies intelligence documents on Iran",
+          "link": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
         },
         {
-          "title": "Live updates: Trump announces US-Israeli strikes against Iran; Democrats vow quick action against war",
+          "title": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+          "link": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/"
+        },
+        {
+          "title": "Live updates: Trump will address US strikes against Iran in morning briefing",
           "link": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"
         },
         {
-          "title": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
-          "link": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/"
+          "title": "US military drops 'Mother of All Bombs' for first time against Iran",
+          "link": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
         },
         {
-          "title": "Five Democratic governors call for checks on AI development in op-ed",
-          "link": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/"
-        },
-        {
-          "title": "US resumes major attacks against Iran",
-          "link": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/"
+          "title": "Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes",
+          "link": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:16.768Z"
+      "updatedAt": "2027-01-02T08:57:11.739Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,7 +141,7 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:16.856Z"
+      "updatedAt": "2027-01-02T08:57:11.764Z"
     },
     "The Verge": {
       "items": [
@@ -167,17 +167,21 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:16.960Z"
+      "updatedAt": "2027-01-02T08:57:11.777Z"
     },
     "BBC World": {
       "items": [
         {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Inside Havana shipyard targeted by US strikes",
-          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -192,25 +196,29 @@
           "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:17.155Z"
+      "updatedAt": "2027-01-02T08:57:11.801Z"
     },
     "BBC News": {
       "items": [
         {
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
           "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+          "title": "We're hearing sirens and seeing flares:  BBC reporter in Jerusalem",
           "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -218,46 +226,38 @@
           "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Energy bills rise for millions as price cap jumps by 26%",
-          "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Inside the Havana shipyard targeted by US strikes",
-          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:17.173Z"
+      "updatedAt": "2027-01-02T08:57:11.810Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
-          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html"
+          "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+          "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html"
         },
         {
-          "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html"
+          "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+          "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html"
         },
         {
-          "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
-          "link": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html"
+          "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html"
         },
         {
-          "title": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
-          "link": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html"
+          "title": "The Los Angeles Flood Control System Confronts a Deluge",
+          "link": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html"
         },
         {
-          "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-          "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+          "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+          "link": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-02T01:53:17.315Z"
+      "updatedAt": "2027-01-02T08:57:11.825Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 47112.96,
-        "pct": -0.47421237819367335
+        "price": 46877.63,
+        "pct": -0.9713453029990741
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2027-01-02T01:53:17.568Z"
+    "updatedAt": "2027-01-02T08:57:11.909Z"
   }
 }
