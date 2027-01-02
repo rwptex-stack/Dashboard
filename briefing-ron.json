@@ -1,8 +1,12 @@
 {
-  "fetchedAt": "2027-01-01T20:45:27.030Z",
+  "fetchedAt": "2027-01-02T01:53:17.568Z",
   "feeds": {
     "MarketWatch": {
       "items": [
+        {
+          "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+        },
         {
           "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
           "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
@@ -22,44 +26,40 @@
         {
           "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
           "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.665Z"
+      "updatedAt": "2027-01-02T01:53:15.785Z"
     },
     "Fox News": {
       "items": [
         {
-          "title": "Utah's Jackson Bennee shares cool moment with cop at Winter Classic after whirlwind Fiesta Bowl",
-          "link": "https://www.foxnews.com/outkick-sports/utah-jackson-bennee-shares-cool-moment-cop-winter-classic-whirlwind-fiesta-bowl"
+          "title": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
+          "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes"
         },
         {
-          "title": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
-          "link": "https://www.foxnews.com/media/donald-trump-rings-new-year-calling-democrats-republicans-unify-2027"
+          "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+          "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials"
         },
         {
-          "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
-          "link": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown"
+          "title": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
+          "link": "https://www.foxnews.com/outkick-sports/byu-came-atlanta-chasing-miracle-georgia-made-sure-fairytale-ended-now-awaits-next-victim"
         },
         {
-          "title": "Jane Seymour credits Dick Van Dyke, 101, for the aging lesson she still uses",
-          "link": "https://www.foxnews.com/entertainment/jane-seymour-credits-dick-van-dyke-101-aging-lesson-still-uses"
+          "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+          "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
         },
         {
-          "title": "Fanatics Sportsbook promo code FOXNEWS: $1000 in FanCash available on New Year's Day for BYU vs Georgia",
-          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-years-day-byu-vs-georgia"
+          "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
+          "link": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season"
         },
         {
-          "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry ahead of BYU vs Georgia",
-          "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-ahead-byu-vs-georgia"
+          "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
+          "link": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.721Z"
+      "updatedAt": "2027-01-02T01:53:15.983Z"
     },
     "Real Clear Politics": {
       "items": [
@@ -89,33 +89,33 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.757Z"
+      "updatedAt": "2027-01-02T01:53:16.146Z"
     },
     "The Hill": {
       "items": [
         {
-          "title": "China threatens countermeasures after Trump signs car import ban",
-          "link": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
+          "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+          "link": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
         },
         {
-          "title": "Rose Bowl game postponed due to Southern California storm",
-          "link": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/"
+          "title": "Live updates: Trump announces US-Israeli strikes against Iran; Democrats vow quick action against war",
+          "link": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"
         },
         {
-          "title": "UK pulls embassy staff from Iran amid tensions",
-          "link": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/"
+          "title": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
+          "link": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/"
         },
         {
-          "title": "Multiple people hurt after vehicle explodes in New York City: FDNY",
-          "link": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/"
+          "title": "Five Democratic governors call for checks on AI development in op-ed",
+          "link": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/"
         },
         {
-          "title": "El-Sayed hails new Michigan governor in appearance at inauguration",
-          "link": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/"
+          "title": "US resumes major attacks against Iran",
+          "link": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.835Z"
+      "updatedAt": "2027-01-02T01:53:16.768Z"
     },
     "Ars Technica": {
       "items": [
@@ -141,10 +141,14 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.856Z"
+      "updatedAt": "2027-01-02T01:53:16.856Z"
     },
     "The Verge": {
       "items": [
+        {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        },
         {
           "title": "Google raises Pixel 11 prices by up to $350",
           "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
@@ -160,14 +164,10 @@
         {
           "title": "Meet the new tech laws of 2027",
           "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
-        },
-        {
-          "title": "What to expect at CES 2027",
-          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.883Z"
+      "updatedAt": "2027-01-02T01:53:16.960Z"
     },
     "BBC World": {
       "items": [
@@ -184,7 +184,7 @@
           "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -192,7 +192,7 @@
           "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
           "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -201,10 +201,18 @@
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.913Z"
+      "updatedAt": "2027-01-02T01:53:17.155Z"
     },
     "BBC News": {
       "items": [
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+          "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Storm Eric brings snow and ice for parts of the UK",
           "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
@@ -218,46 +226,38 @@
           "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
           "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.925Z"
+      "updatedAt": "2027-01-02T01:53:17.173Z"
     },
     "NY Times": {
       "items": [
         {
-          "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-          "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
+          "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html"
         },
         {
-          "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-          "link": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html"
+          "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html"
         },
         {
-          "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-          "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
+          "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+          "link": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html"
         },
         {
-          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-          "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+          "title": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
+          "link": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html"
         },
         {
-          "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-          "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html"
+          "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+          "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
         }
       ],
       "ok": true,
-      "updatedAt": "2027-01-01T20:45:26.942Z"
+      "updatedAt": "2027-01-02T01:53:17.315Z"
     }
   },
   "indices": {
@@ -284,8 +284,8 @@
       },
       {
         "name": "Bitcoin",
-        "price": 48858.65,
-        "pct": -0.9403184814181336
+        "price": 47112.96,
+        "pct": -0.47421237819367335
       },
       {
         "name": "SpaceX",
@@ -294,6 +294,6 @@
       }
     ],
     "ok": true,
-    "updatedAt": "2027-01-01T20:45:27.030Z"
+    "updatedAt": "2027-01-02T01:53:17.568Z"
   }
 }
